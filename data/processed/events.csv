@@ -1,0 +1,1155 @@
+conversation_id,message_id,placement,bracket_type,event_text,event_normalized,final_event_type
+1,2,inline,round,OTG,otg,non_event
+1,7,inline,round,After a few moments,after a few moments,elapsed_time
+2,5,inline,round,After a few seconds,after a few seconds,elapsed_time
+3,5,standalone,square,Agent puts the customer on hold to check the account details,agent puts the customer on hold to check the account details,hold_wait
+4,4,standalone,round,Agent puts the customer on hold for a minute,agent puts the customer on hold for a minute,hold_wait
+4,6,standalone,round,After a few minutes,after a few minutes,elapsed_time
+4,11,standalone,round,After a few minutes,after a few minutes,elapsed_time
+5,5,standalone,round,Customer is put on hold,customer is put on hold,hold_wait
+5,8,standalone,round,Customer is transferred to the delivery specialist,customer is transferred to the delivery specialist,handoff
+5,13,standalone,round,Customer is put on hold,customer is put on hold,hold_wait
+5,16,standalone,round,Customer is put on hold,customer is put on hold,hold_wait
+6,12,inline,round,After a few seconds,after a few seconds,elapsed_time
+7,13,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+8,7,inline,round,After a brief hold,after a brief hold,hold_wait
+9,5,standalone,round,Customer is on hold for three minutes,customer is on hold for three minutes,hold_wait
+9,10,standalone,round,Customer is on hold for five minutes,customer is on hold for five minutes,hold_wait
+10,5,inline,round,holds for a minute,holds for a minute,hold_wait
+10,7,inline,round,holds for a minute,holds for a minute,hold_wait
+10,9,inline,round,resends the codes,resends the codes,service_action
+11,5,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+14,5,standalone,square,Agent puts the customer on hold briefly to look up the information,agent puts the customer on hold briefly to look up the information,hold_wait
+14,15,standalone,square,Customer puts the agent on hold for a few minutes,customer puts the agent on hold for a few minutes,hold_wait
+14,18,standalone,square,Customer tries using the food processor again and confirms that it's still not working properly.,customer tries using the food processor again and confirms that it's still not working properly,customer_action
+15,1,inline,round,OTG,otg,non_event
+15,6,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+16,5,inline,round,After a few minutes,after a few minutes,elapsed_time
+16,7,inline,round,After a few minutes,after a few minutes,elapsed_time
+18,7,standalone,round,Agent puts the customer on hold for two minutes,agent puts the customer on hold for two minutes,hold_wait
+19,5,inline,round,puts the customer on hold for a few minutes,puts the customer on hold for a few minutes,hold_wait
+19,12,standalone,square,Agent transfers the call to the supervisor,agent transfers the call to the supervisor,handoff
+21,7,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+21,10,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+23,8,standalone,square,Agent puts the customer on hold briefly to investigate the issue,agent puts the customer on hold briefly to investigate the issue,hold_wait
+24,4,standalone,round,Customer is put on hold for a minute.,customer is put on hold for a minute,hold_wait
+24,9,standalone,round,Customer is put on hold for a minute.,customer is put on hold for a minute,hold_wait
+26,6,standalone,square,Customer puts the call on hold,customer puts the call on hold,hold_wait
+26,6,standalone,square,After a few minutes,after a few minutes,elapsed_time
+28,5,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+28,8,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+29,6,standalone,round,Customer is put on hold,customer is put on hold,hold_wait
+29,11,standalone,round,Customer provides the zip code,customer provides the zip code,customer_action
+30,7,standalone,round,Customer is on hold for a minute.,customer is on hold for a minute,hold_wait
+30,12,standalone,round,Customer is on hold for a minute.,customer is on hold for a minute,hold_wait
+30,15,standalone,round,Customer is on hold for a minute.,customer is on hold for a minute,hold_wait
+31,5,standalone,round,Customer on hold for 2 minutes,customer on hold for 2 minutes,hold_wait
+31,18,standalone,round,Customer transferred to a senior agent,customer transferred to a senior agent,handoff
+32,7,standalone,square,Agent puts the customer on hold to check the account details,agent puts the customer on hold to check the account details,hold_wait
+32,9,standalone,square,Customer follows the steps provided by the agent,customer follows the steps provided by the agent,customer_action
+32,11,standalone,square,Agent puts the customer on hold to check the verification status,agent puts the customer on hold to check the verification status,hold_wait
+32,14,standalone,square,"Agent resends the OTP, and the customer enters the OTP","agent resends the otp, and the customer enters the otp",service_action
+33,8,standalone,round,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+33,11,standalone,round,Agent transfers the call to the account specialist,agent transfers the call to the account specialist,handoff
+33,17,standalone,round,Specialist puts the customer on hold for a few minutes,specialist puts the customer on hold for a few minutes,hold_wait
+34,5,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+34,8,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+35,6,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+36,8,standalone,round,Customer is put on hold for a few minutes.,customer is put on hold for a few minutes,hold_wait
+37,7,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+37,17,inline,asterisk,hangs up,hangs up,call_end
+38,5,standalone,square,Agent transfers the call to the Returns and Exchanges team,agent transfers the call to the returns and exchanges team,handoff
+38,10,standalone,square,Returns and Exchanges team puts the customer on hold to check the availability,returns and exchanges team puts the customer on hold to check the availability,hold_wait
+39,10,inline,round,555,555,non_event
+42,13,standalone,square,Agent puts the customer on hold to transfer the call,agent puts the customer on hold to transfer the call,hold_wait
+42,14,standalone,square,Senior agent picks up the call,senior agent picks up the call,service_action
+42,19,standalone,square,Senior agent puts the customer on hold to check the policy,senior agent puts the customer on hold to check the policy,hold_wait
+43,6,standalone,round,Agent puts the customer on hold for a few minutes to check the availability of the product in nearby locations,agent puts the customer on hold for a few minutes to check the availability of the product in nearby locations,hold_wait
+44,7,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+44,10,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+45,7,standalone,square,Agent checks the status of the refund,agent checks the status of the refund,service_action
+46,5,inline,round,Customer is put on hold,customer is put on hold,hold_wait
+46,7,standalone,round,Customer is put on hold,customer is put on hold,hold_wait
+46,10,inline,round,Customer is put on hold,customer is put on hold,hold_wait
+46,12,inline,round,Customer is put on hold,customer is put on hold,hold_wait
+48,7,standalone,round,Customer is put on hold,customer is put on hold,hold_wait
+51,5,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+53,5,standalone,square,Agent puts the customer on hold to check the order details,agent puts the customer on hold to check the order details,hold_wait
+54,5,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+55,7,standalone,square,Agent puts the customer on hold briefly to check the issue,agent puts the customer on hold briefly to check the issue,hold_wait
+55,12,standalone,square,Agent puts the customer on hold briefly to check the return policy,agent puts the customer on hold briefly to check the return policy,hold_wait
+55,18,standalone,square,Customer sends the pictures to the agent,customer sends the pictures to the agent,customer_action
+56,5,standalone,square,Agent puts the customer on hold briefly to check the issue,agent puts the customer on hold briefly to check the issue,hold_wait
+56,12,standalone,square,Agent checks the refund amount and confirms with the customer,agent checks the refund amount and confirms with the customer,service_action
+57,5,standalone,square,Agent puts the customer on hold for a minute,agent puts the customer on hold for a minute,hold_wait
+58,2,inline,round,OTG,otg,non_event
+58,5,standalone,round,Customer is put on hold for 2 minutes while the agent checks the order status,customer is put on hold for 2 minutes while the agent checks the order status,hold_wait
+58,8,standalone,round,Customer is put on hold for 3 minutes while the agent contacts the carrier,customer is put on hold for 3 minutes while the agent contacts the carrier,hold_wait
+59,7,standalone,round,Agent puts the customer on hold for three minutes,agent puts the customer on hold for three minutes,hold_wait
+59,12,standalone,round,Agent transfers the call to the supervisor,agent transfers the call to the supervisor,handoff
+59,16,standalone,round,Supervisor puts the customer on hold for five minutes,supervisor puts the customer on hold for five minutes,hold_wait
+60,10,standalone,round,After a few minutes,after a few minutes,elapsed_time
+61,4,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+62,6,inline,round,555,555,non_event
+63,5,inline,round,Agent checks the order details,agent checks the order details,service_action
+63,7,standalone,round,Customer logs in to their account,customer logs in to their account,customer_action
+63,8,standalone,round,Customer navigates to the order details page,customer navigates to the order details page,customer_action
+65,6,standalone,square,After a few minutes,after a few minutes,elapsed_time
+67,8,standalone,square,Customer adds the Omron BP monitor to the cart and proceeds to checkout,customer adds the omron bp monitor to the cart and proceeds to checkout,customer_action
+67,12,standalone,square,Agent checks the system and finds out that there is a technical issue with the payment gateway,agent checks the system and finds out that there is a technical issue with the payment gateway,service_action
+67,16,standalone,square,Customer adds the Omron BP monitor to the cart and proceeds to checkout,customer adds the omron bp monitor to the cart and proceeds to checkout,customer_action
+67,19,standalone,square,Customer tries using a different device and is able to complete the transaction successfully,customer tries using a different device and is able to complete the transaction successfully,customer_action
+69,11,standalone,square,"Agent proceeds to guide the customer through the installation process, providing clear and concise instructions","agent proceeds to guide the customer through the installation process, providing clear and concise instructions",service_action
+70,5,standalone,round,Customer on hold for a minute,customer on hold for a minute,hold_wait
+71,7,standalone,square,Agent puts the customer on hold and checks the invoice status,agent puts the customer on hold and checks the invoice status,hold_wait
+72,4,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+72,11,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+73,8,standalone,square,After a few minutes,after a few minutes,elapsed_time
+73,15,standalone,square,After a few minutes,after a few minutes,elapsed_time
+74,11,standalone,round,Agent transfers the call to the shipping team.,agent transfers the call to the shipping team,handoff
+74,18,standalone,round,Customer is put on hold for a few minutes.,customer is put on hold for a few minutes,hold_wait
+75,8,standalone,square,After a brief hold,after a brief hold,hold_wait
+75,16,standalone,square,After a few minutes,after a few minutes,elapsed_time
+77,4,inline,round,555,555,non_event
+77,5,standalone,square,Agent puts the customer on hold briefly to check the order details,agent puts the customer on hold briefly to check the order details,hold_wait
+77,8,standalone,square,Agent puts the customer on hold briefly to check for available options,agent puts the customer on hold briefly to check for available options,hold_wait
+77,11,standalone,square,Agent puts the customer on hold briefly to check for other available options,agent puts the customer on hold briefly to check for other available options,hold_wait
+77,14,standalone,square,Agent puts the customer on hold briefly to contact the courier,agent puts the customer on hold briefly to contact the courier,hold_wait
+77,17,standalone,square,Agent puts the customer on hold briefly to inform the courier,agent puts the customer on hold briefly to inform the courier,hold_wait
+78,5,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+78,14,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+79,4,standalone,round,Customer is put on hold for a few minutes.,customer is put on hold for a few minutes,hold_wait
+80,9,inline,round,One-Time Password,one-time password,non_event
+80,11,inline,round,pause,pause,elapsed_time
+81,6,standalone,round,Customer is put on hold for a minute.,customer is put on hold for a minute,hold_wait
+82,8,standalone,round,After a few minutes,after a few minutes,elapsed_time
+83,4,standalone,round,Customer is put on hold for a minute.,customer is put on hold for a minute,hold_wait
+83,7,standalone,round,Customer is put on hold for a minute.,customer is put on hold for a minute,hold_wait
+84,11,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+86,13,standalone,round,Agent puts the customer on hold for a few minutes.,agent puts the customer on hold for a few minutes,hold_wait
+87,7,standalone,round,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+88,5,standalone,square,Agent puts the customer on hold and checks the account details and air conditioner availability,agent puts the customer on hold and checks the account details and air conditioner availability,hold_wait
+89,5,standalone,square,Agent puts the customer on hold to check the order status,agent puts the customer on hold to check the order status,hold_wait
+89,12,standalone,square,Agent puts the customer on hold to check the delivery options,agent puts the customer on hold to check the delivery options,hold_wait
+91,8,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+93,7,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+93,10,standalone,square,Customer receives the verification code and provides it to the agent,customer receives the verification code and provides it to the agent,customer_action
+93,11,standalone,square,Agent updates the email ID in the system,agent updates the email id in the system,service_action
+94,7,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+94,12,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+95,4,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+96,7,inline,square,puts the customer on hold and checks the troubleshooting steps,puts the customer on hold and checks the troubleshooting steps,hold_wait
+98,7,standalone,square,Agent puts the customer on hold to check the account,agent puts the customer on hold to check the account,hold_wait
+99,5,standalone,square,Agent checks the status of the order,agent checks the status of the order,service_action
+99,11,standalone,square,Agent puts the customer on hold and consults with a senior team member,agent puts the customer on hold and consults with a senior team member,hold_wait
+100,5,standalone,round,Agent puts the customer on hold for three minutes,agent puts the customer on hold for three minutes,hold_wait
+100,12,standalone,round,Agent puts the customer on hold for five minutes,agent puts the customer on hold for five minutes,hold_wait
+102,6,standalone,round,Agent transfers the call to the Verification Team,agent transfers the call to the verification team,handoff
+102,10,inline,round,123,123,non_event
+102,15,standalone,round,Customer hangs up,customer hangs up,call_end
+105,7,standalone,square,Agent checks the status of the order,agent checks the status of the order,service_action
+106,4,standalone,round,Customer is put on hold for a minute.,customer is put on hold for a minute,hold_wait
+108,5,standalone,square,Agent puts the customer on hold briefly to look up the information,agent puts the customer on hold briefly to look up the information,hold_wait
+108,10,standalone,square,After a few minutes,after a few minutes,elapsed_time
+108,13,standalone,square,Customer enters the verification code and clicks on verify button,customer enters the verification code and clicks on verify button,customer_action
+109,4,standalone,round,Customer is put on hold,customer is put on hold,hold_wait
+109,7,standalone,round,Customer is put on hold,customer is put on hold,hold_wait
+109,12,standalone,round,Customer is put on hold,customer is put on hold,hold_wait
+110,5,standalone,round,Customer is put on hold,customer is put on hold,hold_wait
+112,17,standalone,square,Agent puts the customer on hold briefly to deactivate the account,agent puts the customer on hold briefly to deactivate the account,hold_wait
+113,8,standalone,square,After a few minutes,after a few minutes,elapsed_time
+114,5,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+114,8,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+116,15,standalone,round,Customer is put on hold for a few minutes.,customer is put on hold for a few minutes,hold_wait
+118,7,inline,round,puts customer on hold for a few minutes,puts customer on hold for a few minutes,hold_wait
+119,5,inline,round,After a few minutes,after a few minutes,elapsed_time
+119,7,inline,round,After a few minutes,after a few minutes,elapsed_time
+121,5,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+121,6,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+123,9,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+123,10,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+127,12,inline,round,123,123,non_event
+128,2,inline,round,OTG,otg,non_event
+128,12,standalone,round,After a few minutes,after a few minutes,elapsed_time
+130,6,standalone,round,Customer is put on hold for a few minutes.,customer is put on hold for a few minutes,hold_wait
+131,5,standalone,round,Customer on hold for 3 minutes,customer on hold for 3 minutes,hold_wait
+132,5,standalone,round,Customer is put on hold,customer is put on hold,hold_wait
+132,10,standalone,round,Customer is put on hold,customer is put on hold,hold_wait
+132,13,standalone,round,Customer is transferred to the technical specialist,customer is transferred to the technical specialist,handoff
+132,18,standalone,round,Customer is put on hold,customer is put on hold,hold_wait
+136,8,standalone,square,Agent puts the customer on hold briefly to investigate the issue,agent puts the customer on hold briefly to investigate the issue,hold_wait
+137,11,standalone,round,Customer on hold for a few minutes,customer on hold for a few minutes,hold_wait
+138,7,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+138,12,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+139,18,standalone,round,Agent puts the customer on hold and checks the inventory,agent puts the customer on hold and checks the inventory,hold_wait
+140,4,standalone,round,Customer is put on hold,customer is put on hold,hold_wait
+141,12,standalone,round,Agent puts the customer on hold and checks with the more experienced team member,agent puts the customer on hold and checks with the more experienced team member,hold_wait
+144,5,standalone,square,Agent puts the customer on hold briefly to check the issue,agent puts the customer on hold briefly to check the issue,hold_wait
+144,12,standalone,square,Agent checks the pickup and delivery dates and confirms with the customer,agent checks the pickup and delivery dates and confirms with the customer,service_action
+145,2,inline,round,OTG,otg,non_event
+146,5,standalone,square,Agent transfers the call to the Returns and Exchanges team,agent transfers the call to the returns and exchanges team,handoff
+146,16,standalone,square,Returns and Exchanges team puts the customer on hold to check the return fee,returns and exchanges team puts the customer on hold to check the return fee,hold_wait
+148,7,standalone,square,Agent puts the customer on hold and checks the inventory,agent puts the customer on hold and checks the inventory,hold_wait
+148,12,standalone,square,"Agent generates the order, calculates the price, and confirms it with the customer.","agent generates the order, calculates the price, and confirms it with the customer",service_action
+149,4,standalone,round,Customer is put on hold for a few minutes.,customer is put on hold for a few minutes,hold_wait
+151,6,standalone,round,Customer is put on hold for a minute.,customer is put on hold for a minute,hold_wait
+152,5,inline,round,After a brief hold,after a brief hold,hold_wait
+152,11,inline,round,After a brief hold,after a brief hold,hold_wait
+154,5,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+154,6,inline,round,CoD,cod,non_event
+155,7,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+156,7,standalone,round,Customer on hold for 2 minutes,customer on hold for 2 minutes,hold_wait
+156,12,standalone,round,Customer on hold for 3 minutes,customer on hold for 3 minutes,hold_wait
+159,5,inline,round,Customer is put on hold,customer is put on hold,hold_wait
+160,7,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+160,10,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+162,5,inline,round,pause,pause,elapsed_time
+163,9,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+164,7,standalone,round,Customer waits for a minute,customer waits for a minute,hold_wait
+167,5,standalone,square,Agent puts the customer on hold to check the order details,agent puts the customer on hold to check the order details,hold_wait
+167,12,standalone,square,Agent puts the customer on hold to check the estimated delivery date,agent puts the customer on hold to check the estimated delivery date,hold_wait
+168,14,standalone,round,After a few minutes,after a few minutes,elapsed_time
+169,7,standalone,round,Customer is on hold for a minute.,customer is on hold for a minute,hold_wait
+169,12,standalone,round,Customer is on hold for a minute.,customer is on hold for a minute,hold_wait
+170,5,standalone,square,Agent puts the customer on hold and checks the brand's policy,agent puts the customer on hold and checks the brand's policy,hold_wait
+172,5,standalone,square,Agent puts the customer on hold to check the order details,agent puts the customer on hold to check the order details,hold_wait
+173,4,standalone,round,Customer is put on hold for a minute.,customer is put on hold for a minute,hold_wait
+173,7,standalone,round,Customer is put on hold for a minute.,customer is put on hold for a minute,hold_wait
+174,4,inline,round,555,555,non_event
+174,6,standalone,round,Agent puts customer on hold for a minute and checks the system,agent puts customer on hold for a minute and checks the system,hold_wait
+174,10,inline,round,555,555,non_event
+174,12,standalone,round,Customer tries the verification process,customer tries the verification process,customer_action
+177,13,standalone,round,Customer on hold for 2-3 minutes,customer on hold for 2-3 minutes,hold_wait
+178,11,standalone,square,Agent puts the customer on hold to check the warranty status,agent puts the customer on hold to check the warranty status,hold_wait
+179,10,standalone,round,Customer is put on hold for a few minutes.,customer is put on hold for a few minutes,hold_wait
+181,5,standalone,square,Agent puts the customer on hold briefly to look up the information,agent puts the customer on hold briefly to look up the information,hold_wait
+183,7,standalone,round,Agent puts the customer on hold for three minutes,agent puts the customer on hold for three minutes,hold_wait
+184,5,standalone,square,Agent puts the customer on hold to check the account details,agent puts the customer on hold to check the account details,hold_wait
+184,8,standalone,square,Agent puts the customer on hold to check with the finance team,agent puts the customer on hold to check with the finance team,hold_wait
+185,6,standalone,square,After a brief hold,after a brief hold,hold_wait
+186,1,inline,round,OTG,otg,non_event
+187,5,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+188,6,standalone,round,Agent puts the customer on hold for a minute while checking the seller's policy,agent puts the customer on hold for a minute while checking the seller's policy,hold_wait
+190,17,inline,asterisk,hangs up,hangs up,call_end
+191,5,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+191,12,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+192,13,standalone,round,Customer is on hold for a couple of minutes,customer is on hold for a couple of minutes,hold_wait
+194,8,standalone,round,Customer is put on hold for a few minutes.,customer is put on hold for a few minutes,hold_wait
+194,13,standalone,round,Customer is put on hold for a few minutes.,customer is put on hold for a few minutes,hold_wait
+196,5,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+196,14,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+198,6,standalone,square,After a brief hold,after a brief hold,hold_wait
+198,14,standalone,square,After a brief hold,after a brief hold,hold_wait
+199,4,standalone,round,Customer is put on hold for a minute.,customer is put on hold for a minute,hold_wait
+199,11,standalone,round,Customer is put on hold for a minute.,customer is put on hold for a minute,hold_wait
+199,14,standalone,round,Customer is put on hold for a minute.,customer is put on hold for a minute,hold_wait
+200,8,standalone,square,Agent puts the customer on hold and checks the details,agent puts the customer on hold and checks the details,hold_wait
+200,9,standalone,square,Agent transfers the call to the Returns and Refunds team,agent transfers the call to the returns and refunds team,handoff
+200,14,standalone,square,Returns and Refunds team puts the customer on hold to check the details,returns and refunds team puts the customer on hold to check the details,hold_wait
+201,1,inline,round,OTG,otg,non_event
+201,6,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+202,9,inline,square,country code,country code,non_event
+202,9,inline,square,phone number,phone number,non_event
+203,2,inline,round,OTG,otg,non_event
+203,5,standalone,square,Agent puts the customer on hold to check the order details,agent puts the customer on hold to check the order details,hold_wait
+204,11,standalone,round,Customer is put on hold,customer is put on hold,hold_wait
+204,18,standalone,round,Customer is transferred to the exchange specialist,customer is transferred to the exchange specialist,handoff
+204,23,standalone,round,Customer is put on hold,customer is put on hold,hold_wait
+205,6,inline,round,CoD,cod,non_event
+207,5,standalone,square,Agent puts the customer on hold briefly to look up the information,agent puts the customer on hold briefly to look up the information,hold_wait
+209,5,inline,round,After a few minutes,after a few minutes,elapsed_time
+210,15,standalone,round,Sarah transfers the call to a senior team member,sarah transfers the call to a senior team member,handoff
+211,5,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+214,8,standalone,square,Agent transfers the call to a senior agent,agent transfers the call to a senior agent,handoff
+215,5,inline,round,Customer is put on hold,customer is put on hold,hold_wait
+216,9,standalone,round,After a few minutes,after a few minutes,elapsed_time
+218,5,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+218,10,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+221,7,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+222,8,standalone,square,After a few minutes,after a few minutes,elapsed_time
+223,5,inline,round,Customer is put on hold,customer is put on hold,hold_wait
+223,7,inline,round,Customer is put on hold,customer is put on hold,hold_wait
+224,5,standalone,square,Agent checks the customer's order and refund status,agent checks the customer's order and refund status,service_action
+224,8,standalone,square,Agent checks the refund tracking details,agent checks the refund tracking details,service_action
+228,7,standalone,square,Agent puts the customer on hold to check the stock,agent puts the customer on hold to check the stock,hold_wait
+229,5,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+229,6,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+229,9,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+229,12,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+229,15,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+231,6,inline,round,Customer is put on hold for a few minutes.,customer is put on hold for a few minutes,hold_wait
+232,5,standalone,square,Agent puts the customer on hold to check the order details,agent puts the customer on hold to check the order details,hold_wait
+233,5,inline,round,sighs,sighs,affective_cue
+233,7,inline,round,impatiently,impatiently,affective_cue
+233,11,inline,round,irritated,irritated,affective_cue
+233,17,inline,round,sarcastically,sarcastically,affective_cue
+234,8,standalone,round,"Agent puts the call on hold, checks with the delivery team, and comes back on the line.","agent puts the call on hold, checks with the delivery team, and comes back on the line",hold_wait
+236,7,standalone,square,Agent puts the customer on hold to check for promotions and discounts,agent puts the customer on hold to check for promotions and discounts,hold_wait
+237,5,standalone,square,Agent checks the status of the order,agent checks the status of the order,service_action
+238,5,standalone,square,Agent puts the customer on hold to check the order details,agent puts the customer on hold to check the order details,hold_wait
+239,16,inline,asterisk,click,click,call_end
+240,5,standalone,square,Agent puts the customer on hold for a minute,agent puts the customer on hold for a minute,hold_wait
+240,11,standalone,square,Customer puts the call on hold for a few minutes,customer puts the call on hold for a few minutes,hold_wait
+241,5,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+241,9,inline,round,555,555,non_event
+241,13,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+242,8,standalone,round,Customer is put on hold for a minute.,customer is put on hold for a minute,hold_wait
+242,13,standalone,round,They proceed to place the order together.,they proceed to place the order together,joint_action
+246,10,inline,round,555,555,non_event
+248,7,standalone,square,Agent checks the customer's eligibility and available warranty options,agent checks the customer's eligibility and available warranty options,service_action
+248,12,standalone,square,Agent generates the extended warranty and adds it to the customer's order,agent generates the extended warranty and adds it to the customer's order,service_action
+249,11,standalone,round,After a few minutes,after a few minutes,elapsed_time
+249,14,inline,round,555,555,non_event
+250,7,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+250,12,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+251,6,inline,round,pause,pause,elapsed_time
+252,16,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+252,19,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+253,5,standalone,square,Agent puts the customer on hold briefly to check the refund status,agent puts the customer on hold briefly to check the refund status,hold_wait
+254,2,inline,round,CoD,cod,non_event
+255,1,inline,round,OTG,otg,non_event
+256,11,standalone,square,Agent updates the email address in the system,agent updates the email address in the system,service_action
+257,9,standalone,square,Agent puts the customer on hold briefly to investigate the issue,agent puts the customer on hold briefly to investigate the issue,hold_wait
+259,11,standalone,square,Agent transfers the call to the Returns and Exchanges team,agent transfers the call to the returns and exchanges team,handoff
+259,16,standalone,square,Returns and Exchanges team puts the customer on hold to check the availability,returns and exchanges team puts the customer on hold to check the availability,hold_wait
+260,8,inline,round,A few minutes later,a few minutes later,elapsed_time
+262,15,standalone,square,After a few minutes,after a few minutes,elapsed_time
+262,23,standalone,square,After a few minutes,after a few minutes,elapsed_time
+263,5,inline,round,After a few minutes,after a few minutes,elapsed_time
+263,8,standalone,round,After a few minutes,after a few minutes,elapsed_time
+264,5,standalone,square,Agent puts the customer on hold to check the order details,agent puts the customer on hold to check the order details,hold_wait
+266,16,inline,asterisk,hangs up,hangs up,call_end
+270,1,inline,round,OTG,otg,non_event
+271,7,standalone,round,After a few minutes,after a few minutes,elapsed_time
+273,4,standalone,round,Customer is put on hold for a minute.,customer is put on hold for a minute,hold_wait
+273,9,standalone,round,Customer is put on hold for a minute.,customer is put on hold for a minute,hold_wait
+273,14,standalone,round,Customer is put on hold for a minute.,customer is put on hold for a minute,hold_wait
+274,7,standalone,square,After a brief hold,after a brief hold,hold_wait
+274,12,standalone,square,After a brief hold,after a brief hold,hold_wait
+274,15,standalone,square,After a brief hold,after a brief hold,hold_wait
+279,18,standalone,square,After a few minutes,after a few minutes,elapsed_time
+280,4,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+281,7,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+282,7,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+282,10,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+284,5,standalone,square,Agent puts the customer on hold to check the order details,agent puts the customer on hold to check the order details,hold_wait
+286,5,standalone,square,Agent transfers the call to the Returns and Exchanges team,agent transfers the call to the returns and exchanges team,handoff
+287,5,standalone,square,Agent puts the customer on hold briefly to look up the information,agent puts the customer on hold briefly to look up the information,hold_wait
+287,10,standalone,square,Agent puts the customer on hold briefly to check the policy,agent puts the customer on hold briefly to check the policy,hold_wait
+288,10,standalone,round,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+289,8,standalone,round,Agent puts the customer on hold for 2 minutes while she checks the availability of faster delivery options.,agent puts the customer on hold for 2 minutes while she checks the availability of faster delivery options,hold_wait
+291,9,standalone,square,Agent puts the customer on hold and checks the nearest store location,agent puts the customer on hold and checks the nearest store location,hold_wait
+292,5,standalone,square,Agent puts the customer on hold briefly to check the issue,agent puts the customer on hold briefly to check the issue,hold_wait
+292,18,standalone,square,Agent initiates the return and exchange process and provides the customer with the necessary instructions,agent initiates the return and exchange process and provides the customer with the necessary instructions,service_action
+293,5,standalone,square,Agent puts the customer on hold briefly to check the warranty status,agent puts the customer on hold briefly to check the warranty status,hold_wait
+296,7,inline,round,Customer puts the call on hold for a minute.,customer puts the call on hold for a minute,hold_wait
+298,5,standalone,square,Agent puts the customer on hold to check the account details,agent puts the customer on hold to check the account details,hold_wait
+299,6,standalone,round,Customer is put on hold,customer is put on hold,hold_wait
+300,5,standalone,square,Agent transfers the call to the senior agent,agent transfers the call to the senior agent,handoff
+301,5,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+301,8,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+301,15,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+305,9,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+305,12,standalone,round,Customer provides the address and preferred date and time,customer provides the address and preferred date and time,customer_action
+306,5,standalone,square,Agent puts the customer on hold briefly to check the invoice status,agent puts the customer on hold briefly to check the invoice status,hold_wait
+309,9,standalone,square,Customer receives the code and provides it to the agent,customer receives the code and provides it to the agent,customer_action
+310,4,inline,round,Agent puts the call on hold for a minute to check the order status.,agent puts the call on hold for a minute to check the order status,hold_wait
+310,9,inline,round,Agent puts the call on hold for a minute to check the options available.,agent puts the call on hold for a minute to check the options available,hold_wait
+311,10,standalone,round,Customer is put on hold for a few minutes.,customer is put on hold for a few minutes,hold_wait
+313,5,standalone,square,Agent checks the details of the order,agent checks the details of the order,service_action
+313,10,standalone,square,Agent puts the customer on hold and contacts the team,agent puts the customer on hold and contacts the team,hold_wait
+316,5,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+316,10,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+319,9,inline,round,pause,pause,elapsed_time
+321,5,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+321,10,standalone,round,Customer provides the email address,customer provides the email address,customer_action
+322,10,standalone,round,After a few minutes,after a few minutes,elapsed_time
+322,13,standalone,round,After a few minutes,after a few minutes,elapsed_time
+323,9,standalone,square,After a brief hold,after a brief hold,hold_wait
+324,5,inline,round,The agent puts the customer on hold for a minute,the agent puts the customer on hold for a minute,hold_wait
+324,14,standalone,round,Customer provides the details,customer provides the details,customer_action
+325,6,inline,round,After a few minutes,after a few minutes,elapsed_time
+326,5,standalone,square,Agent puts the customer on hold for a minute,agent puts the customer on hold for a minute,hold_wait
+326,8,standalone,square,Agent puts the customer on hold for a minute,agent puts the customer on hold for a minute,hold_wait
+327,7,standalone,round,Agent puts the customer on hold and checks the billing details,agent puts the customer on hold and checks the billing details,hold_wait
+329,8,standalone,round,After a few minutes,after a few minutes,elapsed_time
+330,9,standalone,square,Agent puts the customer on hold to check the availability,agent puts the customer on hold to check the availability,hold_wait
+331,7,standalone,round,Customer on hold for 2 minutes,customer on hold for 2 minutes,hold_wait
+332,8,standalone,round,"Agent puts the call on hold, checks the order details, and comes back on the line.","agent puts the call on hold, checks the order details, and comes back on the line",hold_wait
+333,15,standalone,square,Agent puts the customer on hold to check with the technical team,agent puts the customer on hold to check with the technical team,hold_wait
+334,5,standalone,round,Customer on hold for 2 minutes,customer on hold for 2 minutes,hold_wait
+335,10,standalone,round,Customer on hold for 2 minutes,customer on hold for 2 minutes,hold_wait
+338,11,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+339,13,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+341,5,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+342,6,standalone,round,Customer is put on hold,customer is put on hold,hold_wait
+343,5,standalone,round,Customer is put on hold for a few minutes while the agent checks the details,customer is put on hold for a few minutes while the agent checks the details,hold_wait
+344,5,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+344,10,standalone,round,Customer is guided through the process,customer is guided through the process,customer_action
+347,7,standalone,round,Customer on hold for 2 minutes,customer on hold for 2 minutes,hold_wait
+347,10,standalone,round,Customer on hold for 3 minutes,customer on hold for 3 minutes,hold_wait
+347,13,standalone,round,Customer on hold for 4 minutes,customer on hold for 4 minutes,hold_wait
+348,7,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+348,17,inline,asterisk,hangs up,hangs up,call_end
+350,13,standalone,round,Customer puts the call on hold for a few minutes,customer puts the call on hold for a few minutes,hold_wait
+350,16,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+350,26,standalone,round,Customer hangs up,customer hangs up,call_end
+351,8,standalone,round,Agent puts the call on hold for a few minutes,agent puts the call on hold for a few minutes,hold_wait
+351,17,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+351,20,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+352,7,inline,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+352,13,inline,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+353,6,inline,round,Customer is put on hold for a few minutes.,customer is put on hold for a few minutes,hold_wait
+354,5,standalone,square,Agent checks the customer's order status,agent checks the customer's order status,service_action
+354,12,standalone,square,Agent checks the shipping cost,agent checks the shipping cost,service_action
+355,5,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+355,8,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+355,12,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+355,16,inline,round,555,555,non_event
+355,19,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+358,5,standalone,square,Agent puts the customer on hold to check the account details,agent puts the customer on hold to check the account details,hold_wait
+358,14,standalone,square,Agent puts the customer on hold to check the order details,agent puts the customer on hold to check the order details,hold_wait
+358,17,standalone,square,Agent puts the customer on hold to update the delivery address,agent puts the customer on hold to update the delivery address,hold_wait
+359,8,standalone,square,Customer tries to sign up with a personal email ID but still faces the same issue,customer tries to sign up with a personal email id but still faces the same issue,customer_action
+359,12,standalone,square,Agent transfers the call to the technical team,agent transfers the call to the technical team,handoff
+359,19,standalone,square,Technical team registers the personal email ID and informs the customer,technical team registers the personal email id and informs the customer,service_action
+361,11,standalone,round,Customer is on hold for a few minutes,customer is on hold for a few minutes,hold_wait
+361,16,standalone,round,Customer is on hold for a few more minutes,customer is on hold for a few more minutes,hold_wait
+362,1,inline,round,OTG,otg,non_event
+362,10,standalone,round,Senior Executive picks up the call,senior executive picks up the call,service_action
+362,17,inline,round,After a few minutes,after a few minutes,elapsed_time
+363,5,standalone,square,Agent puts the customer on hold briefly to look up the information,agent puts the customer on hold briefly to look up the information,hold_wait
+364,5,standalone,square,Agent puts the customer on hold to check the order details,agent puts the customer on hold to check the order details,hold_wait
+365,12,standalone,square,After a few minutes,after a few minutes,elapsed_time
+366,13,standalone,round,Agent puts the customer on hold for a minute,agent puts the customer on hold for a minute,hold_wait
+368,5,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+369,9,standalone,square,After a brief hold,after a brief hold,hold_wait
+370,6,standalone,round,Customer is put on hold for a minute.,customer is put on hold for a minute,hold_wait
+370,12,standalone,round,Customer tries to log in.,customer tries to log in,customer_action
+371,5,inline,round,CoD,cod,non_event
+372,10,inline,round,a few moments later,a few moments later,elapsed_time
+374,5,standalone,round,Customer is on hold for a couple of minutes,customer is on hold for a couple of minutes,hold_wait
+375,9,standalone,square,Agent puts the customer on hold and contacts the courier service,agent puts the customer on hold and contacts the courier service,hold_wait
+376,5,standalone,round,Customer is on hold for a minute,customer is on hold for a minute,hold_wait
+377,7,standalone,square,Agent puts the customer on hold to check the warranty details,agent puts the customer on hold to check the warranty details,hold_wait
+379,6,standalone,round,Customer is put on hold for a minute.,customer is put on hold for a minute,hold_wait
+380,7,standalone,square,Agent puts the customer on hold to check the order details,agent puts the customer on hold to check the order details,hold_wait
+380,15,standalone,square,Agent puts the customer on hold to check the estimated delivery date,agent puts the customer on hold to check the estimated delivery date,hold_wait
+381,9,standalone,round,Customer is put on hold for a few minutes.,customer is put on hold for a few minutes,hold_wait
+382,9,inline,round,One-Time Password,one-time password,non_event
+384,5,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+384,8,standalone,round,Customer checks her email,customer checks her email,customer_action
+384,11,inline,round,Customer tries to log in,customer tries to log in,customer_action
+384,12,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+384,13,standalone,round,Customer is transferred to the senior technical support team,customer is transferred to the senior technical support team,handoff
+384,16,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+384,18,inline,round,Customer tries to log in,customer tries to log in,customer_action
+385,7,standalone,round,Customer on hold for a few minutes,customer on hold for a few minutes,hold_wait
+386,6,standalone,round,Agent puts the customer on hold and checks the order status,agent puts the customer on hold and checks the order status,hold_wait
+386,12,standalone,round,Agent puts the customer on hold and checks with the more experienced team member,agent puts the customer on hold and checks with the more experienced team member,hold_wait
+386,15,standalone,round,Customer is transferred to a more experienced agent,customer is transferred to a more experienced agent,handoff
+386,18,standalone,round,Customer and the experienced agent discuss the issue further and come up with a solution,customer and the experienced agent discuss the issue further and come up with a solution,joint_action
+387,4,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+388,4,standalone,square,After a brief hold,after a brief hold,hold_wait
+389,13,standalone,round,Agent puts the customer on hold for a few minutes to check for available pickup dates and times.,agent puts the customer on hold for a few minutes to check for available pickup dates and times,hold_wait
+390,17,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+391,8,standalone,round,Customer on hold for a few minutes,customer on hold for a few minutes,hold_wait
+394,7,inline,round,pause,pause,elapsed_time
+395,5,standalone,square,Agent puts the customer on hold to check the order status,agent puts the customer on hold to check the order status,hold_wait
+395,14,standalone,square,Agent puts the customer on hold to process the replacement order,agent puts the customer on hold to process the replacement order,hold_wait
+396,6,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+399,15,standalone,round,After a few minutes,after a few minutes,elapsed_time
+400,5,inline,round,Customer is put on hold,customer is put on hold,hold_wait
+400,11,inline,round,Customer is put on hold,customer is put on hold,hold_wait
+403,7,standalone,square,After a few minutes,after a few minutes,elapsed_time
+405,11,standalone,square,Agent puts the customer on hold and checks the customer's mobile number in the system,agent puts the customer on hold and checks the customer's mobile number in the system,hold_wait
+405,15,standalone,square,Customer tries to reset the password and successfully logs in,customer tries to reset the password and successfully logs in,customer_action
+406,2,inline,round,OTG,otg,non_event
+406,7,standalone,round,Customer waits for a minute,customer waits for a minute,hold_wait
+406,10,standalone,round,Customer waits for a minute,customer waits for a minute,hold_wait
+407,4,standalone,round,Customer on hold for a minute,customer on hold for a minute,hold_wait
+408,9,standalone,square,Agent puts the customer on hold briefly to investigate the issue,agent puts the customer on hold briefly to investigate the issue,hold_wait
+411,10,standalone,square,After a few minutes,after a few minutes,elapsed_time
+413,4,inline,round,555,555,non_event
+413,5,standalone,square,Agent puts the customer on hold briefly to check the order details,agent puts the customer on hold briefly to check the order details,hold_wait
+413,10,standalone,square,Agent puts the customer on hold briefly to check the available modes of refund,agent puts the customer on hold briefly to check the available modes of refund,hold_wait
+413,15,standalone,square,Agent transfers the call to the supervisor,agent transfers the call to the supervisor,handoff
+413,19,inline,round,555,555,non_event
+413,20,standalone,square,Supervisor puts the customer on hold briefly to check the order details,supervisor puts the customer on hold briefly to check the order details,hold_wait
+413,27,standalone,square,Supervisor transfers the call to the manager,supervisor transfers the call to the manager,handoff
+413,31,inline,round,555,555,non_event
+413,32,standalone,square,Manager puts the customer on hold briefly to check the order details,manager puts the customer on hold briefly to check the order details,hold_wait
+413,37,standalone,square,Manager processes the refund and the discount,manager processes the refund and the discount,service_action
+414,7,inline,round,CoD,cod,non_event
+414,16,standalone,square,Agent puts the customer on hold and arranges the pickup,agent puts the customer on hold and arranges the pickup,hold_wait
+415,6,standalone,round,Agent puts the call on hold for a minute or two,agent puts the call on hold for a minute or two,hold_wait
+415,13,standalone,round,Customer is put on hold for a few seconds,customer is put on hold for a few seconds,hold_wait
+415,18,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+418,5,standalone,round,Customer is put on hold,customer is put on hold,hold_wait
+420,8,standalone,square,Agent sends a verification code to the customer's mobile number,agent sends a verification code to the customer's mobile number,service_action
+420,13,standalone,square,Agent updates the email ID on the customer's account,agent updates the email id on the customer's account,service_action
+421,5,standalone,square,Agent puts the customer on hold for a few minutes while they check the warranty details,agent puts the customer on hold for a few minutes while they check the warranty details,hold_wait
+422,12,standalone,square,Agent transfers the call to the installation team,agent transfers the call to the installation team,handoff
+423,6,standalone,round,Customer is put on hold for a minute.,customer is put on hold for a minute,hold_wait
+423,18,standalone,round,Customer is put on hold for a few minutes.,customer is put on hold for a few minutes,hold_wait
+425,5,standalone,square,Agent checks the status of the order,agent checks the status of the order,service_action
+425,6,inline,round,CoD,cod,non_event
+427,5,standalone,square,Agent puts the customer on hold to check the order details,agent puts the customer on hold to check the order details,hold_wait
+427,10,standalone,square,Agent puts the customer on hold to check the email records,agent puts the customer on hold to check the email records,hold_wait
+430,5,standalone,square,After a brief hold,after a brief hold,hold_wait
+431,5,standalone,round,Customer is put on hold for a few minutes.,customer is put on hold for a few minutes,hold_wait
+433,4,standalone,round,Customer is put on hold for a minute.,customer is put on hold for a minute,hold_wait
+433,11,standalone,round,Customer is put on hold for a minute.,customer is put on hold for a minute,hold_wait
+433,14,standalone,round,Customer is put on hold for a minute.,customer is put on hold for a minute,hold_wait
+435,8,inline,round,pause,pause,elapsed_time
+435,9,inline,round,pause,pause,elapsed_time
+436,5,standalone,square,Agent puts the customer on hold briefly to look up the information,agent puts the customer on hold briefly to look up the information,hold_wait
+436,8,standalone,square,Agent puts the customer on hold briefly to check the policy,agent puts the customer on hold briefly to check the policy,hold_wait
+437,7,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+438,12,standalone,round,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+439,7,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+440,5,standalone,square,Agent puts the customer on hold to check the account details,agent puts the customer on hold to check the account details,hold_wait
+440,10,standalone,square,Agent puts the customer on hold to generate the invoice,agent puts the customer on hold to generate the invoice,hold_wait
+444,5,inline,round,After a few minutes,after a few minutes,elapsed_time
+444,11,inline,round,After a few minutes,after a few minutes,elapsed_time
+445,2,inline,round,CoD,cod,non_event
+448,13,inline,round,One Time Password,one time password,non_event
+449,5,standalone,square,Agent puts the customer on hold to check the details,agent puts the customer on hold to check the details,hold_wait
+449,12,standalone,square,Agent puts the customer on hold to check the warranty and troubleshooting steps,agent puts the customer on hold to check the warranty and troubleshooting steps,hold_wait
+449,18,standalone,square,Customer checks the water source,customer checks the water source,customer_action
+449,21,standalone,square,Customer removes the filter,customer removes the filter,customer_action
+449,24,standalone,square,Customer inserts the filter,customer inserts the filter,customer_action
+451,8,inline,round,puts customer on hold for a minute,puts customer on hold for a minute,hold_wait
+452,7,standalone,square,Agent puts the customer on hold for a minute,agent puts the customer on hold for a minute,hold_wait
+455,5,standalone,square,Agent puts the customer on hold briefly to investigate the issue,agent puts the customer on hold briefly to investigate the issue,hold_wait
+456,5,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+456,6,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+456,9,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+456,12,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+456,15,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+457,14,standalone,round,After a few seconds,after a few seconds,elapsed_time
+457,17,standalone,round,After a few seconds,after a few seconds,elapsed_time
+457,22,standalone,round,After a few seconds,after a few seconds,elapsed_time
+460,9,inline,round,puts the customer on hold for a few minutes,puts the customer on hold for a few minutes,hold_wait
+461,5,inline,round,Agent checks the details,agent checks the details,service_action
+461,7,standalone,round,Customer is on hold for a minute.,customer is on hold for a minute,hold_wait
+461,16,inline,round,Agent checks the cost,agent checks the cost,service_action
+463,9,standalone,round,Agent puts the customer on hold for a few minutes to check the status of the order,agent puts the customer on hold for a few minutes to check the status of the order,hold_wait
+464,7,standalone,round,Junior Agent puts the customer on hold for a few minutes.,junior agent puts the customer on hold for a few minutes,hold_wait
+464,10,standalone,round,Junior Agent checks the order details again.,junior agent checks the order details again,service_action
+464,13,standalone,round,Customer is transferred to the billing team.,customer is transferred to the billing team,handoff
+464,18,standalone,round,Customer is put on hold for a few minutes.,customer is put on hold for a few minutes,hold_wait
+465,4,standalone,round,Customer is on hold for a few minutes,customer is on hold for a few minutes,hold_wait
+465,9,standalone,round,Customer is on hold for a few minutes,customer is on hold for a few minutes,hold_wait
+467,5,standalone,square,Agent puts the customer on hold for a few minutes to check the order details,agent puts the customer on hold for a few minutes to check the order details,hold_wait
+467,20,standalone,square,Agent puts the customer on hold for a few minutes to cancel the current order and place a new order,agent puts the customer on hold for a few minutes to cancel the current order and place a new order,hold_wait
+471,5,inline,round,put on hold for a minute,put on hold for a minute,hold_wait
+471,9,inline,round,put on hold for a minute,put on hold for a minute,hold_wait
+473,7,standalone,square,Agent puts the customer on hold to check the system,agent puts the customer on hold to check the system,hold_wait
+474,5,inline,round,After a brief hold,after a brief hold,hold_wait
+475,5,inline,round,Customer is put on hold,customer is put on hold,hold_wait
+477,4,standalone,round,Customer is put on hold for a few minutes.,customer is put on hold for a few minutes,hold_wait
+478,5,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+478,8,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+479,5,standalone,square,Agent puts the customer on hold to check the order status,agent puts the customer on hold to check the order status,hold_wait
+479,12,standalone,square,Agent puts the customer on hold to check the availability of the product in Canada,agent puts the customer on hold to check the availability of the product in canada,hold_wait
+479,18,standalone,square,Agent puts the customer on hold to transfer the call to the senior team members,agent puts the customer on hold to transfer the call to the senior team members,hold_wait
+480,5,standalone,square,Agent puts the customer on hold for a few minutes while he investigates the issue,agent puts the customer on hold for a few minutes while he investigates the issue,hold_wait
+481,5,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+481,8,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+482,10,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+483,5,inline,round,puts customer on hold for a minute,puts customer on hold for a minute,hold_wait
+486,10,standalone,round,After a few minutes,after a few minutes,elapsed_time
+487,5,standalone,square,After a brief hold,after a brief hold,hold_wait
+487,8,standalone,square,After a few minutes of hold,after a few minutes of hold,hold_wait
+490,5,standalone,square,Agent checks the website,agent checks the website,service_action
+490,9,standalone,square,Agent puts the customer on hold and consults with a senior team member,agent puts the customer on hold and consults with a senior team member,hold_wait
+490,11,standalone,square,Customer tries to sign up using the new country code,customer tries to sign up using the new country code,customer_action
+492,5,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+492,8,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+493,5,standalone,square,Agent puts the customer on hold briefly to investigate the issue,agent puts the customer on hold briefly to investigate the issue,hold_wait
+493,12,standalone,square,Agent transfers the call to the customer support center,agent transfers the call to the customer support center,handoff
+493,22,standalone,square,The call ends,the call ends,call_end
+494,5,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+495,4,standalone,round,Agent puts the customer on hold for a minute,agent puts the customer on hold for a minute,hold_wait
+499,5,standalone,round,Customer holds on for a minute,customer holds on for a minute,hold_wait
+500,5,standalone,square,Agent puts the customer on hold to check the account details,agent puts the customer on hold to check the account details,hold_wait
+500,12,standalone,square,Agent puts the customer on hold to check the order details,agent puts the customer on hold to check the order details,hold_wait
+502,5,standalone,round,Customer on hold for a few minutes,customer on hold for a few minutes,hold_wait
+502,8,inline,round,Agent checks again,agent checks again,service_action
+504,5,inline,round,holds for a minute,holds for a minute,hold_wait
+506,9,standalone,round,Customer on hold for a few minutes,customer on hold for a few minutes,hold_wait
+507,5,standalone,square,Agent puts the customer on hold for a few minutes while he investigates the issue,agent puts the customer on hold for a few minutes while he investigates the issue,hold_wait
+508,5,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+509,7,standalone,square,Agent puts the customer on hold to check the warranty details,agent puts the customer on hold to check the warranty details,hold_wait
+511,5,standalone,square,Agent puts the customer on hold briefly to look up the information,agent puts the customer on hold briefly to look up the information,hold_wait
+511,8,standalone,square,Agent provides the website link and guides the customer through the registration process,agent provides the website link and guides the customer through the registration process,service_action
+512,5,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+512,10,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+513,6,standalone,round,Agent puts the call on hold for a minute to check,agent puts the call on hold for a minute to check,hold_wait
+513,10,standalone,round,After a few minutes,after a few minutes,elapsed_time
+513,14,standalone,round,Sarah transfers the call to a senior team member,sarah transfers the call to a senior team member,handoff
+513,20,standalone,round,Senior Team Member puts the call on hold for a minute to check,senior team member puts the call on hold for a minute to check,hold_wait
+513,24,standalone,round,After a few minutes,after a few minutes,elapsed_time
+516,7,standalone,round,Agent puts the customer on hold for two minutes,agent puts the customer on hold for two minutes,hold_wait
+517,9,standalone,round,Sarah transfers the call to her supervisor,sarah transfers the call to her supervisor,handoff
+518,5,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+518,10,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+518,14,standalone,square,Customer uninstalls and reinstalls the app,customer uninstalls and reinstalls the app,customer_action
+519,4,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+519,9,standalone,square,Agent creates an account for the customer,agent creates an account for the customer,service_action
+519,12,standalone,square,Agent processes the payment,agent processes the payment,service_action
+521,5,standalone,round,Customer on hold for 2 minutes,customer on hold for 2 minutes,hold_wait
+522,6,standalone,square,After a brief hold,after a brief hold,hold_wait
+523,10,standalone,round,Customer tries plugging the Pendrive into a different USB port and a different computer.,customer tries plugging the pendrive into a different usb port and a different computer,customer_action
+525,4,standalone,round,Agent puts the customer on hold for two minutes,agent puts the customer on hold for two minutes,hold_wait
+525,9,standalone,round,Agent puts the customer on hold for three minutes,agent puts the customer on hold for three minutes,hold_wait
+526,9,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+526,11,standalone,round,Customer tries to attach the wand to the main body,customer tries to attach the wand to the main body,customer_action
+527,10,standalone,round,Agent puts the customer on hold and checks the return policy of the seller,agent puts the customer on hold and checks the return policy of the seller,hold_wait
+529,5,inline,round,A few minutes later,a few minutes later,elapsed_time
+529,7,standalone,round,Customer is put on hold for two minutes,customer is put on hold for two minutes,hold_wait
+530,8,inline,square,customer provides the links,customer provides the links,customer_action
+530,9,inline,square,agent puts the customer on hold for a couple of minutes while they check the links,agent puts the customer on hold for a couple of minutes while they check the links,hold_wait
+531,14,inline,round,A few minutes later,a few minutes later,elapsed_time
+531,17,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+531,22,inline,round,A few minutes later,a few minutes later,elapsed_time
+535,7,standalone,round,Customer on hold for 2 minutes,customer on hold for 2 minutes,hold_wait
+536,6,standalone,round,Customer checks the email and confirms the code with the agent.,customer checks the email and confirms the code with the agent,customer_action
+536,7,standalone,round,Customer receives the code and confirms it with the agent.,customer receives the code and confirms it with the agent,customer_action
+537,5,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+537,9,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+538,5,standalone,square,Agent checks the customer's account and troubleshoots the issue,agent checks the customer's account and troubleshoots the issue,service_action
+538,9,standalone,square,Customer follows the agent's instructions and links their mobile number to their account,customer follows the agent's instructions and links their mobile number to their account,customer_action
+538,12,standalone,square,Customer logs out and logs back in with their mobile number successfully,customer logs out and logs back in with their mobile number successfully,customer_action
+539,5,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+539,8,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+539,11,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+539,14,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+541,11,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+541,16,standalone,round,Customer confirms the code,customer confirms the code,customer_action
+541,17,standalone,round,Customer provides the required information,customer provides the required information,customer_action
+545,6,standalone,round,Agent puts the customer on hold for a minute while checking the order details,agent puts the customer on hold for a minute while checking the order details,hold_wait
+546,10,standalone,round,Agent puts the customer on hold and contacts the courier service provider,agent puts the customer on hold and contacts the courier service provider,hold_wait
+549,8,standalone,round,Agent puts the customer on hold for 3 minutes while she checks the possibility of changing the pickup location.,agent puts the customer on hold for 3 minutes while she checks the possibility of changing the pickup location,hold_wait
+549,14,standalone,round,Agent puts the customer on hold for 2 minutes while she consults with her supervisor.,agent puts the customer on hold for 2 minutes while she consults with her supervisor,hold_wait
+550,5,inline,round,After a few minutes,after a few minutes,elapsed_time
+550,13,inline,round,After a few minutes,after a few minutes,elapsed_time
+551,5,inline,round,Agent checks the account and confirms the details,agent checks the account and confirms the details,service_action
+551,8,inline,round,Customer clears the cache and cookies and tries to log in again,customer clears the cache and cookies and tries to log in again,customer_action
+551,9,inline,round,Agent checks the account and confirms the details,agent checks the account and confirms the details,service_action
+553,5,standalone,square,Agent checks the customer's order and the return policy,agent checks the customer's order and the return policy,service_action
+553,12,standalone,square,Agent calculates the refund amount based on the customer's payment method and the return policy,agent calculates the refund amount based on the customer's payment method and the return policy,service_action
+555,12,inline,round,CoD,cod,non_event
+555,16,standalone,round,After a few minutes,after a few minutes,elapsed_time
+556,16,standalone,round,After a few minutes,after a few minutes,elapsed_time
+558,5,standalone,round,Customer is put on hold,customer is put on hold,hold_wait
+560,5,inline,round,hold for a minute,hold for a minute,hold_wait
+560,9,inline,round,transfer call,transfer call,handoff
+560,14,inline,round,hold for a minute,hold for a minute,hold_wait
+561,7,inline,square,puts the customer on hold and checks the reactivation steps,puts the customer on hold and checks the reactivation steps,hold_wait
+561,11,inline,square,puts the customer on hold and checks with the supervisor,puts the customer on hold and checks with the supervisor,hold_wait
+562,12,standalone,round,After a few minutes,after a few minutes,elapsed_time
+565,5,standalone,round,Customer on hold for 1 minute,customer on hold for 1 minute,hold_wait
+566,8,standalone,round,Agent puts the customer on hold and checks the order details,agent puts the customer on hold and checks the order details,hold_wait
+567,5,standalone,square,Agent puts the customer on hold briefly to check the availability,agent puts the customer on hold briefly to check the availability,hold_wait
+567,12,standalone,square,Agent puts the customer on hold briefly to check with the senior team members,agent puts the customer on hold briefly to check with the senior team members,hold_wait
+567,17,standalone,square,Agent transfers the call to the supervisor,agent transfers the call to the supervisor,handoff
+567,22,standalone,square,Supervisor puts the customer on hold briefly to check the availability,supervisor puts the customer on hold briefly to check the availability,hold_wait
+568,10,standalone,square,After a few minutes,after a few minutes,elapsed_time
+569,5,standalone,square,Agent puts the customer on hold briefly to check the issue,agent puts the customer on hold briefly to check the issue,hold_wait
+569,11,standalone,square,Agent puts the customer on hold briefly to check the availability and charges,agent puts the customer on hold briefly to check the availability and charges,hold_wait
+569,14,standalone,square,Agent initiates the return and exchange process and provides the customer with the necessary instructions,agent initiates the return and exchange process and provides the customer with the necessary instructions,service_action
+572,5,standalone,square,Agent checks the account details,agent checks the account details,service_action
+573,5,standalone,square,Agent puts the customer on hold briefly to check the issue,agent puts the customer on hold briefly to check the issue,hold_wait
+573,15,standalone,square,Customer checks the air filter,customer checks the air filter,customer_action
+573,20,standalone,square,Customer checks the outdoor unit,customer checks the outdoor unit,customer_action
+574,9,standalone,square,Agent puts the customer on hold and transfers the call to a senior agent,agent puts the customer on hold and transfers the call to a senior agent,handoff
+577,5,standalone,square,Agent puts the customer on hold and checks the order details,agent puts the customer on hold and checks the order details,hold_wait
+578,8,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+580,6,standalone,round,Agent puts the customer on hold and checks the system,agent puts the customer on hold and checks the system,hold_wait
+580,9,inline,round,Agent puts the customer on hold for a minute and checks the system,agent puts the customer on hold for a minute and checks the system,hold_wait
+583,7,standalone,round,Agent puts the customer on hold for a few minutes.,agent puts the customer on hold for a few minutes,hold_wait
+583,11,standalone,round,Agent puts the customer on hold for a few minutes.,agent puts the customer on hold for a few minutes,hold_wait
+584,6,standalone,round,Agent puts the customer on hold for 2 minutes while she checks the order status.,agent puts the customer on hold for 2 minutes while she checks the order status,hold_wait
+584,10,standalone,round,Agent puts the customer on hold for 2 minutes while she checks the estimated delivery date.,agent puts the customer on hold for 2 minutes while she checks the estimated delivery date,hold_wait
+586,7,standalone,round,Customer is put on hold for a few minutes while the agent looks into the issue,customer is put on hold for a few minutes while the agent looks into the issue,hold_wait
+588,5,inline,round,After a few minutes,after a few minutes,elapsed_time
+588,7,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+588,10,inline,round,After a few minutes,after a few minutes,elapsed_time
+588,12,inline,round,After a few minutes,after a few minutes,elapsed_time
+589,5,standalone,square,Agent puts the customer on hold to check the product details,agent puts the customer on hold to check the product details,hold_wait
+589,10,standalone,square,Agent puts the customer on hold to check for discounts,agent puts the customer on hold to check for discounts,hold_wait
+590,8,standalone,round,Agent puts the customer on hold for a minute and checks the system,agent puts the customer on hold for a minute and checks the system,hold_wait
+591,6,standalone,round,Agent puts the customer on hold for a minute while checking the policy,agent puts the customer on hold for a minute while checking the policy,hold_wait
+592,9,standalone,round,Customer is put on hold,customer is put on hold,hold_wait
+592,16,standalone,round,Customer is transferred to the exchange specialist,customer is transferred to the exchange specialist,handoff
+592,21,standalone,round,Customer is put on hold,customer is put on hold,hold_wait
+592,34,standalone,round,Customer is put on hold,customer is put on hold,hold_wait
+593,5,standalone,square,Agent puts the customer on hold to check the order details,agent puts the customer on hold to check the order details,hold_wait
+596,11,inline,round,puts the customer on hold for a few minutes to check the manual,puts the customer on hold for a few minutes to check the manual,hold_wait
+596,11,standalone,round,Customer follows the steps given by the agent,customer follows the steps given by the agent,customer_action
+597,11,standalone,round,Customer on hold for 2-3 minutes,customer on hold for 2-3 minutes,hold_wait
+597,15,inline,round,pause,pause,elapsed_time
+598,12,standalone,round,Agent checks the system and finds that the cashback offer is not being applied due to a technical glitch.,agent checks the system and finds that the cashback offer is not being applied due to a technical glitch,service_action
+599,13,inline,round,puts the customer on hold for a few minutes,puts the customer on hold for a few minutes,hold_wait
+599,19,inline,round,puts the customer on hold for a few minutes,puts the customer on hold for a few minutes,hold_wait
+599,23,inline,round,transfers the call to the supervisor,transfers the call to the supervisor,handoff
+599,26,inline,round,puts the customer on hold for a few minutes,puts the customer on hold for a few minutes,hold_wait
+603,5,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+603,8,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+603,13,standalone,square,Agent generates the discount code and provides it to the customer,agent generates the discount code and provides it to the customer,service_action
+604,5,inline,round,OTP,otp,non_event
+606,4,inline,round,Agent puts the call on hold for a minute.,agent puts the call on hold for a minute,hold_wait
+607,12,standalone,round,Customer is put on hold for a few minutes.,customer is put on hold for a few minutes,hold_wait
+611,10,standalone,round,Customer is put on hold for a minute.,customer is put on hold for a minute,hold_wait
+613,2,inline,round,CoD,cod,non_event
+614,5,standalone,square,Agent puts the customer on hold to check the order status,agent puts the customer on hold to check the order status,hold_wait
+614,8,standalone,square,Agent puts the customer on hold to check the delivery status,agent puts the customer on hold to check the delivery status,hold_wait
+614,13,standalone,square,Agent puts the customer on hold to check the delivery options,agent puts the customer on hold to check the delivery options,hold_wait
+615,6,inline,round,One Time Password,one time password,non_event
+617,5,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+618,5,standalone,square,Agent puts the customer on hold briefly to look up the information,agent puts the customer on hold briefly to look up the information,hold_wait
+618,10,standalone,square,Agent puts the customer on hold briefly to check the policy,agent puts the customer on hold briefly to check the policy,hold_wait
+619,5,inline,round,After a few minutes,after a few minutes,elapsed_time
+619,9,inline,round,After a few minutes,after a few minutes,elapsed_time
+620,2,inline,round,OTG,otg,non_event
+621,4,standalone,round,Customer is put on hold for a minute.,customer is put on hold for a minute,hold_wait
+621,9,standalone,round,Customer is put on hold for a minute.,customer is put on hold for a minute,hold_wait
+622,5,standalone,round,Agent puts the customer on hold for two minutes,agent puts the customer on hold for two minutes,hold_wait
+622,10,standalone,round,Agent reactivates the customer's account,agent reactivates the customer's account,service_action
+622,12,standalone,round,Customer tries logging in and confirms that it's working,customer tries logging in and confirms that it's working,customer_action
+623,5,standalone,square,Agent puts the customer on hold to check the order details,agent puts the customer on hold to check the order details,hold_wait
+626,7,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+626,9,standalone,round,Customer clears the cache and cookies,customer clears the cache and cookies,customer_action
+627,9,inline,square,puts the customer on hold and checks the troubleshooting steps,puts the customer on hold and checks the troubleshooting steps,hold_wait
+629,5,standalone,square,Agent puts the customer on hold briefly to check the issue,agent puts the customer on hold briefly to check the issue,hold_wait
+629,8,standalone,square,Agent puts the customer on hold briefly to check the issue,agent puts the customer on hold briefly to check the issue,hold_wait
+631,5,standalone,square,After a brief hold,after a brief hold,hold_wait
+632,5,standalone,square,Agent puts the customer on hold briefly to look up the information,agent puts the customer on hold briefly to look up the information,hold_wait
+632,10,standalone,square,Agent puts the customer on hold briefly to check with the senior team members,agent puts the customer on hold briefly to check with the senior team members,hold_wait
+632,13,standalone,square,Agent puts the customer on hold briefly to check the policy,agent puts the customer on hold briefly to check the policy,hold_wait
+633,8,standalone,round,Agent puts the customer on hold and checks with the team,agent puts the customer on hold and checks with the team,hold_wait
+633,12,standalone,round,Agent checks with the team,agent checks with the team,service_action
+635,16,inline,asterisk,hangs up,hangs up,call_end
+635,17,inline,asterisk,sighs,sighs,affective_cue
+636,5,inline,round,pause,pause,elapsed_time
+637,7,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+638,15,standalone,round,Customer is put on hold for a few minutes.,customer is put on hold for a few minutes,hold_wait
+641,1,inline,round,OTG,otg,non_event
+641,6,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+642,5,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+642,10,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+643,8,standalone,round,Agent puts the customer on hold and consults with the supervisor,agent puts the customer on hold and consults with the supervisor,hold_wait
+643,15,standalone,round,Agent puts the customer on hold and checks for nearby locations,agent puts the customer on hold and checks for nearby locations,hold_wait
+644,5,standalone,square,After a brief hold,after a brief hold,hold_wait
+644,8,standalone,square,After a brief hold,after a brief hold,hold_wait
+645,2,inline,round,OTG,otg,non_event
+645,2,inline,round,CoD,cod,non_event
+646,7,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+648,5,standalone,square,Agent puts the customer on hold to check the account details,agent puts the customer on hold to check the account details,hold_wait
+648,10,standalone,square,Agent puts the customer on hold to reset the password,agent puts the customer on hold to reset the password,hold_wait
+652,8,standalone,round,Agent puts the customer on hold for two minutes,agent puts the customer on hold for two minutes,hold_wait
+652,15,standalone,round,Agent puts the customer on hold for three minutes,agent puts the customer on hold for three minutes,hold_wait
+653,5,inline,round,123,123,non_event
+653,19,inline,round,123,123,non_event
+653,21,standalone,round,Customer checks the email and phone,customer checks the email and phone,customer_action
+653,25,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+654,10,inline,round,a few minutes pass,a few minutes pass,elapsed_time
+655,2,inline,round,OTG,otg,non_event
+656,7,standalone,round,Customer is put on hold for a few minutes while the agent checks the return policy,customer is put on hold for a few minutes while the agent checks the return policy,hold_wait
+657,5,standalone,square,Agent puts the customer on hold for a minute,agent puts the customer on hold for a minute,hold_wait
+658,5,standalone,round,Customer is on hold for a minute.,customer is on hold for a minute,hold_wait
+660,5,standalone,square,Agent puts the customer on hold and checks the account details and speaker information,agent puts the customer on hold and checks the account details and speaker information,hold_wait
+660,9,standalone,square,Customer tries to verify the mobile number and email ID,customer tries to verify the mobile number and email id,customer_action
+660,12,standalone,square,Customer changes the email ID linked to the account,customer changes the email id linked to the account,customer_action
+661,10,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+661,15,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+661,20,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+662,7,standalone,square,Agent puts the customer on hold to check the account details,agent puts the customer on hold to check the account details,hold_wait
+664,8,standalone,round,Agent transfers the call to the shipping team.,agent transfers the call to the shipping team,handoff
+664,15,standalone,round,Customer is put on hold for a few minutes.,customer is put on hold for a few minutes,hold_wait
+665,8,inline,round,After a few seconds,after a few seconds,elapsed_time
+666,5,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+667,5,standalone,round,Customer on hold for 2 minutes,customer on hold for 2 minutes,hold_wait
+667,11,standalone,round,Customer tries to create an account but faces an error message,customer tries to create an account but faces an error message,customer_action
+667,17,standalone,round,Customer on hold for 2 minutes,customer on hold for 2 minutes,hold_wait
+667,19,standalone,round,Customer checks the email and successfully resets the password,customer checks the email and successfully resets the password,customer_action
+668,5,standalone,round,Customer is put on hold,customer is put on hold,hold_wait
+669,11,inline,round,puts the customer on hold for a few minutes to check the status,puts the customer on hold for a few minutes to check the status,hold_wait
+670,5,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+671,9,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+671,17,inline,asterisk,hangs up,hangs up,call_end
+673,7,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+673,10,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+674,4,standalone,round,Customer is put on hold for a few minutes.,customer is put on hold for a few minutes,hold_wait
+675,5,standalone,square,After a brief hold,after a brief hold,hold_wait
+675,14,standalone,square,After a brief hold,after a brief hold,hold_wait
+675,19,standalone,square,After a brief hold,after a brief hold,hold_wait
+676,5,standalone,square,Agent puts the customer on hold to check the refund status,agent puts the customer on hold to check the refund status,hold_wait
+677,7,standalone,round,Customer on hold for 1-2 minutes,customer on hold for 1-2 minutes,hold_wait
+680,5,standalone,round,Customer on hold for 2 minutes,customer on hold for 2 minutes,hold_wait
+681,4,standalone,round,Customer is put on hold for a minute.,customer is put on hold for a minute,hold_wait
+681,13,standalone,round,Customer is transferred to the store locator team.,customer is transferred to the store locator team,handoff
+681,18,standalone,round,Customer is put on hold for a minute.,customer is put on hold for a minute,hold_wait
+681,23,standalone,round,Customer hangs up.,customer hangs up,call_end
+681,24,standalone,round,Customer has hung up.,customer has hung up,call_end
+682,4,standalone,round,Customer is put on hold for a few minutes.,customer is put on hold for a few minutes,hold_wait
+683,7,standalone,round,Agent places the customer on hold for a few minutes while they investigate the issue.,agent places the customer on hold for a few minutes while they investigate the issue,hold_wait
+685,6,standalone,square,After a brief hold,after a brief hold,hold_wait
+686,5,inline,round,puts customer on hold for a few minutes,puts customer on hold for a few minutes,hold_wait
+686,8,inline,round,pause,pause,elapsed_time
+687,5,standalone,square,Agent puts the customer on hold to check the account details,agent puts the customer on hold to check the account details,hold_wait
+687,16,standalone,square,Agent puts the customer on hold to check the purchase date,agent puts the customer on hold to check the purchase date,hold_wait
+688,10,standalone,square,After a few minutes,after a few minutes,elapsed_time
+690,7,inline,round,Agent puts the customer on hold for a moment to check the information,agent puts the customer on hold for a moment to check the information,hold_wait
+690,12,inline,round,Agent puts the customer on hold for a moment to check the information,agent puts the customer on hold for a moment to check the information,hold_wait
+691,11,inline,round,Customer puts the call on hold for a minute.,customer puts the call on hold for a minute,hold_wait
+693,1,inline,round,OTG,otg,non_event
+693,4,standalone,round,Customer is put on hold,customer is put on hold,hold_wait
+694,12,standalone,square,Agent puts the customer on hold briefly to check the details,agent puts the customer on hold briefly to check the details,hold_wait
+697,8,standalone,round,Agent puts the customer on hold for a minute,agent puts the customer on hold for a minute,hold_wait
+698,6,standalone,round,Agent puts the customer on hold for a few minutes to check the availability and delivery options,agent puts the customer on hold for a few minutes to check the availability and delivery options,hold_wait
+701,3,inline,round,CoD,cod,non_event
+701,6,inline,round,555,555,non_event
+702,9,inline,round,RMA,rma,non_event
+704,8,standalone,square,Customer enters the code and completes the verification process,customer enters the code and completes the verification process,customer_action
+705,5,standalone,square,Agent puts the customer on hold and checks the order details,agent puts the customer on hold and checks the order details,hold_wait
+705,10,standalone,square,Agent sends a new verification code and waits for the customer to receive it,agent sends a new verification code and waits for the customer to receive it,hold_wait
+705,12,standalone,square,Agent verifies the customer's mobile number and email address,agent verifies the customer's mobile number and email address,service_action
+706,5,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+707,4,inline,round,555,555,non_event
+707,8,inline,round,555,555,non_event
+707,10,standalone,round,Customer tries logging in again,customer tries logging in again,customer_action
+708,10,standalone,round,Customer is on hold for a minute,customer is on hold for a minute,hold_wait
+709,5,standalone,round,Customer on hold for a few minutes,customer on hold for a few minutes,hold_wait
+710,5,standalone,square,Agent puts the customer on hold to check the ongoing offers,agent puts the customer on hold to check the ongoing offers,hold_wait
+711,5,standalone,square,Agent puts the customer on hold to check the delivery charges,agent puts the customer on hold to check the delivery charges,hold_wait
+711,8,standalone,square,Agent puts the customer on hold to check the estimated delivery date,agent puts the customer on hold to check the estimated delivery date,hold_wait
+713,9,inline,round,Agent puts the customer on hold for a few minutes and confirms with the senior team member,agent puts the customer on hold for a few minutes and confirms with the senior team member,hold_wait
+714,10,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+715,4,standalone,round,Customer is put on hold for a minute.,customer is put on hold for a minute,hold_wait
+717,4,standalone,round,Customer is put on hold for a few minutes.,customer is put on hold for a few minutes,hold_wait
+719,12,inline,round,987,987,non_event
+721,6,standalone,square,After a brief hold,after a brief hold,hold_wait
+722,4,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+723,11,standalone,square,Agent transfers the call to the senior agent,agent transfers the call to the senior agent,handoff
+723,14,standalone,square,After a few minutes of hold time,after a few minutes of hold time,hold_wait
+724,5,inline,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+725,13,inline,round,Agent puts the customer on hold to check the website,agent puts the customer on hold to check the website,hold_wait
+726,7,standalone,round,Customer is on hold for a minute,customer is on hold for a minute,hold_wait
+726,13,standalone,round,Customer is on hold for a minute,customer is on hold for a minute,hold_wait
+726,14,standalone,round,Customer is transferred to the supervisor,customer is transferred to the supervisor,handoff
+726,17,inline,round,The supervisor checks the order details,the supervisor checks the order details,service_action
+728,9,standalone,round,Customer is on hold for a few minutes,customer is on hold for a few minutes,hold_wait
+730,7,inline,round,Customer is put on hold,customer is put on hold,hold_wait
+730,15,inline,round,Customer is put on hold,customer is put on hold,hold_wait
+731,13,standalone,square,Agent puts the customer on hold to check the account details,agent puts the customer on hold to check the account details,hold_wait
+732,4,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+732,7,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+732,10,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+733,6,standalone,asterisk,Agent puts the customer on hold for a minute,agent puts the customer on hold for a minute,hold_wait
+734,5,inline,round,Customer is put on hold,customer is put on hold,hold_wait
+734,9,standalone,round,Customer is put on hold,customer is put on hold,hold_wait
+735,6,standalone,square,After a brief hold,after a brief hold,hold_wait
+735,13,standalone,square,After a brief hold,after a brief hold,hold_wait
+735,17,standalone,square,After a brief hold,after a brief hold,hold_wait
+735,21,standalone,square,After a brief hold,after a brief hold,hold_wait
+736,9,standalone,round,After a few minutes,after a few minutes,elapsed_time
+737,6,standalone,round,Customer is put on hold for a few minutes.,customer is put on hold for a few minutes,hold_wait
+738,5,inline,round,Customer is put on hold,customer is put on hold,hold_wait
+739,11,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+742,6,standalone,round,Agent puts the customer on hold and checks the website,agent puts the customer on hold and checks the website,hold_wait
+743,7,standalone,round,After a few minutes,after a few minutes,elapsed_time
+743,13,standalone,round,After a few minutes,after a few minutes,elapsed_time
+744,5,standalone,square,Agent puts the customer on hold briefly to check the order status,agent puts the customer on hold briefly to check the order status,hold_wait
+744,8,standalone,square,Agent puts the customer on hold briefly to check the shipping details,agent puts the customer on hold briefly to check the shipping details,hold_wait
+746,16,standalone,round,Agent transfers the call to the technical support team,agent transfers the call to the technical support team,handoff
+746,29,standalone,round,Customer hangs up,customer hangs up,call_end
+747,15,standalone,square,Agent transfers the call to the supervisor,agent transfers the call to the supervisor,handoff
+747,18,standalone,square,Supervisor puts the customer on hold to check with the team,supervisor puts the customer on hold to check with the team,hold_wait
+748,6,standalone,round,"Agent puts the call on hold, checks with the delivery team, and comes back on the line.","agent puts the call on hold, checks with the delivery team, and comes back on the line",hold_wait
+749,5,standalone,square,Agent puts the customer on hold to check the account details,agent puts the customer on hold to check the account details,hold_wait
+751,8,standalone,square,Agent puts the customer on hold briefly to investigate the issue,agent puts the customer on hold briefly to investigate the issue,hold_wait
+751,12,standalone,square,Agent puts the customer on hold momentarily to resend the invoices,agent puts the customer on hold momentarily to resend the invoices,hold_wait
+753,7,standalone,square,Agent transfers the call to the exchange team,agent transfers the call to the exchange team,handoff
+753,18,standalone,square,The exchange team transfers the call back to the agent,the exchange team transfers the call back to the agent,handoff
+754,5,inline,round,pause,pause,elapsed_time
+754,16,inline,round,123,123,non_event
+755,5,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+755,14,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+756,9,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+757,5,standalone,square,Agent puts the customer on hold for a minute,agent puts the customer on hold for a minute,hold_wait
+757,8,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+759,1,inline,round,OTG,otg,non_event
+759,4,standalone,round,Customer is put on hold for a few minutes.,customer is put on hold for a few minutes,hold_wait
+760,6,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+761,4,standalone,round,Customer is put on hold,customer is put on hold,hold_wait
+762,5,standalone,square,Agent puts the customer on hold to check the order status,agent puts the customer on hold to check the order status,hold_wait
+762,10,standalone,square,Agent puts the customer on hold to check for any issues,agent puts the customer on hold to check for any issues,hold_wait
+764,6,standalone,round,Customer is put on hold for a few minutes.,customer is put on hold for a few minutes,hold_wait
+773,5,standalone,square,Agent puts the customer on hold and checks the order status,agent puts the customer on hold and checks the order status,hold_wait
+774,11,standalone,square,Agent puts the customer on hold to update the email address,agent puts the customer on hold to update the email address,hold_wait
+776,7,standalone,round,Customer on hold for two minutes,customer on hold for two minutes,hold_wait
+776,10,standalone,round,Customer on hold for one minute,customer on hold for one minute,hold_wait
+776,17,standalone,round,Customer hangs up,customer hangs up,call_end
+780,7,standalone,round,Customer on hold for a minute,customer on hold for a minute,hold_wait
+783,8,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+787,6,standalone,round,Customer is put on hold for a few minutes.,customer is put on hold for a few minutes,hold_wait
+788,5,inline,round,Agent puts the customer on hold for a minute,agent puts the customer on hold for a minute,hold_wait
+788,7,inline,round,Agent puts the customer on hold for another minute,agent puts the customer on hold for another minute,hold_wait
+789,5,standalone,square,Agent puts the customer on hold for a few minutes while checking the order status,agent puts the customer on hold for a few minutes while checking the order status,hold_wait
+793,5,standalone,square,Agent puts the customer on hold briefly to check the order details,agent puts the customer on hold briefly to check the order details,hold_wait
+793,8,standalone,square,Agent puts the customer on hold briefly to check with the billing team,agent puts the customer on hold briefly to check with the billing team,hold_wait
+794,7,standalone,round,Customer is on hold for a couple of minutes,customer is on hold for a couple of minutes,hold_wait
+796,7,standalone,square,Junior agent puts the customer on hold to check the manual,junior agent puts the customer on hold to check the manual,hold_wait
+796,14,standalone,square,Junior agent puts the customer on hold to check the order details,junior agent puts the customer on hold to check the order details,hold_wait
+797,8,standalone,round,Agent puts the customer on hold and investigates the issue,agent puts the customer on hold and investigates the issue,hold_wait
+798,5,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+799,5,standalone,square,Agent puts the customer on hold to check the order details,agent puts the customer on hold to check the order details,hold_wait
+799,17,standalone,square,Customer puts the call on hold to clear the browser cache and cookies,customer puts the call on hold to clear the browser cache and cookies,hold_wait
+800,5,standalone,square,Agent puts the customer on hold to check the order details,agent puts the customer on hold to check the order details,hold_wait
+801,5,standalone,square,Agent puts the customer on hold to check the account details,agent puts the customer on hold to check the account details,hold_wait
+801,14,standalone,square,Agent puts the customer on hold to make the changes to the account,agent puts the customer on hold to make the changes to the account,hold_wait
+802,6,standalone,round,After a few minutes,after a few minutes,elapsed_time
+803,5,standalone,square,Agent puts the customer on hold to check the order details,agent puts the customer on hold to check the order details,hold_wait
+803,10,standalone,square,Agent puts the customer on hold to check the availability of the monitor,agent puts the customer on hold to check the availability of the monitor,hold_wait
+804,7,standalone,square,Agent puts the customer on hold briefly to look up the information,agent puts the customer on hold briefly to look up the information,hold_wait
+805,7,standalone,round,Agent puts the customer on hold for a few minutes.,agent puts the customer on hold for a few minutes,hold_wait
+806,5,standalone,square,Agent puts the customer on hold to check the availability of the washing machine,agent puts the customer on hold to check the availability of the washing machine,hold_wait
+806,10,standalone,square,Agent puts the customer on hold to check the inventory for similar products,agent puts the customer on hold to check the inventory for similar products,hold_wait
+806,15,standalone,square,Agent puts the customer on hold to process the order,agent puts the customer on hold to process the order,hold_wait
+808,10,standalone,round,Agent puts the customer on hold for a minute and checks with the senior team members,agent puts the customer on hold for a minute and checks with the senior team members,hold_wait
+811,7,standalone,square,After a brief hold,after a brief hold,hold_wait
+811,9,standalone,square,After a few minutes,after a few minutes,elapsed_time
+812,5,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+813,8,standalone,round,After a few minutes,after a few minutes,elapsed_time
+815,8,standalone,square,Agent puts the customer on hold and checks the details,agent puts the customer on hold and checks the details,hold_wait
+815,11,standalone,square,Agent checks the details and initiates the return process,agent checks the details and initiates the return process,service_action
+816,6,standalone,round,Customer is put on hold for a minute.,customer is put on hold for a minute,hold_wait
+817,5,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+817,12,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+817,15,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+818,8,standalone,round,Agent puts the customer on hold and checks the status of the order,agent puts the customer on hold and checks the status of the order,hold_wait
+819,4,standalone,round,Customer is put on hold,customer is put on hold,hold_wait
+822,5,standalone,square,Agent puts the customer on hold briefly to look up the information,agent puts the customer on hold briefly to look up the information,hold_wait
+825,5,inline,round,After a few minutes,after a few minutes,elapsed_time
+827,11,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+828,9,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+828,12,standalone,square,Agent updates the order and confirms the details with the customer,agent updates the order and confirms the details with the customer,service_action
+830,5,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+830,8,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+830,11,standalone,square,Agent troubleshoots the issue and provides assistance to the customer,agent troubleshoots the issue and provides assistance to the customer,service_action
+832,7,standalone,square,Agent puts the customer on hold briefly to check the issue,agent puts the customer on hold briefly to check the issue,hold_wait
+832,12,standalone,square,Agent transfers the call to the supervisor,agent transfers the call to the supervisor,handoff
+832,15,standalone,square,Supervisor puts the customer on hold briefly to check the issue,supervisor puts the customer on hold briefly to check the issue,hold_wait
+833,5,standalone,square,Agent puts the customer on hold to check the order details,agent puts the customer on hold to check the order details,hold_wait
+836,11,standalone,round,Customer is put on hold for a minute.,customer is put on hold for a minute,hold_wait
+836,13,inline,round,Customer tries to change the password.,customer tries to change the password,customer_action
+838,4,standalone,round,Customer is put on hold for a minute.,customer is put on hold for a minute,hold_wait
+839,5,standalone,square,Agent puts the customer on hold to check the order details,agent puts the customer on hold to check the order details,hold_wait
+839,10,standalone,square,Agent sends the invoice to the customer's email address,agent sends the invoice to the customer's email address,service_action
+840,7,standalone,round,Customer is put on hold,customer is put on hold,hold_wait
+840,16,standalone,round,Customer receives the code and provides it to the agent,customer receives the code and provides it to the agent,customer_action
+840,17,standalone,round,Customer is put on hold,customer is put on hold,hold_wait
+841,5,standalone,square,Agent puts the customer on hold briefly to investigate the issue,agent puts the customer on hold briefly to investigate the issue,hold_wait
+841,8,standalone,square,Agent puts the customer on hold momentarily to verify the refund status,agent puts the customer on hold momentarily to verify the refund status,hold_wait
+842,11,standalone,round,Customer is transferred to the account information specialist,customer is transferred to the account information specialist,handoff
+842,16,standalone,round,Customer is put on hold,customer is put on hold,hold_wait
+842,19,standalone,round,Customer is put on hold,customer is put on hold,hold_wait
+843,6,standalone,round,Agent puts the customer on hold for a minute while checking the return policy,agent puts the customer on hold for a minute while checking the return policy,hold_wait
+844,5,inline,round,Customer is put on hold,customer is put on hold,hold_wait
+844,11,inline,round,Customer is put on hold,customer is put on hold,hold_wait
+844,13,inline,round,Customer is put on hold,customer is put on hold,hold_wait
+845,5,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+845,8,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+846,7,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+848,4,standalone,round,Customer is put on hold,customer is put on hold,hold_wait
+849,7,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+849,14,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+850,8,inline,round,Sighs,sighs,affective_cue
+850,8,standalone,round,Agent puts the customer on hold and contacts the shipping partner,agent puts the customer on hold and contacts the shipping partner,hold_wait
+850,12,standalone,round,Agent puts the customer on hold and discusses the issue with the supervisor,agent puts the customer on hold and discusses the issue with the supervisor,hold_wait
+851,11,standalone,round,Agent puts the customer on hold for a minute while checking the status of the order,agent puts the customer on hold for a minute while checking the status of the order,hold_wait
+852,8,standalone,round,"Agent puts the call on hold, checks with the billing team, and comes back on the line.","agent puts the call on hold, checks with the billing team, and comes back on the line",hold_wait
+854,7,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+854,10,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+855,6,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+855,11,standalone,round,Customer receives the code and provides it to the agent,customer receives the code and provides it to the agent,customer_action
+855,13,inline,round,Customer tries to log in,customer tries to log in,customer_action
+857,16,standalone,round,Customer is put on hold,customer is put on hold,hold_wait
+860,5,standalone,square,Agent checks the details of the order,agent checks the details of the order,service_action
+860,10,standalone,square,Agent confirms the customer's contact details and address,agent confirms the customer's contact details and address,service_action
+861,8,standalone,round,Agent puts the customer on hold and contacts the delivery service provider,agent puts the customer on hold and contacts the delivery service provider,hold_wait
+862,10,standalone,square,After a brief hold,after a brief hold,hold_wait
+862,20,standalone,square,After a few minutes,after a few minutes,elapsed_time
+863,7,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+864,5,inline,round,CoD,cod,non_event
+864,15,standalone,square,Agent puts the customer on hold and transfers the call to the supervisor,agent puts the customer on hold and transfers the call to the supervisor,handoff
+864,21,standalone,square,Supervisor puts the customer on hold and checks the status of the refund,supervisor puts the customer on hold and checks the status of the refund,hold_wait
+865,5,standalone,square,Agent puts the customer on hold to check the order details,agent puts the customer on hold to check the order details,hold_wait
+866,8,standalone,round,On hold for a minute,on hold for a minute,hold_wait
+869,6,standalone,round,Customer on hold for a few minutes,customer on hold for a few minutes,hold_wait
+869,13,inline,round,after a few minutes,after a few minutes,elapsed_time
+871,11,standalone,square,After a brief hold,after a brief hold,hold_wait
+873,12,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+874,1,inline,round,OTG,otg,non_event
+875,5,inline,round,puts the customer on hold for a few minutes,puts the customer on hold for a few minutes,hold_wait
+875,10,inline,round,puts the customer on hold for a few minutes,puts the customer on hold for a few minutes,hold_wait
+875,17,standalone,square,Agent transfers the call to the supervisor,agent transfers the call to the supervisor,handoff
+875,22,inline,round,puts the customer on hold for a few minutes,puts the customer on hold for a few minutes,hold_wait
+876,5,standalone,square,Agent puts the customer on hold to check the account details,agent puts the customer on hold to check the account details,hold_wait
+876,12,standalone,square,Agent puts the customer on hold to check the account details,agent puts the customer on hold to check the account details,hold_wait
+876,14,standalone,square,Customer puts the call on hold to check the bank statements,customer puts the call on hold to check the bank statements,hold_wait
+876,18,standalone,square,Agent puts the customer on hold to retrieve the invoices,agent puts the customer on hold to retrieve the invoices,hold_wait
+878,5,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+878,8,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+879,5,standalone,square,Agent puts the customer on hold briefly to look up the information,agent puts the customer on hold briefly to look up the information,hold_wait
+879,9,standalone,square,After a few minutes,after a few minutes,elapsed_time
+879,12,standalone,square,"Customer clicks on the ""Submit"" button","customer clicks on the ""submit"" button",customer_action
+880,13,standalone,round,After a few minutes,after a few minutes,elapsed_time
+881,3,inline,round,frustrated,frustrated,affective_cue
+881,5,inline,round,sighs,sighs,affective_cue
+881,7,inline,round,checks,checks,customer_action
+881,9,inline,round,tries,tries,customer_action
+881,11,inline,round,reluctantly,reluctantly,affective_cue
+881,12,standalone,round,Customer is on hold for a few minutes,customer is on hold for a few minutes,hold_wait
+881,16,inline,round,grumpily,grumpily,affective_cue
+882,7,standalone,round,Agent puts customer on hold for a few minutes,agent puts customer on hold for a few minutes,hold_wait
+884,6,standalone,round,Agent puts the customer on hold for a minute while checking the customer's order and the warranty policy,agent puts the customer on hold for a minute while checking the customer's order and the warranty policy,hold_wait
+885,9,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+886,7,standalone,square,After a few minutes,after a few minutes,elapsed_time
+886,15,standalone,square,After a few minutes,after a few minutes,elapsed_time
+889,5,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+889,8,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+890,12,standalone,round,Agent puts the customer on hold for a few minutes to check the account details,agent puts the customer on hold for a few minutes to check the account details,hold_wait
+891,5,standalone,round,Customer on hold for a few minutes,customer on hold for a few minutes,hold_wait
+892,6,standalone,square,After a brief hold,after a brief hold,hold_wait
+895,10,standalone,square,The agent puts the customer on hold and checks the eligibility for return or exchange,the agent puts the customer on hold and checks the eligibility for return or exchange,hold_wait
+895,14,standalone,square,The customer tries the troubleshooting steps,the customer tries the troubleshooting steps,customer_action
+896,5,standalone,round,Agent puts the customer on hold for two minutes,agent puts the customer on hold for two minutes,hold_wait
+896,9,standalone,round,Agent puts the customer on hold for three minutes,agent puts the customer on hold for three minutes,hold_wait
+897,10,standalone,round,After a few minutes,after a few minutes,elapsed_time
+899,5,standalone,square,Agent puts the customer on hold to check the refund status,agent puts the customer on hold to check the refund status,hold_wait
+901,8,standalone,square,Agent puts the customer on hold to investigate the issue,agent puts the customer on hold to investigate the issue,hold_wait
+902,7,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+902,21,inline,asterisk,hangs up,hangs up,call_end
+903,5,standalone,round,Customer on hold for a minute,customer on hold for a minute,hold_wait
+903,7,inline,round,Customer checks the statement,customer checks the statement,customer_action
+904,5,inline,round,After a few minutes,after a few minutes,elapsed_time
+905,5,standalone,square,Agent transfers the call to the Returns and Exchanges team,agent transfers the call to the returns and exchanges team,handoff
+906,5,standalone,square,Agent puts the customer on hold to check the order details,agent puts the customer on hold to check the order details,hold_wait
+907,4,inline,round,pause,pause,elapsed_time
+907,6,inline,round,pause,pause,elapsed_time
+907,8,inline,round,pause,pause,elapsed_time
+908,7,standalone,square,Agent puts the customer on hold to check the issue,agent puts the customer on hold to check the issue,hold_wait
+908,12,standalone,square,Agent initiates the OTP delivery process from her end,agent initiates the otp delivery process from her end,service_action
+909,5,inline,round,Customer is put on hold,customer is put on hold,hold_wait
+909,9,inline,round,Customer is put on hold,customer is put on hold,hold_wait
+909,11,inline,round,Customer is put on hold,customer is put on hold,hold_wait
+909,13,inline,round,Customer is put on hold,customer is put on hold,hold_wait
+911,5,standalone,round,Customer is on hold for a minute.,customer is on hold for a minute,hold_wait
+911,10,standalone,round,Customer is on hold for a minute.,customer is on hold for a minute,hold_wait
+913,5,standalone,square,Agent checks the return policy for the product,agent checks the return policy for the product,service_action
+914,5,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+914,8,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+915,6,standalone,round,Agent puts the customer on hold for a few minutes while checking the order status,agent puts the customer on hold for a few minutes while checking the order status,hold_wait
+916,6,standalone,round,Customer is put on hold for a few minutes.,customer is put on hold for a few minutes,hold_wait
+916,13,standalone,round,Customer is transferred to a more experienced team member.,customer is transferred to a more experienced team member,handoff
+916,16,standalone,round,Customer is put on hold for a few minutes.,customer is put on hold for a few minutes,hold_wait
+917,7,standalone,round,Customer tries to verify the mobile number but fails to receive the verification code.,customer tries to verify the mobile number but fails to receive the verification code,customer_action
+917,11,standalone,round,Customer is put on hold for a minute.,customer is put on hold for a minute,hold_wait
+917,13,standalone,round,Customer tries again and receives the verification code.,customer tries again and receives the verification code,customer_action
+917,16,standalone,round,Customer verifies the mobile number successfully.,customer verifies the mobile number successfully,customer_action
+919,5,standalone,square,Agent puts the customer on hold briefly to look up the information,agent puts the customer on hold briefly to look up the information,hold_wait
+919,13,standalone,square,Customer tries the troubleshooting steps,customer tries the troubleshooting steps,customer_action
+923,9,standalone,square,Agent puts the customer on hold briefly to reset the password,agent puts the customer on hold briefly to reset the password,hold_wait
+925,5,standalone,square,Agent puts the call on hold,agent puts the call on hold,hold_wait
+925,5,standalone,square,After a few minutes,after a few minutes,elapsed_time
+925,12,standalone,square,Agent transfers the call to the supervisor,agent transfers the call to the supervisor,handoff
+925,15,standalone,square,Supervisor puts the call on hold,supervisor puts the call on hold,hold_wait
+925,15,standalone,square,After a few minutes,after a few minutes,elapsed_time
+926,7,standalone,round,After a few minutes,after a few minutes,elapsed_time
+928,16,inline,round,After a few minutes,after a few minutes,elapsed_time
+930,5,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+931,7,inline,square,country code,country code,non_event
+931,7,inline,square,phone number,phone number,non_event
+933,5,standalone,square,Agent puts the customer on hold to check the status,agent puts the customer on hold to check the status,hold_wait
+933,10,standalone,square,Agent puts the customer on hold to check the bank details,agent puts the customer on hold to check the bank details,hold_wait
+934,8,standalone,round,After a few minutes,after a few minutes,elapsed_time
+934,12,inline,round,a brief hold,a brief hold,hold_wait
+935,9,standalone,square,Agent puts the customer on hold and checks the account details,agent puts the customer on hold and checks the account details,hold_wait
+935,12,standalone,square,Agent sends the verification code to the customer's mobile number,agent sends the verification code to the customer's mobile number,service_action
+935,16,standalone,square,Agent updates the email ID on the account,agent updates the email id on the account,service_action
+936,5,standalone,square,Agent puts the customer on hold briefly to check the order details,agent puts the customer on hold briefly to check the order details,hold_wait
+937,5,inline,round,Customer is put on hold,customer is put on hold,hold_wait
+938,5,standalone,round,Customer is put on hold for 2 minutes,customer is put on hold for 2 minutes,hold_wait
+938,12,standalone,round,Customer is transferred to the Returns and Refunds team,customer is transferred to the returns and refunds team,handoff
+939,12,standalone,round,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+939,14,standalone,round,After a few minutes,after a few minutes,elapsed_time
+939,19,inline,round,123,123,non_event
+939,25,standalone,round,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+939,27,standalone,round,After a few minutes,after a few minutes,elapsed_time
+940,5,standalone,square,After a brief hold,after a brief hold,hold_wait
+941,4,inline,round,Customer is put on hold for a few minutes.,customer is put on hold for a few minutes,hold_wait
+941,8,inline,round,Customer is put on hold for a few minutes.,customer is put on hold for a few minutes,hold_wait
+943,5,inline,round,puts customer on hold for a minute,puts customer on hold for a minute,hold_wait
+944,6,standalone,round,Customer is put on hold for a minute.,customer is put on hold for a minute,hold_wait
+947,5,standalone,square,Agent puts the customer on hold for a minute,agent puts the customer on hold for a minute,hold_wait
+948,5,standalone,square,Agent puts the customer on hold briefly to look up the information,agent puts the customer on hold briefly to look up the information,hold_wait
+953,5,standalone,square,Agent puts the customer on hold briefly to investigate the issue,agent puts the customer on hold briefly to investigate the issue,hold_wait
+954,7,standalone,square,After a few minutes,after a few minutes,elapsed_time
+954,12,standalone,square,After a few minutes,after a few minutes,elapsed_time
+956,5,standalone,square,Agent puts the customer on hold to check the order details,agent puts the customer on hold to check the order details,hold_wait
+956,12,standalone,square,Agent puts the customer on hold to check the return details,agent puts the customer on hold to check the return details,hold_wait
+957,5,standalone,round,Customer on hold for 2 minutes,customer on hold for 2 minutes,hold_wait
+957,14,standalone,round,Customer on hold for 3 minutes,customer on hold for 3 minutes,hold_wait
+958,4,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+960,7,standalone,round,Customer is put on hold for two minutes,customer is put on hold for two minutes,hold_wait
+961,7,standalone,round,Customer is on hold for a couple of minutes,customer is on hold for a couple of minutes,hold_wait
+962,5,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+962,10,standalone,square,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+962,13,standalone,square,Agent transfers the call to her supervisor,agent transfers the call to her supervisor,handoff
+962,16,standalone,square,Supervisor puts the customer on hold for a few minutes,supervisor puts the customer on hold for a few minutes,hold_wait
+964,5,standalone,square,Agent puts the customer on hold briefly to check the order status,agent puts the customer on hold briefly to check the order status,hold_wait
+966,11,standalone,round,Customer is on hold for a few minutes,customer is on hold for a few minutes,hold_wait
+967,5,standalone,square,Agent puts the customer on hold to check the order details,agent puts the customer on hold to check the order details,hold_wait
+967,9,standalone,square,Agent transfers the call to the billing department,agent transfers the call to the billing department,handoff
+967,14,standalone,square,Billing Agent puts the customer on hold to check the order details,billing agent puts the customer on hold to check the order details,hold_wait
+968,10,standalone,round,Agent puts the customer on hold for a few minutes,agent puts the customer on hold for a few minutes,hold_wait
+971,5,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+971,9,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+972,7,standalone,round,Customer is put on hold for two minutes,customer is put on hold for two minutes,hold_wait
+972,12,standalone,round,Customer is put on hold for three minutes,customer is put on hold for three minutes,hold_wait
+972,17,standalone,round,Customer is put on hold for five minutes,customer is put on hold for five minutes,hold_wait
+972,23,inline,round,hangs up,hangs up,call_end
+973,9,standalone,round,Customer is put on hold while the agent checks the account details,customer is put on hold while the agent checks the account details,hold_wait
+974,5,standalone,square,Agent puts the customer on hold to check the order details,agent puts the customer on hold to check the order details,hold_wait
+975,9,standalone,round,After a few minutes,after a few minutes,elapsed_time
+976,5,standalone,square,Agent puts the customer on hold for a minute,agent puts the customer on hold for a minute,hold_wait
+978,7,standalone,round,Customer on hold for a minute,customer on hold for a minute,hold_wait
+979,9,standalone,square,Agent puts the customer on hold to check the availability,agent puts the customer on hold to check the availability,hold_wait
+980,7,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+981,5,standalone,square,Agent puts the customer on hold to check the account details,agent puts the customer on hold to check the account details,hold_wait
+981,12,standalone,square,Agent puts the customer on hold to check the model details,agent puts the customer on hold to check the model details,hold_wait
+983,10,standalone,round,After a few minutes,after a few minutes,elapsed_time
+983,11,inline,round,CoD,cod,non_event
+986,5,standalone,square,Agent puts the customer on hold briefly to look up the information,agent puts the customer on hold briefly to look up the information,hold_wait
+986,8,standalone,square,Agent puts the customer on hold and contacts the delivery partner,agent puts the customer on hold and contacts the delivery partner,hold_wait
+987,8,standalone,round,After a few minutes,after a few minutes,elapsed_time
+987,12,inline,round,After a few minutes,after a few minutes,elapsed_time
+988,11,standalone,round,After a few minutes,after a few minutes,elapsed_time
+989,5,standalone,round,Agent puts the customer on hold for two minutes,agent puts the customer on hold for two minutes,hold_wait
+990,5,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+990,14,standalone,round,Customer provides the bank details,customer provides the bank details,customer_action
+992,8,standalone,square,After a brief hold,after a brief hold,hold_wait
+993,9,standalone,round,Customer on hold for 5 minutes,customer on hold for 5 minutes,hold_wait
+993,16,standalone,round,Customer explains the issue,customer explains the issue,customer_action
+993,17,standalone,round,Customer agrees to the appointment,customer agrees to the appointment,customer_action
+995,7,standalone,round,After a few minutes,after a few minutes,elapsed_time
+995,13,standalone,round,After a few minutes,after a few minutes,elapsed_time
+996,7,standalone,round,Customer is put on hold for a minute,customer is put on hold for a minute,hold_wait
+996,10,standalone,round,Customer is put on hold for a few minutes,customer is put on hold for a few minutes,hold_wait
+998,6,standalone,square,Agent puts the customer on hold and checks with the supervisor,agent puts the customer on hold and checks with the supervisor,hold_wait
+999,4,standalone,round,Customer is put on hold,customer is put on hold,hold_wait
+1000,4,standalone,round,Customer is put on hold,customer is put on hold,hold_wait

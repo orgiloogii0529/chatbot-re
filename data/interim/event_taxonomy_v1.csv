@@ -1,0 +1,407 @@
+event_normalized,frequency,conversation_count,event_type,requires_context
+customer is put on hold for a few minutes,106,81,hold_wait,False
+customer is put on hold for a minute,91,75,hold_wait,False
+after a few minutes,84,64,elapsed_time,False
+agent puts the customer on hold for a few minutes,72,52,hold_wait,False
+customer is put on hold,58,35,hold_wait,False
+after a brief hold,35,25,elapsed_time,False
+agent puts the customer on hold to check the order details,25,25,hold_wait,False
+otg,19,19,non_event,False
+agent puts the customer on hold to check the account details,16,15,hold_wait,False
+agent puts the customer on hold briefly to look up the information,16,16,hold_wait,False
+agent puts the customer on hold for a minute,15,14,hold_wait,False
+555,15,11,non_event,False
+pause,14,11,elapsed_time,False
+customer is on hold for a minute,13,8,hold_wait,False
+cod,13,13,non_event,False
+customer on hold for 2 minutes,12,11,hold_wait,False
+agent puts the customer on hold briefly to investigate the issue,9,9,hold_wait,False
+agent puts the customer on hold briefly to check the issue,9,8,hold_wait,False
+agent transfers the call to the supervisor,8,8,handoff,False
+puts the customer on hold for a few minutes,8,4,hold_wait,False
+hangs up,8,8,call_end,False
+customer on hold for a few minutes,8,8,hold_wait,False
+agent puts the customer on hold for two minutes,7,7,hold_wait,False
+customer is on hold for a few minutes,6,5,hold_wait,False
+after a few seconds,6,4,elapsed_time,False
+agent puts the customer on hold for three minutes,6,6,hold_wait,False
+123,6,5,non_event,False
+agent transfers the call to the returns and exchanges team,5,5,handoff,False
+customer on hold for a minute,5,5,hold_wait,False
+customer hangs up,5,5,call_end,False
+agent puts the customer on hold to check the order status,5,5,hold_wait,False
+customer tries to log in,4,3,customer_action,False
+agent checks the status of the order,4,4,service_action,False
+customer on hold for 3 minutes,4,4,hold_wait,False
+customer is on hold for a couple of minutes,4,4,hold_wait,False
+agent puts the customer on hold briefly to check the order details,4,4,hold_wait,False
+agent puts the customer on hold briefly to check the policy,4,4,hold_wait,False
+sighs,4,4,affective_cue,False
+a few minutes later,4,3,elapsed_time,False
+agent puts the customer on hold and checks the order details,3,3,hold_wait,False
+customer is put on hold for two minutes,3,3,hold_wait,False
+agent puts the customer on hold to check the estimated delivery date,3,3,hold_wait,False
+customer receives the code and provides it to the agent,3,3,customer_action,False
+holds for a minute,3,2,hold_wait,False
+customer waits for a minute,3,2,hold_wait,False
+puts customer on hold for a minute,3,3,hold_wait,False
+agent puts the customer on hold to check the availability,2,2,hold_wait,False
+agent puts the customer on hold and checks the order status,2,2,hold_wait,False
+agent puts the customer on hold for a few minutes while he investigates the issue,2,2,hold_wait,False
+agent puts the customer on hold for a few minutes while checking the order status,2,2,hold_wait,False
+agent puts the customer on hold and checks the inventory,2,2,hold_wait,False
+agent puts the customer on hold briefly to check the order status,2,2,hold_wait,False
+agent puts the customer on hold to check the refund status,2,2,hold_wait,False
+returns and exchanges team puts the customer on hold to check the availability,2,2,hold_wait,False
+agent puts the customer on hold and checks the details,2,2,hold_wait,False
+agent puts the customer on hold and consults with a senior team member,2,2,hold_wait,False
+agent puts the customer on hold for a moment to check the information,2,1,hold_wait,False
+agent puts the customer on hold and checks with the more experienced team member,2,2,hold_wait,False
+agent puts the customer on hold to check the delivery options,2,2,hold_wait,False
+agent transfers the call to the shipping team,2,2,handoff,False
+agent puts the customer on hold to check the warranty details,2,2,hold_wait,False
+agent initiates the return and exchange process and provides the customer with the necessary instructions,2,2,service_action,False
+customer adds the omron bp monitor to the cart and proceeds to checkout,2,1,customer_action,False
+country code,2,2,non_event,False
+customer is transferred to the exchange specialist,2,2,handoff,False
+agent transfers the call to the senior agent,2,2,handoff,False
+customer on hold for 2-3 minutes,2,2,hold_wait,False
+agent puts the customer on hold briefly to check with the senior team members,2,2,hold_wait,False
+customer puts the call on hold for a minute,2,2,hold_wait,False
+customer puts the call on hold for a few minutes,2,2,hold_wait,False
+agent puts the customer on hold for a minute and checks the system,2,2,hold_wait,False
+hold for a minute,2,1,hold_wait,False
+"agent puts the call on hold, checks with the delivery team, and comes back on the line",2,2,hold_wait,False
+puts the customer on hold and checks the troubleshooting steps,2,2,hold_wait,False
+agent checks the account and confirms the details,2,1,service_action,False
+puts customer on hold for a few minutes,2,2,hold_wait,False
+put on hold for a minute,2,1,hold_wait,False
+phone number,2,2,non_event,False
+one-time password,2,2,non_event,False
+one time password,2,2,non_event,False
+agent checks the details of the order,2,2,service_action,False
+sarah transfers the call to a senior team member,2,2,handoff,False
+technical team registers the personal email id and informs the customer,1,1,service_action,False
+supervisor transfers the call to the manager,1,1,handoff,False
+supervisor puts the customer on hold to check with the team,1,1,hold_wait,False
+supervisor puts the customer on hold for five minutes,1,1,hold_wait,False
+supervisor puts the customer on hold for a few minutes,1,1,hold_wait,False
+a brief hold,1,1,hold_wait,False
+agent puts the customer on hold and checks the customer's mobile number in the system,1,1,hold_wait,False
+agent puts the customer on hold and checks the brand's policy,1,1,hold_wait,False
+agent puts the customer on hold and checks the billing details,1,1,hold_wait,False
+agent puts the customer on hold and checks the account details and speaker information,1,1,hold_wait,False
+agent puts the customer on hold and checks the account details and air conditioner availability,1,1,hold_wait,False
+agent puts the customer on hold and checks the account details,1,1,hold_wait,False
+agent puts the customer on hold and checks for nearby locations,1,1,hold_wait,False
+agent puts the customer on hold and arranges the pickup,1,1,hold_wait,False
+"agent puts the call on hold, checks with the billing team, and comes back on the line",1,1,hold_wait,False
+"agent puts the call on hold, checks the order details, and comes back on the line",1,1,hold_wait,False
+agent puts the call on hold for a minute to check the order status,1,1,hold_wait,False
+agent puts the call on hold for a minute to check the options available,1,1,hold_wait,False
+agent puts the call on hold for a minute to check,1,1,hold_wait,False
+agent puts the call on hold for a minute or two,1,1,hold_wait,False
+agent puts the customer on hold and contacts the courier service provider,1,1,hold_wait,False
+agent puts the customer on hold and contacts the courier service,1,1,hold_wait,False
+agent puts the customer on hold and consults with the supervisor,1,1,hold_wait,False
+agent puts the customer on hold and checks with the team,1,1,hold_wait,False
+agent puts the customer on hold and checks with the supervisor,1,1,hold_wait,False
+agent puts the customer on hold and checks the website,1,1,hold_wait,False
+agent puts the customer on hold and checks the system,1,1,hold_wait,False
+agent puts the customer on hold and checks the status of the order,1,1,hold_wait,False
+agent puts the customer on hold and checks the return policy of the seller,1,1,hold_wait,False
+agent puts the customer on hold and checks the nearest store location,1,1,hold_wait,False
+agent puts the customer on hold and checks the invoice status,1,1,hold_wait,False
+agent puts the customer on hold briefly to check the invoice status,1,1,hold_wait,False
+agent puts the customer on hold briefly to check the details,1,1,hold_wait,False
+agent puts the customer on hold briefly to check the available modes of refund,1,1,hold_wait,False
+agent puts the customer on hold briefly to check the availability and charges,1,1,hold_wait,False
+agent puts the customer on hold briefly to check the availability,1,1,hold_wait,False
+agent puts the customer on hold briefly to check for other available options,1,1,hold_wait,False
+agent puts the customer on hold briefly to check for available options,1,1,hold_wait,False
+agent puts the customer on hold and transfers the call to the supervisor,1,1,handoff,False
+agent puts the customer on hold and transfers the call to a senior agent,1,1,handoff,False
+agent puts the customer on hold and investigates the issue,1,1,hold_wait,False
+agent puts the customer on hold and discusses the issue with the supervisor,1,1,hold_wait,False
+agent puts the customer on hold and contacts the team,1,1,hold_wait,False
+agent puts the customer on hold and contacts the shipping partner,1,1,hold_wait,False
+agent puts the customer on hold and contacts the delivery service provider,1,1,hold_wait,False
+agent puts the customer on hold and contacts the delivery partner,1,1,hold_wait,False
+agent puts the customer on hold for a couple of minutes while they check the links,1,1,hold_wait,False
+agent puts the customer on hold for 3 minutes while she checks the possibility of changing the pickup location,1,1,hold_wait,False
+agent puts the customer on hold for 2 minutes while she consults with her supervisor,1,1,hold_wait,False
+agent puts the customer on hold for 2 minutes while she checks the order status,1,1,hold_wait,False
+agent puts the customer on hold for 2 minutes while she checks the estimated delivery date,1,1,hold_wait,False
+agent puts the customer on hold for 2 minutes while she checks the availability of faster delivery options,1,1,hold_wait,False
+agent puts the customer on hold briefly to reset the password,1,1,hold_wait,False
+agent puts the customer on hold briefly to inform the courier,1,1,hold_wait,False
+agent puts the customer on hold briefly to deactivate the account,1,1,hold_wait,False
+agent puts the customer on hold briefly to contact the courier,1,1,hold_wait,False
+agent puts the customer on hold briefly to check with the billing team,1,1,hold_wait,False
+agent puts the customer on hold briefly to check the warranty status,1,1,hold_wait,False
+agent puts the customer on hold briefly to check the shipping details,1,1,hold_wait,False
+agent puts the customer on hold briefly to check the return policy,1,1,hold_wait,False
+agent puts the customer on hold briefly to check the refund status,1,1,hold_wait,False
+agent puts the customer on hold for a minute while checking the policy,1,1,hold_wait,False
+agent puts the customer on hold for a minute while checking the order details,1,1,hold_wait,False
+agent puts the customer on hold for a minute while checking the customer's order and the warranty policy,1,1,hold_wait,False
+agent puts the customer on hold for a minute and checks with the senior team members,1,1,hold_wait,False
+agent puts the customer on hold for a few minutes while they check the warranty details,1,1,hold_wait,False
+agent puts the customer on hold for a few minutes to check the status of the order,1,1,hold_wait,False
+agent puts the customer on hold for a few minutes to check the order details,1,1,hold_wait,False
+agent puts the customer on hold for a few minutes to check the availability of the product in nearby locations,1,1,hold_wait,False
+agent puts the customer on hold for a few minutes to check the availability and delivery options,1,1,hold_wait,False
+agent puts the customer on hold for a few minutes to check the account details,1,1,hold_wait,False
+agent puts the customer on hold for a few minutes to check for available pickup dates and times,1,1,hold_wait,False
+agent puts the customer on hold for a few minutes to cancel the current order and place a new order,1,1,hold_wait,False
+agent puts the customer on hold for a few minutes and confirms with the senior team member,1,1,hold_wait,False
+agent puts the customer on hold to check the availability of the washing machine,1,1,hold_wait,False
+agent puts the customer on hold to check the availability of the product in canada,1,1,hold_wait,False
+agent puts the customer on hold to check the availability of the monitor,1,1,hold_wait,False
+agent puts the customer on hold to check the account,1,1,hold_wait,False
+agent puts the customer on hold to check for promotions and discounts,1,1,hold_wait,False
+agent puts the customer on hold to check for discounts,1,1,hold_wait,False
+agent puts the customer on hold to check for any issues,1,1,hold_wait,False
+agent puts the customer on hold momentarily to verify the refund status,1,1,hold_wait,False
+agent puts the customer on hold momentarily to resend the invoices,1,1,hold_wait,False
+agent puts the customer on hold for five minutes,1,1,hold_wait,False
+agent puts the customer on hold for another minute,1,1,hold_wait,False
+agent puts the customer on hold for a minute while checking the status of the order,1,1,hold_wait,False
+agent puts the customer on hold for a minute while checking the seller's policy,1,1,hold_wait,False
+agent puts the customer on hold for a minute while checking the return policy,1,1,hold_wait,False
+agent puts the customer on hold to check the status,1,1,hold_wait,False
+agent puts the customer on hold to check the return details,1,1,hold_wait,False
+agent puts the customer on hold to check the purchase date,1,1,hold_wait,False
+agent puts the customer on hold to check the product details,1,1,hold_wait,False
+agent puts the customer on hold to check the ongoing offers,1,1,hold_wait,False
+agent puts the customer on hold to check the model details,1,1,hold_wait,False
+agent puts the customer on hold to check the issue,1,1,hold_wait,False
+agent puts the customer on hold to check the inventory for similar products,1,1,hold_wait,False
+agent puts the customer on hold to check the email records,1,1,hold_wait,False
+agent puts the customer on hold to check the details,1,1,hold_wait,False
+agent puts the customer on hold to check the delivery status,1,1,hold_wait,False
+agent puts the customer on hold to check the delivery charges,1,1,hold_wait,False
+agent puts the customer on hold to check the bank details,1,1,hold_wait,False
+agent puts the customer on hold to retrieve the invoices,1,1,hold_wait,False
+agent puts the customer on hold to reset the password,1,1,hold_wait,False
+agent puts the customer on hold to process the replacement order,1,1,hold_wait,False
+agent puts the customer on hold to process the order,1,1,hold_wait,False
+agent puts the customer on hold to make the changes to the account,1,1,hold_wait,False
+agent puts the customer on hold to investigate the issue,1,1,hold_wait,False
+agent puts the customer on hold to generate the invoice,1,1,hold_wait,False
+agent puts the customer on hold to check with the technical team,1,1,hold_wait,False
+agent puts the customer on hold to check with the finance team,1,1,hold_wait,False
+agent puts the customer on hold to check the website,1,1,hold_wait,False
+agent puts the customer on hold to check the warranty status,1,1,hold_wait,False
+agent puts the customer on hold to check the warranty and troubleshooting steps,1,1,hold_wait,False
+agent puts the customer on hold to check the verification status,1,1,hold_wait,False
+agent puts the customer on hold to check the system,1,1,hold_wait,False
+agent puts the customer on hold to check the stock,1,1,hold_wait,False
+agent transfers the call to the exchange team,1,1,handoff,False
+agent transfers the call to the customer support center,1,1,handoff,False
+agent transfers the call to the billing department,1,1,handoff,False
+agent transfers the call to the account specialist,1,1,handoff,False
+agent transfers the call to her supervisor,1,1,handoff,False
+agent transfers the call to a senior agent,1,1,handoff,False
+agent sends the verification code to the customer's mobile number,1,1,service_action,False
+agent sends the invoice to the customer's email address,1,1,service_action,False
+agent sends a verification code to the customer's mobile number,1,1,service_action,False
+agent sends a new verification code and waits for the customer to receive it,1,1,hold_wait,False
+"agent resends the otp, and the customer enters the otp",1,1,service_action,False
+agent reactivates the customer's account,1,1,service_action,False
+agent puts the customer on hold to update the email address,1,1,hold_wait,False
+agent puts the customer on hold to update the delivery address,1,1,hold_wait,False
+agent puts the customer on hold to transfer the call to the senior team members,1,1,hold_wait,False
+agent puts the customer on hold to transfer the call,1,1,hold_wait,False
+agent checks the website,1,1,service_action,False
+agent checks the system and finds that the cashback offer is not being applied due to a technical glitch,1,1,service_action,False
+agent checks the system and finds out that there is a technical issue with the payment gateway,1,1,service_action,False
+agent checks the status of the refund,1,1,service_action,False
+agent updates the email id on the customer's account,1,1,service_action,False
+agent updates the email id on the account,1,1,service_action,False
+agent updates the email id in the system,1,1,service_action,False
+agent updates the email address in the system,1,1,service_action,False
+agent troubleshoots the issue and provides assistance to the customer,1,1,service_action,False
+agent transfers the call to the verification team,1,1,handoff,False
+agent transfers the call to the technical team,1,1,handoff,False
+agent transfers the call to the technical support team,1,1,handoff,False
+after a few moments,1,1,elapsed_time,False
+agent calculates the refund amount based on the customer's payment method and the return policy,1,1,service_action,False
+agent transfers the call to the returns and refunds team,1,1,handoff,False
+agent transfers the call to the installation team,1,1,handoff,False
+click,1,1,call_end,False
+checks,1,1,needs_context,True
+billing agent puts the customer on hold to check the order details,1,1,hold_wait,False
+agent verifies the customer's mobile number and email address,1,1,service_action,False
+agent updates the order and confirms the details with the customer,1,1,service_action,False
+agent processes the payment,1,1,service_action,False
+"agent proceeds to guide the customer through the installation process, providing clear and concise instructions",1,1,service_action,False
+agent places the customer on hold for a few minutes while they investigate the issue,1,1,hold_wait,False
+agent checks again,1,1,service_action,False
+agent initiates the otp delivery process from her end,1,1,service_action,False
+"agent generates the order, calculates the price, and confirms it with the customer",1,1,service_action,False
+agent generates the extended warranty and adds it to the customer's order,1,1,service_action,False
+agent generates the discount code and provides it to the customer,1,1,service_action,False
+agent creates an account for the customer,1,1,service_action,False
+agent confirms the customer's contact details and address,1,1,service_action,False
+agent checks with the team,1,1,service_action,False
+"customer clicks on the ""submit"" button",1,1,customer_action,False
+customer clears the cache and cookies and tries to log in again,1,1,customer_action,False
+customer clears the cache and cookies,1,1,customer_action,False
+customer checks the water source,1,1,customer_action,False
+customer checks the statement,1,1,customer_action,False
+customer checks the outdoor unit,1,1,customer_action,False
+customer checks the email and successfully resets the password,1,1,customer_action,False
+customer checks the email and phone,1,1,customer_action,False
+customer checks the email and confirms the code with the agent,1,1,customer_action,False
+customer checks the air filter,1,1,customer_action,False
+customer checks her email,1,1,customer_action,False
+customer changes the email id linked to the account,1,1,customer_action,False
+customer and the experienced agent discuss the issue further and come up with a solution,1,1,joint_action,False
+customer agrees to the appointment,1,1,customer_action,False
+specialist puts the customer on hold for a few minutes,1,1,hold_wait,False
+supervisor puts the call on hold,1,1,hold_wait,False
+customer is put on hold for 2 minutes while the agent checks the order status,1,1,hold_wait,False
+customer is put on hold for 2 minutes,1,1,hold_wait,False
+customer is on hold for three minutes,1,1,hold_wait,False
+customer is on hold for five minutes,1,1,hold_wait,False
+customer is on hold for a few more minutes,1,1,hold_wait,False
+customer is guided through the process,1,1,customer_action,False
+customer inserts the filter,1,1,customer_action,False
+customer holds on for a minute,1,1,hold_wait,False
+customer has hung up,1,1,call_end,False
+customer follows the steps provided by the agent,1,1,customer_action,False
+customer follows the steps given by the agent,1,1,customer_action,False
+customer follows the agent's instructions and links their mobile number to their account,1,1,customer_action,False
+customer explains the issue,1,1,customer_action,False
+customer enters the verification code and clicks on verify button,1,1,customer_action,False
+customer enters the code and completes the verification process,1,1,customer_action,False
+customer confirms the code,1,1,customer_action,False
+customer is transferred to the returns and refunds team,1,1,handoff,False
+supervisor puts the customer on hold and checks the status of the refund,1,1,hold_wait,False
+customer is transferred to the delivery specialist,1,1,handoff,False
+customer is transferred to the billing team,1,1,handoff,False
+customer is transferred to the account information specialist,1,1,handoff,False
+customer is transferred to a more experienced team member,1,1,handoff,False
+customer is transferred to a more experienced agent,1,1,handoff,False
+customer is put on hold while the agent checks the account details,1,1,hold_wait,False
+supervisor puts the customer on hold briefly to check the availability,1,1,hold_wait,False
+customer is put on hold for three minutes,1,1,hold_wait,False
+customer is put on hold for five minutes,1,1,hold_wait,False
+customer is put on hold for a few seconds,1,1,hold_wait,False
+customer is put on hold for a few minutes while the agent looks into the issue,1,1,hold_wait,False
+customer is put on hold for a few minutes while the agent checks the return policy,1,1,hold_wait,False
+customer is put on hold for a few minutes while the agent checks the details,1,1,hold_wait,False
+customer is put on hold for 3 minutes while the agent contacts the carrier,1,1,hold_wait,False
+customer provides the bank details,1,1,customer_action,False
+customer provides the address and preferred date and time,1,1,customer_action,False
+customer on hold for two minutes,1,1,hold_wait,False
+customer on hold for one minute,1,1,hold_wait,False
+customer on hold for 5 minutes,1,1,hold_wait,False
+customer on hold for 4 minutes,1,1,hold_wait,False
+supervisor puts the customer on hold briefly to check the issue,1,1,hold_wait,False
+customer on hold for 1-2 minutes,1,1,hold_wait,False
+customer on hold for 1 minute,1,1,hold_wait,False
+customer navigates to the order details page,1,1,customer_action,False
+customer logs out and logs back in with their mobile number successfully,1,1,customer_action,False
+customer logs in to their account,1,1,customer_action,False
+customer is transferred to the technical specialist,1,1,handoff,False
+customer is transferred to the supervisor,1,1,handoff,False
+customer is transferred to the store locator team,1,1,handoff,False
+customer is transferred to the senior technical support team,1,1,handoff,False
+customer sends the pictures to the agent,1,1,customer_action,False
+customer removes the filter,1,1,customer_action,False
+customer receives the verification code and provides it to the agent,1,1,customer_action,False
+agent checks the customer's order and the return policy,1,1,service_action,False
+customer receives the code and confirms it with the agent,1,1,customer_action,False
+customer puts the call on hold to clear the browser cache and cookies,1,1,hold_wait,False
+customer puts the call on hold to check the bank statements,1,1,hold_wait,False
+agent puts the call on hold for a minute,1,1,hold_wait,False
+returns and exchanges team puts the customer on hold to check the return fee,1,1,hold_wait,False
+customer puts the call on hold,1,1,hold_wait,False
+customer puts the agent on hold for a few minutes,1,1,hold_wait,False
+customer provides the zip code,1,1,customer_action,False
+customer provides the required information,1,1,customer_action,False
+customer provides the links,1,1,customer_action,False
+customer provides the email address,1,1,customer_action,False
+customer provides the details,1,1,customer_action,False
+customer tries using a different device and is able to complete the transaction successfully,1,1,customer_action,False
+customer tries to verify the mobile number but fails to receive the verification code,1,1,customer_action,False
+customer tries to verify the mobile number and email id,1,1,customer_action,False
+customer tries to sign up with a personal email id but still faces the same issue,1,1,customer_action,False
+customer tries to sign up using the new country code,1,1,customer_action,False
+customer tries to reset the password and successfully logs in,1,1,customer_action,False
+customer tries to create an account but faces an error message,1,1,customer_action,False
+customer tries to change the password,1,1,customer_action,False
+customer tries to attach the wand to the main body,1,1,customer_action,False
+customer tries the verification process,1,1,customer_action,False
+customer tries the troubleshooting steps,1,1,customer_action,False
+customer tries plugging the pendrive into a different usb port and a different computer,1,1,customer_action,False
+customer tries logging in and confirms that it's working,1,1,customer_action,False
+customer tries logging in again,1,1,customer_action,False
+customer tries again and receives the verification code,1,1,customer_action,False
+customer transferred to a senior agent,1,1,handoff,False
+manager puts the customer on hold briefly to check the order details,1,1,hold_wait,False
+manager processes the refund and the discount,1,1,service_action,False
+junior agent puts the customer on hold to check the order details,1,1,hold_wait,False
+junior agent puts the customer on hold to check the manual,1,1,hold_wait,False
+junior agent puts the customer on hold for a few minutes,1,1,hold_wait,False
+junior agent checks the order details again,1,1,service_action,False
+irritated,1,1,affective_cue,False
+impatiently,1,1,affective_cue,False
+supervisor puts the customer on hold briefly to check the order details,1,1,hold_wait,False
+tries,1,1,needs_context,True
+grumpily,1,1,affective_cue,False
+frustrated,1,1,affective_cue,False
+after a few minutes of hold,1,1,elapsed_time,False
+customer verifies the mobile number successfully,1,1,customer_action,False
+customer uninstalls and reinstalls the app,1,1,customer_action,False
+customer tries using the food processor again and confirms that it's still not working properly,1,1,customer_action,False
+agent checks the customer's order and refund status,1,1,service_action,False
+agent checks the customer's eligibility and available warranty options,1,1,service_action,False
+agent checks the customer's account and troubleshoots the issue,1,1,service_action,False
+agent checks the cost,1,1,service_action,False
+agent checks the account details,1,1,service_action,False
+puts the customer on hold and checks with the supervisor,1,1,hold_wait,False
+agent puts the call on hold for a few minutes,1,1,hold_wait,False
+puts the customer on hold and checks the reactivation steps,1,1,hold_wait,False
+agent puts the call on hold,1,1,hold_wait,False
+agent puts customer on hold for a minute and checks the system,1,1,hold_wait,False
+agent puts customer on hold for a few minutes,1,1,hold_wait,False
+agent provides the website link and guides the customer through the registration process,1,1,service_action,False
+otp,1,1,non_event,False
+the customer tries the troubleshooting steps,1,1,customer_action,False
+the call ends,1,1,call_end,False
+on hold for a minute,1,1,hold_wait,False
+987,1,1,non_event,False
+resends the codes,1,1,needs_context,True
+reluctantly,1,1,affective_cue,False
+puts the customer on hold for a few minutes to check the status,1,1,hold_wait,False
+puts the customer on hold for a few minutes to check the manual,1,1,hold_wait,False
+agent checks the shipping cost,1,1,service_action,False
+agent checks the return policy for the product,1,1,service_action,False
+agent checks the refund tracking details,1,1,service_action,False
+agent checks the refund amount and confirms with the customer,1,1,service_action,False
+agent checks the pickup and delivery dates and confirms with the customer,1,1,service_action,False
+agent checks the order details,1,1,service_action,False
+the agent puts the customer on hold for a minute,1,1,hold_wait,False
+agent checks the details and initiates the return process,1,1,service_action,False
+agent checks the details,1,1,service_action,False
+agent checks the customer's order status,1,1,service_action,False
+a few moments later,1,1,elapsed_time,False
+a few minutes pass,1,1,elapsed_time,False
+transfers the call to the supervisor,1,1,handoff,False
+transfer call,1,1,handoff,False
+they proceed to place the order together,1,1,joint_action,False
+the supervisor checks the order details,1,1,service_action,False
+the exchange team transfers the call back to the agent,1,1,handoff,False
+senior team member puts the call on hold for a minute to check,1,1,hold_wait,False
+senior executive picks up the call,1,1,service_action,False
+senior agent puts the customer on hold to check the policy,1,1,hold_wait,False
+senior agent picks up the call,1,1,service_action,False
+sarcastically,1,1,affective_cue,False
+sarah transfers the call to her supervisor,1,1,handoff,False
+the agent puts the customer on hold and checks the eligibility for return or exchange,1,1,hold_wait,False
+rma,1,1,non_event,False
+returns and refunds team puts the customer on hold to check the details,1,1,hold_wait,False
+after a few minutes of hold time,1,1,elapsed_time,False

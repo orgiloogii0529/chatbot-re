@@ -1,0 +1,36 @@
+speaker,speaker_role
+customer,customer
+agent,primary_agent
+agent 2,other_agent
+junior agent,other_agent
+experienced agent,other_agent
+customer support,other_agent
+supervisor,management
+manager,management
+senior executive,management
+senior agent,senior_agent
+senior agent john,senior_agent
+senior team member,senior_agent
+specialist,specialist
+technical support,specialist
+senior technical support,specialist
+verification agent,specialist
+returns and exchanges team,department
+shipping team agent,department
+technical team,department
+returns and refunds team,department
+billing team agent,department
+shipping agent,department
+carrier service team,department
+logistics agent,department
+finance team agent,department
+warranty claims department,department
+billing agent,department
+installation team,department
+store locator agent,department
+exchange team,department
+reactivation team,department
+returns and refunds agent,department
+returns team,department
+shipping department agent,department
+tom,department
