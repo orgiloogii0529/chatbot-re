@@ -1,0 +1,22 @@
+# Local LLM (Ollama) тохиргоо. RTX 5070 12 GB дээр ажиллана.
+# Туршилтад OLLAMA_BASE_URL env нь ollama_host-ийг дарна.
+ollama_host: http://localhost:11434
+
+# Хоёуланг нь 12 GB-д зэрэг ачаалах боломжгүй: дараалан ажиллуулж, тус бүрийг unload хийнэ.
+models:
+  - name: qwen3.5-9b
+    tag: qwen3.5:9b            # Q4_K_M, ~6.6 GB
+  - name: gemma4-12b-qat
+    tag: gemma4:12b-it-qat     # Q4_0 QAT, ~7.2 GB
+
+# Хоёр загварт ижил тохиргоо (шударга харьцуулалт)
+options:
+  temperature: 0
+  seed: 42
+  num_ctx: 8192
+  num_predict: 512
+
+# Зөвхөн "thinking" capability-тай загварт илгээнэ
+think: false
+keep_alive: 10m
+request_timeout_s: 900
