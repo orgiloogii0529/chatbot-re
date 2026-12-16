@@ -1,0 +1,213 @@
+bracket_type,event_text,frequency,conversation_count
+round,Customer is put on hold for a few minutes,75,53
+round,Customer is put on hold,58,35
+round,After a few minutes,58,43
+round,Customer is put on hold for a minute,58,53
+round,Customer is put on hold for a minute.,33,22
+round,Customer is put on hold for a few minutes.,31,28
+round,OTG,19,19
+round,555,15,11
+round,pause,14,11
+round,CoD,13,13
+round,Customer on hold for 2 minutes,12,11
+round,Customer is on hold for a minute.,9,5
+round,Customer on hold for a few minutes,8,8
+round,puts the customer on hold for a few minutes,8,4
+round,Agent puts the customer on hold for two minutes,7,7
+round,Agent puts the customer on hold for a few minutes,7,6
+round,123,6,5
+round,Agent puts the customer on hold for three minutes,6,6
+round,Customer is on hold for a few minutes,6,5
+round,After a few seconds,6,4
+round,Customer on hold for a minute,5,5
+round,Agent puts the customer on hold for a minute,5,5
+round,After a brief hold,4,3
+round,Agent puts the customer on hold for a few minutes.,4,3
+round,Customer is on hold for a minute,4,3
+round,Customer is on hold for a couple of minutes,4,4
+round,Customer on hold for 3 minutes,4,4
+round,A few minutes later,4,3
+round,Customer hangs up,4,4
+round,puts customer on hold for a minute,3,3
+round,Customer tries to log in,3,2
+round,holds for a minute,3,2
+round,Customer waits for a minute,3,2
+round,Customer is put on hold for two minutes,3,3
+round,Agent puts the customer on hold for a minute and checks the system,2,2
+round,Sarah transfers the call to a senior team member,2,2
+round,put on hold for a minute,2,1
+round,One-Time Password,2,2
+round,One Time Password,2,2
+round,Agent checks the account and confirms the details,2,1
+round,Customer puts the call on hold for a minute.,2,2
+round,puts customer on hold for a few minutes,2,2
+round,Agent puts the customer on hold for a moment to check the information,2,1
+round,Customer on hold for 2-3 minutes,2,2
+round,sighs,2,2
+round,hold for a minute,2,1
+round,Customer is transferred to the exchange specialist,2,2
+round,"Agent puts the call on hold, checks with the delivery team, and comes back on the line.",2,2
+round,Agent transfers the call to the shipping team.,2,2
+round,Customer receives the code and provides it to the agent,2,2
+round,Agent puts the customer on hold and checks with the more experienced team member,2,2
+round,Agent checks the system and finds that the cashback offer is not being applied due to a technical glitch.,1,1
+round,Agent checks the order details,1,1
+round,Agent checks the details,1,1
+round,Agent checks the cost,1,1
+round,Agent puts the call on hold for a minute to check,1,1
+round,Agent puts the customer on hold for a minute while checking the status of the order,1,1
+round,Agent puts the customer on hold for a minute while checking the seller's policy,1,1
+round,Agent puts the customer on hold for a minute while checking the return policy,1,1
+round,Agent puts the customer on hold for a minute while checking the policy,1,1
+round,Agent puts the customer on hold for a minute while checking the order details,1,1
+round,Agent puts the customer on hold for a minute while checking the customer's order and the warranty policy,1,1
+round,Agent puts the customer on hold for a minute and checks with the senior team members,1,1
+round,Agent puts the customer on hold for a few minutes while checking the order status,1,1
+round,Customer clears the cache and cookies,1,1
+round,Customer checks the statement,1,1
+round,Customer checks the email and successfully resets the password,1,1
+round,Customer checks the email and phone,1,1
+round,Customer checks the email and confirms the code with the agent.,1,1
+round,Customer checks her email,1,1
+round,Customer and the experienced agent discuss the issue further and come up with a solution,1,1
+round,Customer agrees to the appointment,1,1
+round,Agent transfers the call to the technical support team,1,1
+round,Agent transfers the call to the supervisor,1,1
+round,Agent transfers the call to the account specialist,1,1
+round,Agent transfers the call to the Verification Team,1,1
+round,Agent reactivates the customer's account,1,1
+round,Agent puts the customer on hold to check the website,1,1
+round,Customer is on hold for three minutes,1,1
+round,Customer is on hold for five minutes,1,1
+round,Customer is on hold for a few more minutes,1,1
+round,Customer is guided through the process,1,1
+round,Customer holds on for a minute,1,1
+round,Customer has hung up.,1,1
+round,Customer hangs up.,1,1
+round,Customer follows the steps given by the agent,1,1
+round,Customer explains the issue,1,1
+round,Customer confirms the code,1,1
+round,Customer clears the cache and cookies and tries to log in again,1,1
+round,Customer is put on hold while the agent checks the account details,1,1
+round,Customer is put on hold for three minutes,1,1
+round,Customer is put on hold for five minutes,1,1
+round,Agent puts the customer on hold for a few minutes to check for available pickup dates and times.,1,1
+round,Agent puts the customer on hold for a few minutes and confirms with the senior team member,1,1
+round,Agent puts the customer on hold for 3 minutes while she checks the possibility of changing the pickup location.,1,1
+round,Agent puts the customer on hold for 2 minutes while she consults with her supervisor.,1,1
+round,Agent puts the customer on hold for 2 minutes while she checks the order status.,1,1
+round,Agent puts the customer on hold for 2 minutes while she checks the estimated delivery date.,1,1
+round,Agent puts the customer on hold for 2 minutes while she checks the availability of faster delivery options.,1,1
+round,Agent puts the customer on hold and investigates the issue,1,1
+round,Agent puts the customer on hold and discusses the issue with the supervisor,1,1
+round,Agent puts the customer on hold and contacts the shipping partner,1,1
+round,Agent puts the customer on hold and contacts the delivery service provider,1,1
+round,Agent puts the customer on hold for five minutes,1,1
+round,Agent puts the customer on hold for another minute,1,1
+round,Customer is put on hold for a few seconds,1,1
+round,Customer is put on hold for a few minutes while the agent looks into the issue,1,1
+round,Customer is put on hold for a few minutes while the agent checks the return policy,1,1
+round,Customer is put on hold for a few minutes while the agent checks the details,1,1
+round,Customer is put on hold for 3 minutes while the agent contacts the carrier,1,1
+round,Customer is put on hold for 2 minutes while the agent checks the order status,1,1
+round,Customer is put on hold for 2 minutes,1,1
+round,Customer on hold for 1-2 minutes,1,1
+round,Customer on hold for 1 minute,1,1
+round,Customer navigates to the order details page,1,1
+round,Customer logs in to their account,1,1
+round,Customer is transferred to the technical specialist,1,1
+round,Customer is transferred to the supervisor,1,1
+round,Customer is transferred to the store locator team.,1,1
+round,Customer is transferred to the senior technical support team,1,1
+round,Customer is transferred to the delivery specialist,1,1
+round,Customer is transferred to the billing team.,1,1
+round,Customer is transferred to the account information specialist,1,1
+round,Customer is transferred to the Returns and Refunds team,1,1
+round,Customer is transferred to a more experienced team member.,1,1
+round,Customer is transferred to a more experienced agent,1,1
+round,Customer puts the call on hold for a few minutes,1,1
+round,Customer provides the zip code,1,1
+round,Customer provides the required information,1,1
+round,Customer provides the email address,1,1
+round,Customer provides the details,1,1
+round,Customer provides the bank details,1,1
+round,Customer provides the address and preferred date and time,1,1
+round,Customer on hold for two minutes,1,1
+round,Customer on hold for one minute,1,1
+round,Customer on hold for 5 minutes,1,1
+round,Customer on hold for 4 minutes,1,1
+round,Customer verifies the mobile number successfully.,1,1
+round,Customer tries to verify the mobile number but fails to receive the verification code.,1,1
+round,Customer tries to log in.,1,1
+round,Customer tries to create an account but faces an error message,1,1
+round,Customer tries to change the password.,1,1
+round,Customer tries to attach the wand to the main body,1,1
+round,Customer tries the verification process,1,1
+round,Customer tries plugging the Pendrive into a different USB port and a different computer.,1,1
+round,Customer tries logging in and confirms that it's working,1,1
+round,Customer tries logging in again,1,1
+round,Customer tries again and receives the verification code.,1,1
+round,Customer transferred to a senior agent,1,1
+round,Customer receives the code and confirms it with the agent.,1,1
+round,The agent puts the customer on hold for a minute,1,1
+round,Supervisor puts the customer on hold for five minutes,1,1
+round,Specialist puts the customer on hold for a few minutes,1,1
+round,Sighs,1,1
+round,Senior Team Member puts the call on hold for a minute to check,1,1
+round,Senior Executive picks up the call,1,1
+round,Sarah transfers the call to her supervisor,1,1
+round,RMA,1,1
+round,On hold for a minute,1,1
+round,OTP,1,1
+round,Junior Agent puts the customer on hold for a few minutes.,1,1
+round,Junior Agent checks the order details again.,1,1
+round,irritated,1,1
+round,impatiently,1,1
+round,hangs up,1,1
+round,grumpily,1,1
+round,frustrated,1,1
+round,checks,1,1
+round,after a few minutes,1,1
+round,a few moments later,1,1
+round,a few minutes pass,1,1
+round,a brief hold,1,1
+round,They proceed to place the order together.,1,1
+round,The supervisor checks the order details,1,1
+round,Agent puts the customer on hold and checks the website,1,1
+round,Agent puts the customer on hold and checks the system,1,1
+round,Agent puts the customer on hold and checks the status of the order,1,1
+round,Agent puts the customer on hold and checks the return policy of the seller,1,1
+round,Agent puts the customer on hold and checks the order status,1,1
+round,Agent puts the customer on hold and checks the order details,1,1
+round,Agent puts the customer on hold and checks the inventory,1,1
+round,Agent puts the customer on hold and checks the billing details,1,1
+round,Agent puts the customer on hold and checks for nearby locations,1,1
+round,"Agent puts the call on hold, checks with the billing team, and comes back on the line.",1,1
+round,"Agent puts the call on hold, checks the order details, and comes back on the line.",1,1
+round,Agent puts the customer on hold for a few minutes to check the status of the order,1,1
+round,Agent puts the customer on hold for a few minutes to check the availability of the product in nearby locations,1,1
+round,Agent puts the customer on hold for a few minutes to check the availability and delivery options,1,1
+round,Agent puts the customer on hold for a few minutes to check the account details,1,1
+round,tries,1,1
+round,transfers the call to the supervisor,1,1
+round,transfer call,1,1
+round,sarcastically,1,1
+round,resends the codes,1,1
+round,reluctantly,1,1
+round,puts the customer on hold for a few minutes to check the status,1,1
+round,puts the customer on hold for a few minutes to check the manual,1,1
+round,987,1,1
+round,After a few moments,1,1
+round,Agent checks again,1,1
+round,Agent puts the call on hold for a minute or two,1,1
+round,Agent puts the call on hold for a few minutes,1,1
+round,Agent puts customer on hold for a minute and checks the system,1,1
+round,Agent puts customer on hold for a few minutes,1,1
+round,Agent puts the call on hold for a minute to check the options available.,1,1
+round,Agent places the customer on hold for a few minutes while they investigate the issue.,1,1
+round,Agent puts the call on hold for a minute.,1,1
+round,Agent puts the call on hold for a minute to check the order status.,1,1
+round,Agent puts the customer on hold and contacts the courier service provider,1,1
+round,Agent puts the customer on hold and consults with the supervisor,1,1
+round,Agent puts the customer on hold and checks with the team,1,1
+round,Agent checks with the team,1,1

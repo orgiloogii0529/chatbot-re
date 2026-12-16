@@ -1,0 +1,213 @@
+bracket_type,event_text,frequency,conversation_count
+square,Agent puts the customer on hold for a few minutes,61,43
+square,After a brief hold,31,22
+square,After a few minutes,25,20
+square,Agent puts the customer on hold to check the order details,25,25
+square,Agent puts the customer on hold to check the account details,16,15
+square,Agent puts the customer on hold briefly to look up the information,16,16
+square,Agent puts the customer on hold briefly to check the issue,9,8
+square,Agent puts the customer on hold briefly to investigate the issue,9,9
+square,Agent puts the customer on hold for a minute,9,8
+square,Agent transfers the call to the supervisor,7,7
+square,Agent puts the customer on hold to check the order status,5,5
+square,Agent transfers the call to the Returns and Exchanges team,5,5
+square,Agent puts the customer on hold briefly to check the policy,4,4
+square,Agent puts the customer on hold briefly to check the order details,4,4
+square,Agent checks the status of the order,4,4
+square,Agent puts the customer on hold to check the estimated delivery date,3,3
+square,puts the customer on hold and checks the troubleshooting steps,2,2
+square,phone number,2,2
+square,Agent checks the details of the order,2,2
+square,Agent initiates the return and exchange process and provides the customer with the necessary instructions,2,2
+square,Agent puts the customer on hold and consults with a senior team member,2,2
+square,Agent puts the customer on hold and checks the order details,2,2
+square,Agent puts the customer on hold and checks the details,2,2
+square,Agent puts the customer on hold briefly to check the order status,2,2
+square,Agent puts the customer on hold for a few minutes while he investigates the issue,2,2
+square,Agent puts the customer on hold briefly to check with the senior team members,2,2
+square,Agent puts the customer on hold to check the delivery options,2,2
+square,Agent puts the customer on hold to check the availability,2,2
+square,Agent puts the customer on hold to check the warranty details,2,2
+square,Agent puts the customer on hold to check the refund status,2,2
+square,Agent transfers the call to the senior agent,2,2
+square,Customer adds the Omron BP monitor to the cart and proceeds to checkout,2,1
+square,Returns and Exchanges team puts the customer on hold to check the availability,2,2
+square,country code,2,2
+square,Customer inserts the filter,1,1
+square,After a few minutes of hold time,1,1
+square,After a few minutes of hold,1,1
+square,Agent checks the status of the refund,1,1
+square,Agent checks the shipping cost,1,1
+square,Agent checks the return policy for the product,1,1
+square,Agent checks the refund tracking details,1,1
+square,Agent checks the refund amount and confirms with the customer,1,1
+square,Agent checks the pickup and delivery dates and confirms with the customer,1,1
+square,Agent checks the details and initiates the return process,1,1
+square,Agent checks the customer's order status,1,1
+square,Agent checks the customer's order and the return policy,1,1
+square,Agent checks the customer's order and refund status,1,1
+square,Agent checks the customer's eligibility and available warranty options,1,1
+square,Agent checks the customer's account and troubleshoots the issue,1,1
+square,Agent checks the account details,1,1
+square,Agent calculates the refund amount based on the customer's payment method and the return policy,1,1
+square,Agent puts the customer on hold and checks the account details and air conditioner availability,1,1
+square,Agent puts the customer on hold and checks the account details,1,1
+square,Agent puts the customer on hold and arranges the pickup,1,1
+square,Agent puts the call on hold,1,1
+square,Agent provides the website link and guides the customer through the registration process,1,1
+square,Agent processes the payment,1,1
+square,"Agent proceeds to guide the customer through the installation process, providing clear and concise instructions",1,1
+square,Agent initiates the OTP delivery process from her end,1,1
+square,"Agent generates the order, calculates the price, and confirms it with the customer.",1,1
+square,Agent generates the extended warranty and adds it to the customer's order,1,1
+square,Agent generates the discount code and provides it to the customer,1,1
+square,Agent creates an account for the customer,1,1
+square,Agent confirms the customer's contact details and address,1,1
+square,Agent checks the website,1,1
+square,Agent checks the system and finds out that there is a technical issue with the payment gateway,1,1
+square,Agent puts the customer on hold and transfers the call to the supervisor,1,1
+square,Agent puts the customer on hold and transfers the call to a senior agent,1,1
+square,Agent puts the customer on hold and contacts the team,1,1
+square,Agent puts the customer on hold and contacts the delivery partner,1,1
+square,Agent puts the customer on hold and contacts the courier service,1,1
+square,Agent puts the customer on hold and checks with the supervisor,1,1
+square,Agent puts the customer on hold and checks the order status,1,1
+square,Agent puts the customer on hold and checks the nearest store location,1,1
+square,Agent puts the customer on hold and checks the invoice status,1,1
+square,Agent puts the customer on hold and checks the inventory,1,1
+square,Agent puts the customer on hold and checks the customer's mobile number in the system,1,1
+square,Agent puts the customer on hold and checks the brand's policy,1,1
+square,Agent puts the customer on hold and checks the account details and speaker information,1,1
+square,Agent puts the customer on hold briefly to check with the billing team,1,1
+square,Agent puts the customer on hold briefly to check the warranty status,1,1
+square,Agent puts the customer on hold briefly to check the shipping details,1,1
+square,Agent puts the customer on hold briefly to check the return policy,1,1
+square,Agent puts the customer on hold briefly to check the refund status,1,1
+square,Supervisor puts the customer on hold briefly to check the issue,1,1
+square,Agent puts the customer on hold briefly to check the invoice status,1,1
+square,Agent puts the customer on hold briefly to check the details,1,1
+square,Agent puts the customer on hold briefly to check the available modes of refund,1,1
+square,Agent puts the customer on hold briefly to check the availability and charges,1,1
+square,Agent puts the customer on hold briefly to check the availability,1,1
+square,Agent puts the customer on hold briefly to check for other available options,1,1
+square,Agent puts the customer on hold briefly to check for available options,1,1
+square,Agent puts the customer on hold momentarily to verify the refund status,1,1
+square,Agent puts the customer on hold momentarily to resend the invoices,1,1
+square,Agent puts the customer on hold for a few minutes while they check the warranty details,1,1
+square,Supervisor puts the customer on hold briefly to check the availability,1,1
+square,Agent puts the customer on hold for a few minutes while checking the order status,1,1
+square,Agent puts the customer on hold for a few minutes to check the order details,1,1
+square,Agent puts the customer on hold for a few minutes to cancel the current order and place a new order,1,1
+square,Agent puts the customer on hold briefly to reset the password,1,1
+square,Agent puts the customer on hold briefly to inform the courier,1,1
+square,Agent puts the customer on hold briefly to deactivate the account,1,1
+square,Agent puts the customer on hold briefly to contact the courier,1,1
+square,Supervisor puts the customer on hold and checks the status of the refund,1,1
+square,Agent puts the customer on hold to check the email records,1,1
+square,Agent puts the customer on hold to check the details,1,1
+square,Agent puts the customer on hold to check the delivery status,1,1
+square,Customer tries using a different device and is able to complete the transaction successfully,1,1
+square,Agent puts the customer on hold to check the delivery charges,1,1
+square,Agent puts the customer on hold to check the bank details,1,1
+square,Agent puts the customer on hold to check the availability of the washing machine,1,1
+square,Agent puts the customer on hold to check the availability of the product in Canada,1,1
+square,Agent puts the customer on hold to check the availability of the monitor,1,1
+square,Agent puts the customer on hold to check the account,1,1
+square,Agent puts the customer on hold to check for promotions and discounts,1,1
+square,Agent puts the customer on hold to check for discounts,1,1
+square,Agent puts the customer on hold to check for any issues,1,1
+square,puts the customer on hold and checks the reactivation steps,1,1
+square,Agent puts the customer on hold to check the warranty and troubleshooting steps,1,1
+square,Agent puts the customer on hold to check the verification status,1,1
+square,Agent puts the customer on hold to check the system,1,1
+square,Agent puts the customer on hold to check the stock,1,1
+square,Agent puts the customer on hold to check the status,1,1
+square,Agent puts the customer on hold to check the return details,1,1
+square,Agent puts the customer on hold to check the purchase date,1,1
+square,Agent puts the customer on hold to check the product details,1,1
+square,Agent puts the customer on hold to check the ongoing offers,1,1
+square,Agent puts the customer on hold to check the model details,1,1
+square,Agent puts the customer on hold to check the issue,1,1
+square,Agent puts the customer on hold to check the inventory for similar products,1,1
+square,Agent sends a new verification code and waits for the customer to receive it,1,1
+square,"Agent resends the OTP, and the customer enters the OTP",1,1
+square,Agent puts the customer on hold to update the email address,1,1
+square,Agent puts the customer on hold to update the delivery address,1,1
+square,Agent puts the customer on hold to transfer the call to the senior team members,1,1
+square,Agent puts the customer on hold to transfer the call,1,1
+square,Agent puts the customer on hold to retrieve the invoices,1,1
+square,Agent puts the customer on hold to reset the password,1,1
+square,Agent puts the customer on hold to process the replacement order,1,1
+square,Agent puts the customer on hold to process the order,1,1
+square,Agent puts the customer on hold to make the changes to the account,1,1
+square,Agent puts the customer on hold to investigate the issue,1,1
+square,Agent puts the customer on hold to generate the invoice,1,1
+square,Agent puts the customer on hold to check with the technical team,1,1
+square,Agent puts the customer on hold to check with the finance team,1,1
+square,Agent puts the customer on hold to check the warranty status,1,1
+square,Agent updates the email ID in the system,1,1
+square,Agent troubleshoots the issue and provides assistance to the customer,1,1
+square,Agent transfers the call to the technical team,1,1
+square,Agent transfers the call to the installation team,1,1
+square,Agent transfers the call to the exchange team,1,1
+square,Agent transfers the call to the customer support center,1,1
+square,Agent transfers the call to the billing department,1,1
+square,Agent transfers the call to the Returns and Refunds team,1,1
+square,Agent transfers the call to her supervisor,1,1
+square,Agent transfers the call to a senior agent,1,1
+square,Agent sends the verification code to the customer's mobile number,1,1
+square,Agent sends the invoice to the customer's email address,1,1
+square,Agent sends a verification code to the customer's mobile number,1,1
+square,Customer follows the steps provided by the agent,1,1
+square,Customer follows the agent's instructions and links their mobile number to their account,1,1
+square,Customer enters the verification code and clicks on verify button,1,1
+square,Customer enters the code and completes the verification process,1,1
+square,"Customer clicks on the ""Submit"" button",1,1
+square,Customer checks the water source,1,1
+square,Customer checks the outdoor unit,1,1
+square,Customer checks the air filter,1,1
+square,Customer changes the email ID linked to the account,1,1
+square,Billing Agent puts the customer on hold to check the order details,1,1
+square,Agent verifies the customer's mobile number and email address,1,1
+square,Agent updates the order and confirms the details with the customer,1,1
+square,Agent updates the email address in the system,1,1
+square,Agent updates the email ID on the customer's account,1,1
+square,Agent updates the email ID on the account,1,1
+square,Customer tries to verify the mobile number and email ID,1,1
+square,Customer tries to sign up with a personal email ID but still faces the same issue,1,1
+square,Customer tries to sign up using the new country code,1,1
+square,Customer tries to reset the password and successfully logs in,1,1
+square,Senior agent puts the customer on hold to check the policy,1,1
+square,Senior agent picks up the call,1,1
+square,Returns and Refunds team puts the customer on hold to check the details,1,1
+square,Returns and Exchanges team puts the customer on hold to check the return fee,1,1
+square,Manager puts the customer on hold briefly to check the order details,1,1
+square,Manager processes the refund and the discount,1,1
+square,Junior agent puts the customer on hold to check the order details,1,1
+square,Junior agent puts the customer on hold to check the manual,1,1
+square,Customer uninstalls and reinstalls the app,1,1
+square,Customer tries using the food processor again and confirms that it's still not working properly.,1,1
+square,customer provides the links,1,1
+square,agent puts the customer on hold for a couple of minutes while they check the links,1,1
+square,The exchange team transfers the call back to the agent,1,1
+square,The customer tries the troubleshooting steps,1,1
+square,The call ends,1,1
+square,The agent puts the customer on hold and checks the eligibility for return or exchange,1,1
+square,Technical team registers the personal email ID and informs the customer,1,1
+square,Supervisor transfers the call to the manager,1,1
+square,Supervisor puts the customer on hold to check with the team,1,1
+square,Supervisor puts the customer on hold for a few minutes,1,1
+square,Supervisor puts the customer on hold briefly to check the order details,1,1
+square,Supervisor puts the call on hold,1,1
+square,Customer logs out and logs back in with their mobile number successfully,1,1
+square,Customer tries the troubleshooting steps,1,1
+square,Customer sends the pictures to the agent,1,1
+square,Customer removes the filter,1,1
+square,Customer receives the verification code and provides it to the agent,1,1
+square,Customer receives the code and provides it to the agent,1,1
+square,Customer puts the call on hold to clear the browser cache and cookies,1,1
+square,Customer puts the call on hold to check the bank statements,1,1
+square,Customer puts the call on hold for a few minutes,1,1
+square,Customer puts the call on hold,1,1
+square,Customer puts the agent on hold for a few minutes,1,1
+square,puts the customer on hold and checks with the supervisor,1,1

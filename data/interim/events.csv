@@ -1,0 +1,1155 @@
+conversation_id,bracket_type,raw_text,event_text,start_pos,end_pos,event_normalized,final_event_type,review_status
+1,round,(OTG),OTG,188,193,otg,non_event,reviewed
+1,round,(After a few moments),After a few moments,835,856,after a few moments,elapsed_time,reviewed
+2,round,(After a few seconds),After a few seconds,473,494,after a few seconds,elapsed_time,reviewed
+3,square,[Agent puts the customer on hold to check the account details],Agent puts the customer on hold to check the account details,562,624,agent puts the customer on hold to check the account details,hold_wait,reviewed
+4,round,(Agent puts the customer on hold for a minute),Agent puts the customer on hold for a minute,616,662,agent puts the customer on hold for a minute,hold_wait,reviewed
+4,round,(After a few minutes),After a few minutes,1007,1028,after a few minutes,elapsed_time,reviewed
+4,round,(After a few minutes),After a few minutes,1546,1567,after a few minutes,elapsed_time,reviewed
+5,round,(Customer is put on hold),Customer is put on hold,626,651,customer is put on hold,hold_wait,reviewed
+5,round,(Customer is transferred to the delivery specialist),Customer is transferred to the delivery specialist,1262,1314,customer is transferred to the delivery specialist,handoff,reviewed
+5,round,(Customer is put on hold),Customer is put on hold,1969,1994,customer is put on hold,hold_wait,reviewed
+5,round,(Customer is put on hold),Customer is put on hold,2462,2487,customer is put on hold,hold_wait,reviewed
+6,round,(After a few seconds),After a few seconds,1589,1610,after a few seconds,elapsed_time,reviewed
+7,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,1702,1745,customer is put on hold for a few minutes,hold_wait,reviewed
+8,round,(After a brief hold),After a brief hold,864,884,after a brief hold,hold_wait,reviewed
+9,round,(Customer is on hold for three minutes),Customer is on hold for three minutes,667,706,customer is on hold for three minutes,hold_wait,reviewed
+9,round,(Customer is on hold for five minutes),Customer is on hold for five minutes,1298,1336,customer is on hold for five minutes,hold_wait,reviewed
+10,round,(holds for a minute),holds for a minute,559,579,holds for a minute,hold_wait,reviewed
+10,round,(holds for a minute),holds for a minute,875,895,holds for a minute,hold_wait,reviewed
+10,round,(resends the codes),resends the codes,1246,1265,resends the codes,service_action,reviewed
+11,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,461,512,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+14,square,[Agent puts the customer on hold briefly to look up the information],Agent puts the customer on hold briefly to look up the information,557,625,agent puts the customer on hold briefly to look up the information,hold_wait,reviewed
+14,square,[Customer puts the agent on hold for a few minutes],Customer puts the agent on hold for a few minutes,1550,1601,customer puts the agent on hold for a few minutes,hold_wait,reviewed
+14,square,[Customer tries using the food processor again and confirms that it's still not working properly.],Customer tries using the food processor again and confirms that it's still not working properly.,1845,1943,customer tries using the food processor again and confirms that it's still not working properly,customer_action,reviewed
+15,round,(OTG),OTG,57,62,otg,non_event,reviewed
+15,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,1095,1146,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+16,round,(After a few minutes),After a few minutes,461,482,after a few minutes,elapsed_time,reviewed
+16,round,(After a few minutes),After a few minutes,1052,1073,after a few minutes,elapsed_time,reviewed
+18,round,(Agent puts the customer on hold for two minutes),Agent puts the customer on hold for two minutes,798,847,agent puts the customer on hold for two minutes,hold_wait,reviewed
+19,round,(puts the customer on hold for a few minutes),puts the customer on hold for a few minutes,456,501,puts the customer on hold for a few minutes,hold_wait,reviewed
+19,square,[Agent transfers the call to the supervisor],Agent transfers the call to the supervisor,1532,1576,agent transfers the call to the supervisor,handoff,reviewed
+21,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,882,920,customer is put on hold for a minute,hold_wait,reviewed
+21,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,1487,1530,customer is put on hold for a few minutes,hold_wait,reviewed
+23,square,[Agent puts the customer on hold briefly to investigate the issue],Agent puts the customer on hold briefly to investigate the issue,790,856,agent puts the customer on hold briefly to investigate the issue,hold_wait,reviewed
+24,round,(Customer is put on hold for a minute.),Customer is put on hold for a minute.,394,433,customer is put on hold for a minute,hold_wait,reviewed
+24,round,(Customer is put on hold for a minute.),Customer is put on hold for a minute.,1149,1188,customer is put on hold for a minute,hold_wait,reviewed
+26,square,[Customer puts the call on hold],Customer puts the call on hold,851,883,customer puts the call on hold,hold_wait,reviewed
+26,square,[After a few minutes],After a few minutes,885,906,after a few minutes,elapsed_time,reviewed
+28,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,501,552,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+28,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,982,1033,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+29,round,(Customer is put on hold),Customer is put on hold,808,833,customer is put on hold,hold_wait,reviewed
+29,round,(Customer provides the zip code),Customer provides the zip code,1651,1683,customer provides the zip code,customer_action,reviewed
+30,round,(Customer is on hold for a minute.),Customer is on hold for a minute.,828,863,customer is on hold for a minute,hold_wait,reviewed
+30,round,(Customer is on hold for a minute.),Customer is on hold for a minute.,1623,1658,customer is on hold for a minute,hold_wait,reviewed
+30,round,(Customer is on hold for a minute.),Customer is on hold for a minute.,1966,2001,customer is on hold for a minute,hold_wait,reviewed
+31,round,(Customer on hold for 2 minutes),Customer on hold for 2 minutes,602,634,customer on hold for 2 minutes,hold_wait,reviewed
+31,round,(Customer transferred to a senior agent),Customer transferred to a senior agent,2608,2648,customer transferred to a senior agent,handoff,reviewed
+32,square,[Agent puts the customer on hold to check the account details],Agent puts the customer on hold to check the account details,845,907,agent puts the customer on hold to check the account details,hold_wait,reviewed
+32,square,[Customer follows the steps provided by the agent],Customer follows the steps provided by the agent,1355,1405,customer follows the steps provided by the agent,customer_action,reviewed
+32,square,[Agent puts the customer on hold to check the verification status],Agent puts the customer on hold to check the verification status,1631,1697,agent puts the customer on hold to check the verification status,hold_wait,reviewed
+32,square,"[Agent resends the OTP, and the customer enters the OTP]","Agent resends the OTP, and the customer enters the OTP",2083,2139,"agent resends the otp, and the customer enters the otp",service_action,reviewed
+33,round,(Agent puts the customer on hold for a few minutes),Agent puts the customer on hold for a few minutes,681,732,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+33,round,(Agent transfers the call to the account specialist),Agent transfers the call to the account specialist,1083,1135,agent transfers the call to the account specialist,handoff,reviewed
+33,round,(Specialist puts the customer on hold for a few minutes),Specialist puts the customer on hold for a few minutes,1562,1618,specialist puts the customer on hold for a few minutes,hold_wait,reviewed
+34,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,483,521,customer is put on hold for a minute,hold_wait,reviewed
+34,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,1026,1069,customer is put on hold for a few minutes,hold_wait,reviewed
+35,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,661,712,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+36,round,(Customer is put on hold for a few minutes.),Customer is put on hold for a few minutes.,1262,1306,customer is put on hold for a few minutes,hold_wait,reviewed
+37,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,1179,1230,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+37,asterisk,*hangs up*,hangs up,2688,2698,hangs up,call_end,reviewed
+38,square,[Agent transfers the call to the Returns and Exchanges team],Agent transfers the call to the Returns and Exchanges team,661,721,agent transfers the call to the returns and exchanges team,handoff,reviewed
+38,square,[Returns and Exchanges team puts the customer on hold to check the availability],Returns and Exchanges team puts the customer on hold to check the availability,1419,1499,returns and exchanges team puts the customer on hold to check the availability,hold_wait,reviewed
+39,round,(555),555,1311,1316,555,non_event,reviewed
+42,square,[Agent puts the customer on hold to transfer the call],Agent puts the customer on hold to transfer the call,1436,1490,agent puts the customer on hold to transfer the call,hold_wait,reviewed
+42,square,[Senior agent picks up the call],Senior agent picks up the call,1647,1679,senior agent picks up the call,service_action,reviewed
+42,square,[Senior agent puts the customer on hold to check the policy],Senior agent puts the customer on hold to check the policy,2266,2326,senior agent puts the customer on hold to check the policy,hold_wait,reviewed
+43,round,(Agent puts the customer on hold for a few minutes to check the availability of the product in nearby locations),Agent puts the customer on hold for a few minutes to check the availability of the product in nearby locations,606,718,agent puts the customer on hold for a few minutes to check the availability of the product in nearby locations,hold_wait,reviewed
+44,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,789,827,customer is put on hold for a minute,hold_wait,reviewed
+44,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,1363,1406,customer is put on hold for a few minutes,hold_wait,reviewed
+45,square,[Agent checks the status of the refund],Agent checks the status of the refund,683,722,agent checks the status of the refund,service_action,reviewed
+46,round,(Customer is put on hold),Customer is put on hold,509,534,customer is put on hold,hold_wait,reviewed
+46,round,(Customer is put on hold),Customer is put on hold,1016,1041,customer is put on hold,hold_wait,reviewed
+46,round,(Customer is put on hold),Customer is put on hold,1635,1660,customer is put on hold,hold_wait,reviewed
+46,round,(Customer is put on hold),Customer is put on hold,2086,2111,customer is put on hold,hold_wait,reviewed
+48,round,(Customer is put on hold),Customer is put on hold,712,737,customer is put on hold,hold_wait,reviewed
+51,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,632,683,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+53,square,[Agent puts the customer on hold to check the order details],Agent puts the customer on hold to check the order details,538,598,agent puts the customer on hold to check the order details,hold_wait,reviewed
+54,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,742,780,customer is put on hold for a minute,hold_wait,reviewed
+55,square,[Agent puts the customer on hold briefly to check the issue],Agent puts the customer on hold briefly to check the issue,791,851,agent puts the customer on hold briefly to check the issue,hold_wait,reviewed
+55,square,[Agent puts the customer on hold briefly to check the return policy],Agent puts the customer on hold briefly to check the return policy,1556,1624,agent puts the customer on hold briefly to check the return policy,hold_wait,reviewed
+55,square,[Customer sends the pictures to the agent],Customer sends the pictures to the agent,2340,2382,customer sends the pictures to the agent,customer_action,reviewed
+56,square,[Agent puts the customer on hold briefly to check the issue],Agent puts the customer on hold briefly to check the issue,566,626,agent puts the customer on hold briefly to check the issue,hold_wait,reviewed
+56,square,[Agent checks the refund amount and confirms with the customer],Agent checks the refund amount and confirms with the customer,1829,1892,agent checks the refund amount and confirms with the customer,service_action,reviewed
+57,square,[Agent puts the customer on hold for a minute],Agent puts the customer on hold for a minute,438,484,agent puts the customer on hold for a minute,hold_wait,reviewed
+58,round,(OTG),OTG,196,201,otg,non_event,reviewed
+58,round,(Customer is put on hold for 2 minutes while the agent checks the order status),Customer is put on hold for 2 minutes while the agent checks the order status,517,596,customer is put on hold for 2 minutes while the agent checks the order status,hold_wait,reviewed
+58,round,(Customer is put on hold for 3 minutes while the agent contacts the carrier),Customer is put on hold for 3 minutes while the agent contacts the carrier,954,1030,customer is put on hold for 3 minutes while the agent contacts the carrier,hold_wait,reviewed
+59,round,(Agent puts the customer on hold for three minutes),Agent puts the customer on hold for three minutes,693,744,agent puts the customer on hold for three minutes,hold_wait,reviewed
+59,round,(Agent transfers the call to the supervisor),Agent transfers the call to the supervisor,1488,1532,agent transfers the call to the supervisor,handoff,reviewed
+59,round,(Supervisor puts the customer on hold for five minutes),Supervisor puts the customer on hold for five minutes,2163,2218,supervisor puts the customer on hold for five minutes,hold_wait,reviewed
+60,round,(After a few minutes),After a few minutes,1012,1033,after a few minutes,elapsed_time,reviewed
+61,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,428,466,customer is put on hold for a minute,hold_wait,reviewed
+62,round,(555),555,611,616,555,non_event,reviewed
+63,round,(Agent checks the order details),Agent checks the order details,442,474,agent checks the order details,service_action,reviewed
+63,round,(Customer logs in to their account),Customer logs in to their account,856,891,customer logs in to their account,customer_action,reviewed
+63,round,(Customer navigates to the order details page),Customer navigates to the order details page,974,1020,customer navigates to the order details page,customer_action,reviewed
+65,square,[After a few minutes],After a few minutes,679,700,after a few minutes,elapsed_time,reviewed
+67,square,[Customer adds the Omron BP monitor to the cart and proceeds to checkout],Customer adds the Omron BP monitor to the cart and proceeds to checkout,1138,1211,customer adds the omron bp monitor to the cart and proceeds to checkout,customer_action,reviewed
+67,square,[Agent checks the system and finds out that there is a technical issue with the payment gateway],Agent checks the system and finds out that there is a technical issue with the payment gateway,1630,1726,agent checks the system and finds out that there is a technical issue with the payment gateway,service_action,reviewed
+67,square,[Customer adds the Omron BP monitor to the cart and proceeds to checkout],Customer adds the Omron BP monitor to the cart and proceeds to checkout,2430,2503,customer adds the omron bp monitor to the cart and proceeds to checkout,customer_action,reviewed
+67,square,[Customer tries using a different device and is able to complete the transaction successfully],Customer tries using a different device and is able to complete the transaction successfully,2808,2902,customer tries using a different device and is able to complete the transaction successfully,customer_action,reviewed
+69,square,"[Agent proceeds to guide the customer through the installation process, providing clear and concise instructions]","Agent proceeds to guide the customer through the installation process, providing clear and concise instructions",1174,1287,"agent proceeds to guide the customer through the installation process, providing clear and concise instructions",service_action,reviewed
+70,round,(Customer on hold for a minute),Customer on hold for a minute,779,810,customer on hold for a minute,hold_wait,reviewed
+71,square,[Agent puts the customer on hold and checks the invoice status],Agent puts the customer on hold and checks the invoice status,979,1042,agent puts the customer on hold and checks the invoice status,hold_wait,reviewed
+72,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,489,527,customer is put on hold for a minute,hold_wait,reviewed
+72,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,1186,1224,customer is put on hold for a minute,hold_wait,reviewed
+73,square,[After a few minutes],After a few minutes,799,820,after a few minutes,elapsed_time,reviewed
+73,square,[After a few minutes],After a few minutes,1719,1740,after a few minutes,elapsed_time,reviewed
+74,round,(Agent transfers the call to the shipping team.),Agent transfers the call to the shipping team.,999,1047,agent transfers the call to the shipping team,handoff,reviewed
+74,round,(Customer is put on hold for a few minutes.),Customer is put on hold for a few minutes.,1629,1673,customer is put on hold for a few minutes,hold_wait,reviewed
+75,square,[After a brief hold],After a brief hold,969,989,after a brief hold,hold_wait,reviewed
+75,square,[After a few minutes],After a few minutes,2063,2084,after a few minutes,elapsed_time,reviewed
+77,round,(555),555,459,464,555,non_event,reviewed
+77,square,[Agent puts the customer on hold briefly to check the order details],Agent puts the customer on hold briefly to check the order details,593,661,agent puts the customer on hold briefly to check the order details,hold_wait,reviewed
+77,square,[Agent puts the customer on hold briefly to check for available options],Agent puts the customer on hold briefly to check for available options,1245,1317,agent puts the customer on hold briefly to check for available options,hold_wait,reviewed
+77,square,[Agent puts the customer on hold briefly to check for other available options],Agent puts the customer on hold briefly to check for other available options,2008,2086,agent puts the customer on hold briefly to check for other available options,hold_wait,reviewed
+77,square,[Agent puts the customer on hold briefly to contact the courier],Agent puts the customer on hold briefly to contact the courier,2599,2663,agent puts the customer on hold briefly to contact the courier,hold_wait,reviewed
+77,square,[Agent puts the customer on hold briefly to inform the courier],Agent puts the customer on hold briefly to inform the courier,3126,3189,agent puts the customer on hold briefly to inform the courier,hold_wait,reviewed
+78,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,501,552,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+78,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,1544,1595,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+79,round,(Customer is put on hold for a few minutes.),Customer is put on hold for a few minutes.,627,671,customer is put on hold for a few minutes,hold_wait,reviewed
+80,round,(One-Time Password),One-Time Password,1192,1211,one-time password,non_event,reviewed
+80,round,(pause),pause,1399,1406,pause,elapsed_time,reviewed
+81,round,(Customer is put on hold for a minute.),Customer is put on hold for a minute.,721,760,customer is put on hold for a minute,hold_wait,reviewed
+82,round,(After a few minutes),After a few minutes,796,817,after a few minutes,elapsed_time,reviewed
+83,round,(Customer is put on hold for a minute.),Customer is put on hold for a minute.,410,449,customer is put on hold for a minute,hold_wait,reviewed
+83,round,(Customer is put on hold for a minute.),Customer is put on hold for a minute.,889,928,customer is put on hold for a minute,hold_wait,reviewed
+84,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,1252,1303,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+86,round,(Agent puts the customer on hold for a few minutes.),Agent puts the customer on hold for a few minutes.,1569,1621,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+87,round,(Agent puts the customer on hold for a few minutes),Agent puts the customer on hold for a few minutes,981,1032,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+88,square,[Agent puts the customer on hold and checks the account details and air conditioner availability],Agent puts the customer on hold and checks the account details and air conditioner availability,667,764,agent puts the customer on hold and checks the account details and air conditioner availability,hold_wait,reviewed
+89,square,[Agent puts the customer on hold to check the order status],Agent puts the customer on hold to check the order status,426,485,agent puts the customer on hold to check the order status,hold_wait,reviewed
+89,square,[Agent puts the customer on hold to check the delivery options],Agent puts the customer on hold to check the delivery options,1371,1434,agent puts the customer on hold to check the delivery options,hold_wait,reviewed
+91,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,948,986,customer is put on hold for a minute,hold_wait,reviewed
+93,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,922,973,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+93,square,[Customer receives the verification code and provides it to the agent],Customer receives the verification code and provides it to the agent,1344,1414,customer receives the verification code and provides it to the agent,customer_action,reviewed
+93,square,[Agent updates the email ID in the system],Agent updates the email ID in the system,1548,1590,agent updates the email id in the system,service_action,reviewed
+94,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,815,853,customer is put on hold for a minute,hold_wait,reviewed
+94,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,1842,1885,customer is put on hold for a few minutes,hold_wait,reviewed
+95,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,546,584,customer is put on hold for a minute,hold_wait,reviewed
+96,square,[puts the customer on hold and checks the troubleshooting steps],puts the customer on hold and checks the troubleshooting steps,976,1040,puts the customer on hold and checks the troubleshooting steps,hold_wait,reviewed
+98,square,[Agent puts the customer on hold to check the account],Agent puts the customer on hold to check the account,572,626,agent puts the customer on hold to check the account,hold_wait,reviewed
+99,square,[Agent checks the status of the order],Agent checks the status of the order,537,575,agent checks the status of the order,service_action,reviewed
+99,square,[Agent puts the customer on hold and consults with a senior team member],Agent puts the customer on hold and consults with a senior team member,1394,1466,agent puts the customer on hold and consults with a senior team member,hold_wait,reviewed
+100,round,(Agent puts the customer on hold for three minutes),Agent puts the customer on hold for three minutes,692,743,agent puts the customer on hold for three minutes,hold_wait,reviewed
+100,round,(Agent puts the customer on hold for five minutes),Agent puts the customer on hold for five minutes,1782,1832,agent puts the customer on hold for five minutes,hold_wait,reviewed
+102,round,(Agent transfers the call to the Verification Team),Agent transfers the call to the Verification Team,834,885,agent transfers the call to the verification team,handoff,reviewed
+102,round,(123),123,1378,1383,123,non_event,reviewed
+102,round,(Customer hangs up),Customer hangs up,1871,1890,customer hangs up,call_end,reviewed
+105,square,[Agent checks the status of the order],Agent checks the status of the order,606,644,agent checks the status of the order,service_action,reviewed
+106,round,(Customer is put on hold for a minute.),Customer is put on hold for a minute.,369,408,customer is put on hold for a minute,hold_wait,reviewed
+108,square,[Agent puts the customer on hold briefly to look up the information],Agent puts the customer on hold briefly to look up the information,618,686,agent puts the customer on hold briefly to look up the information,hold_wait,reviewed
+108,square,[After a few minutes],After a few minutes,1447,1468,after a few minutes,elapsed_time,reviewed
+108,square,[Customer enters the verification code and clicks on verify button],Customer enters the verification code and clicks on verify button,1677,1744,customer enters the verification code and clicks on verify button,customer_action,reviewed
+109,round,(Customer is put on hold),Customer is put on hold,460,485,customer is put on hold,hold_wait,reviewed
+109,round,(Customer is put on hold),Customer is put on hold,1019,1044,customer is put on hold,hold_wait,reviewed
+109,round,(Customer is put on hold),Customer is put on hold,1847,1872,customer is put on hold,hold_wait,reviewed
+110,round,(Customer is put on hold),Customer is put on hold,808,833,customer is put on hold,hold_wait,reviewed
+112,square,[Agent puts the customer on hold briefly to deactivate the account],Agent puts the customer on hold briefly to deactivate the account,1867,1934,agent puts the customer on hold briefly to deactivate the account,hold_wait,reviewed
+113,square,[After a few minutes],After a few minutes,837,858,after a few minutes,elapsed_time,reviewed
+114,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,525,576,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+114,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,994,1045,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+116,round,(Customer is put on hold for a few minutes.),Customer is put on hold for a few minutes.,1765,1809,customer is put on hold for a few minutes,hold_wait,reviewed
+118,round,(puts customer on hold for a few minutes),puts customer on hold for a few minutes,1291,1332,puts customer on hold for a few minutes,hold_wait,reviewed
+119,round,(After a few minutes),After a few minutes,479,500,after a few minutes,elapsed_time,reviewed
+119,round,(After a few minutes),After a few minutes,820,841,after a few minutes,elapsed_time,reviewed
+121,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,756,794,customer is put on hold for a minute,hold_wait,reviewed
+121,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,1071,1109,customer is put on hold for a minute,hold_wait,reviewed
+123,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,1029,1067,customer is put on hold for a minute,hold_wait,reviewed
+123,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,1417,1460,customer is put on hold for a few minutes,hold_wait,reviewed
+127,round,(123),123,1316,1321,123,non_event,reviewed
+128,round,(OTG),OTG,203,208,otg,non_event,reviewed
+128,round,(After a few minutes),After a few minutes,1255,1276,after a few minutes,elapsed_time,reviewed
+130,round,(Customer is put on hold for a few minutes.),Customer is put on hold for a few minutes.,578,622,customer is put on hold for a few minutes,hold_wait,reviewed
+131,round,(Customer on hold for 3 minutes),Customer on hold for 3 minutes,661,693,customer on hold for 3 minutes,hold_wait,reviewed
+132,round,(Customer is put on hold),Customer is put on hold,698,723,customer is put on hold,hold_wait,reviewed
+132,round,(Customer is put on hold),Customer is put on hold,1549,1574,customer is put on hold,hold_wait,reviewed
+132,round,(Customer is transferred to the technical specialist),Customer is transferred to the technical specialist,2231,2284,customer is transferred to the technical specialist,handoff,reviewed
+132,round,(Customer is put on hold),Customer is put on hold,2921,2946,customer is put on hold,hold_wait,reviewed
+136,square,[Agent puts the customer on hold briefly to investigate the issue],Agent puts the customer on hold briefly to investigate the issue,818,884,agent puts the customer on hold briefly to investigate the issue,hold_wait,reviewed
+137,round,(Customer on hold for a few minutes),Customer on hold for a few minutes,1322,1358,customer on hold for a few minutes,hold_wait,reviewed
+138,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,796,834,customer is put on hold for a minute,hold_wait,reviewed
+138,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,1736,1779,customer is put on hold for a few minutes,hold_wait,reviewed
+139,round,(Agent puts the customer on hold and checks the inventory),Agent puts the customer on hold and checks the inventory,2544,2602,agent puts the customer on hold and checks the inventory,hold_wait,reviewed
+140,round,(Customer is put on hold),Customer is put on hold,459,484,customer is put on hold,hold_wait,reviewed
+141,round,(Agent puts the customer on hold and checks with the more experienced team member),Agent puts the customer on hold and checks with the more experienced team member,1223,1305,agent puts the customer on hold and checks with the more experienced team member,hold_wait,reviewed
+144,square,[Agent puts the customer on hold briefly to check the issue],Agent puts the customer on hold briefly to check the issue,589,649,agent puts the customer on hold briefly to check the issue,hold_wait,reviewed
+144,square,[Agent checks the pickup and delivery dates and confirms with the customer],Agent checks the pickup and delivery dates and confirms with the customer,2062,2137,agent checks the pickup and delivery dates and confirms with the customer,service_action,reviewed
+145,round,(OTG),OTG,231,236,otg,non_event,reviewed
+146,square,[Agent transfers the call to the Returns and Exchanges team],Agent transfers the call to the Returns and Exchanges team,667,727,agent transfers the call to the returns and exchanges team,handoff,reviewed
+146,square,[Returns and Exchanges team puts the customer on hold to check the return fee],Returns and Exchanges team puts the customer on hold to check the return fee,2261,2339,returns and exchanges team puts the customer on hold to check the return fee,hold_wait,reviewed
+148,square,[Agent puts the customer on hold and checks the inventory],Agent puts the customer on hold and checks the inventory,788,846,agent puts the customer on hold and checks the inventory,hold_wait,reviewed
+148,square,"[Agent generates the order, calculates the price, and confirms it with the customer.]","Agent generates the order, calculates the price, and confirms it with the customer.",1510,1595,"agent generates the order, calculates the price, and confirms it with the customer",service_action,reviewed
+149,round,(Customer is put on hold for a few minutes.),Customer is put on hold for a few minutes.,713,757,customer is put on hold for a few minutes,hold_wait,reviewed
+151,round,(Customer is put on hold for a minute.),Customer is put on hold for a minute.,526,565,customer is put on hold for a minute,hold_wait,reviewed
+152,round,(After a brief hold),After a brief hold,508,528,after a brief hold,hold_wait,reviewed
+152,round,(After a brief hold),After a brief hold,1309,1329,after a brief hold,hold_wait,reviewed
+154,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,534,585,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+154,round,(CoD),CoD,714,719,cod,non_event,reviewed
+155,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,855,906,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+156,round,(Customer on hold for 2 minutes),Customer on hold for 2 minutes,884,916,customer on hold for 2 minutes,hold_wait,reviewed
+156,round,(Customer on hold for 3 minutes),Customer on hold for 3 minutes,1650,1682,customer on hold for 3 minutes,hold_wait,reviewed
+159,round,(Customer is put on hold),Customer is put on hold,509,534,customer is put on hold,hold_wait,reviewed
+160,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,796,839,customer is put on hold for a few minutes,hold_wait,reviewed
+160,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,1490,1533,customer is put on hold for a few minutes,hold_wait,reviewed
+162,round,(pause),pause,505,512,pause,elapsed_time,reviewed
+163,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,1257,1308,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+164,round,(Customer waits for a minute),Customer waits for a minute,919,948,customer waits for a minute,hold_wait,reviewed
+167,square,[Agent puts the customer on hold to check the order details],Agent puts the customer on hold to check the order details,582,642,agent puts the customer on hold to check the order details,hold_wait,reviewed
+167,square,[Agent puts the customer on hold to check the estimated delivery date],Agent puts the customer on hold to check the estimated delivery date,1880,1950,agent puts the customer on hold to check the estimated delivery date,hold_wait,reviewed
+168,round,(After a few minutes),After a few minutes,1299,1320,after a few minutes,elapsed_time,reviewed
+169,round,(Customer is on hold for a minute.),Customer is on hold for a minute.,904,939,customer is on hold for a minute,hold_wait,reviewed
+169,round,(Customer is on hold for a minute.),Customer is on hold for a minute.,1617,1652,customer is on hold for a minute,hold_wait,reviewed
+170,square,[Agent puts the customer on hold and checks the brand's policy],Agent puts the customer on hold and checks the brand's policy,702,765,agent puts the customer on hold and checks the brand's policy,hold_wait,reviewed
+172,square,[Agent puts the customer on hold to check the order details],Agent puts the customer on hold to check the order details,597,657,agent puts the customer on hold to check the order details,hold_wait,reviewed
+173,round,(Customer is put on hold for a minute.),Customer is put on hold for a minute.,598,637,customer is put on hold for a minute,hold_wait,reviewed
+173,round,(Customer is put on hold for a minute.),Customer is put on hold for a minute.,1058,1097,customer is put on hold for a minute,hold_wait,reviewed
+174,round,(555),555,444,449,555,non_event,reviewed
+174,round,(Agent puts customer on hold for a minute and checks the system),Agent puts customer on hold for a minute and checks the system,692,756,agent puts customer on hold for a minute and checks the system,hold_wait,reviewed
+174,round,(555),555,1433,1438,555,non_event,reviewed
+174,round,(Customer tries the verification process),Customer tries the verification process,1738,1779,customer tries the verification process,customer_action,reviewed
+177,round,(Customer on hold for 2-3 minutes),Customer on hold for 2-3 minutes,1543,1577,customer on hold for 2-3 minutes,hold_wait,reviewed
+178,square,[Agent puts the customer on hold to check the warranty status],Agent puts the customer on hold to check the warranty status,1284,1346,agent puts the customer on hold to check the warranty status,hold_wait,reviewed
+179,round,(Customer is put on hold for a few minutes.),Customer is put on hold for a few minutes.,974,1018,customer is put on hold for a few minutes,hold_wait,reviewed
+181,square,[Agent puts the customer on hold briefly to look up the information],Agent puts the customer on hold briefly to look up the information,419,487,agent puts the customer on hold briefly to look up the information,hold_wait,reviewed
+183,round,(Agent puts the customer on hold for three minutes),Agent puts the customer on hold for three minutes,909,960,agent puts the customer on hold for three minutes,hold_wait,reviewed
+184,square,[Agent puts the customer on hold to check the account details],Agent puts the customer on hold to check the account details,590,652,agent puts the customer on hold to check the account details,hold_wait,reviewed
+184,square,[Agent puts the customer on hold to check with the finance team],Agent puts the customer on hold to check with the finance team,1287,1351,agent puts the customer on hold to check with the finance team,hold_wait,reviewed
+185,square,[After a brief hold],After a brief hold,520,540,after a brief hold,hold_wait,reviewed
+186,round,(OTG),OTG,80,85,otg,non_event,reviewed
+187,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,686,724,customer is put on hold for a minute,hold_wait,reviewed
+188,round,(Agent puts the customer on hold for a minute while checking the seller's policy),Agent puts the customer on hold for a minute while checking the seller's policy,638,719,agent puts the customer on hold for a minute while checking the seller's policy,hold_wait,reviewed
+190,asterisk,*hangs up*,hangs up,2181,2191,hangs up,call_end,reviewed
+191,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,595,633,customer is put on hold for a minute,hold_wait,reviewed
+191,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,1809,1852,customer is put on hold for a few minutes,hold_wait,reviewed
+192,round,(Customer is on hold for a couple of minutes),Customer is on hold for a couple of minutes,1619,1664,customer is on hold for a couple of minutes,hold_wait,reviewed
+194,round,(Customer is put on hold for a few minutes.),Customer is put on hold for a few minutes.,1082,1126,customer is put on hold for a few minutes,hold_wait,reviewed
+194,round,(Customer is put on hold for a few minutes.),Customer is put on hold for a few minutes.,2074,2118,customer is put on hold for a few minutes,hold_wait,reviewed
+196,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,826,864,customer is put on hold for a minute,hold_wait,reviewed
+196,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,2033,2076,customer is put on hold for a few minutes,hold_wait,reviewed
+198,square,[After a brief hold],After a brief hold,523,543,after a brief hold,hold_wait,reviewed
+198,square,[After a brief hold],After a brief hold,1327,1347,after a brief hold,hold_wait,reviewed
+199,round,(Customer is put on hold for a minute.),Customer is put on hold for a minute.,442,481,customer is put on hold for a minute,hold_wait,reviewed
+199,round,(Customer is put on hold for a minute.),Customer is put on hold for a minute.,1261,1300,customer is put on hold for a minute,hold_wait,reviewed
+199,round,(Customer is put on hold for a minute.),Customer is put on hold for a minute.,1785,1824,customer is put on hold for a minute,hold_wait,reviewed
+200,square,[Agent puts the customer on hold and checks the details],Agent puts the customer on hold and checks the details,918,974,agent puts the customer on hold and checks the details,hold_wait,reviewed
+200,square,[Agent transfers the call to the Returns and Refunds team],Agent transfers the call to the Returns and Refunds team,1317,1375,agent transfers the call to the returns and refunds team,handoff,reviewed
+200,square,[Returns and Refunds team puts the customer on hold to check the details],Returns and Refunds team puts the customer on hold to check the details,2202,2275,returns and refunds team puts the customer on hold to check the details,hold_wait,reviewed
+201,round,(OTG),OTG,67,72,otg,non_event,reviewed
+201,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,589,640,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+202,square,[country code],country code,1477,1491,country code,non_event,reviewed
+202,square,[phone number],phone number,1491,1505,phone number,non_event,reviewed
+203,round,(OTG),OTG,174,179,otg,non_event,reviewed
+203,square,[Agent puts the customer on hold to check the order details],Agent puts the customer on hold to check the order details,526,586,agent puts the customer on hold to check the order details,hold_wait,reviewed
+204,round,(Customer is put on hold),Customer is put on hold,1297,1322,customer is put on hold,hold_wait,reviewed
+204,round,(Customer is transferred to the exchange specialist),Customer is transferred to the exchange specialist,2286,2338,customer is transferred to the exchange specialist,handoff,reviewed
+204,round,(Customer is put on hold),Customer is put on hold,3071,3096,customer is put on hold,hold_wait,reviewed
+205,round,(CoD),CoD,578,583,cod,non_event,reviewed
+207,square,[Agent puts the customer on hold briefly to look up the information],Agent puts the customer on hold briefly to look up the information,471,539,agent puts the customer on hold briefly to look up the information,hold_wait,reviewed
+209,round,(After a few minutes),After a few minutes,506,527,after a few minutes,elapsed_time,reviewed
+210,round,(Sarah transfers the call to a senior team member),Sarah transfers the call to a senior team member,1736,1786,sarah transfers the call to a senior team member,handoff,reviewed
+211,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,468,506,customer is put on hold for a minute,hold_wait,reviewed
+214,square,[Agent transfers the call to a senior agent],Agent transfers the call to a senior agent,1125,1169,agent transfers the call to a senior agent,handoff,reviewed
+215,round,(Customer is put on hold),Customer is put on hold,569,594,customer is put on hold,hold_wait,reviewed
+216,round,(After a few minutes),After a few minutes,1238,1259,after a few minutes,elapsed_time,reviewed
+218,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,613,664,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+218,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,1200,1251,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+221,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,699,737,customer is put on hold for a minute,hold_wait,reviewed
+222,square,[After a few minutes],After a few minutes,739,760,after a few minutes,elapsed_time,reviewed
+223,round,(Customer is put on hold),Customer is put on hold,528,553,customer is put on hold,hold_wait,reviewed
+223,round,(Customer is put on hold),Customer is put on hold,1012,1037,customer is put on hold,hold_wait,reviewed
+224,square,[Agent checks the customer's order and refund status],Agent checks the customer's order and refund status,481,534,agent checks the customer's order and refund status,service_action,reviewed
+224,square,[Agent checks the refund tracking details],Agent checks the refund tracking details,818,860,agent checks the refund tracking details,service_action,reviewed
+228,square,[Agent puts the customer on hold to check the stock],Agent puts the customer on hold to check the stock,677,729,agent puts the customer on hold to check the stock,hold_wait,reviewed
+229,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,499,537,customer is put on hold for a minute,hold_wait,reviewed
+229,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,846,889,customer is put on hold for a few minutes,hold_wait,reviewed
+229,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,1540,1583,customer is put on hold for a few minutes,hold_wait,reviewed
+229,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,2168,2211,customer is put on hold for a few minutes,hold_wait,reviewed
+229,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,2755,2798,customer is put on hold for a few minutes,hold_wait,reviewed
+231,round,(Customer is put on hold for a few minutes.),Customer is put on hold for a few minutes.,754,798,customer is put on hold for a few minutes,hold_wait,reviewed
+232,square,[Agent puts the customer on hold to check the order details],Agent puts the customer on hold to check the order details,485,545,agent puts the customer on hold to check the order details,hold_wait,reviewed
+233,round,(sighs),sighs,642,649,sighs,affective_cue,reviewed
+233,round,(impatiently),impatiently,854,867,impatiently,affective_cue,reviewed
+233,round,(irritated),irritated,1296,1307,irritated,affective_cue,reviewed
+233,round,(sarcastically),sarcastically,2164,2179,sarcastically,affective_cue,reviewed
+234,round,"(Agent puts the call on hold, checks with the delivery team, and comes back on the line.)","Agent puts the call on hold, checks with the delivery team, and comes back on the line.",652,741,"agent puts the call on hold, checks with the delivery team, and comes back on the line",hold_wait,reviewed
+236,square,[Agent puts the customer on hold to check for promotions and discounts],Agent puts the customer on hold to check for promotions and discounts,911,982,agent puts the customer on hold to check for promotions and discounts,hold_wait,reviewed
+237,square,[Agent checks the status of the order],Agent checks the status of the order,489,527,agent checks the status of the order,service_action,reviewed
+238,square,[Agent puts the customer on hold to check the order details],Agent puts the customer on hold to check the order details,443,503,agent puts the customer on hold to check the order details,hold_wait,reviewed
+239,asterisk,*click*,click,2370,2377,click,call_end,reviewed
+240,square,[Agent puts the customer on hold for a minute],Agent puts the customer on hold for a minute,455,501,agent puts the customer on hold for a minute,hold_wait,reviewed
+240,square,[Customer puts the call on hold for a few minutes],Customer puts the call on hold for a few minutes,1147,1197,customer puts the call on hold for a few minutes,hold_wait,reviewed
+241,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,599,642,customer is put on hold for a few minutes,hold_wait,reviewed
+241,round,(555),555,1305,1310,555,non_event,reviewed
+241,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,1839,1882,customer is put on hold for a few minutes,hold_wait,reviewed
+242,round,(Customer is put on hold for a minute.),Customer is put on hold for a minute.,1002,1041,customer is put on hold for a minute,hold_wait,reviewed
+242,round,(They proceed to place the order together.),They proceed to place the order together.,1902,1945,they proceed to place the order together,joint_action,reviewed
+246,round,(555),555,1250,1255,555,non_event,reviewed
+248,square,[Agent checks the customer's eligibility and available warranty options],Agent checks the customer's eligibility and available warranty options,805,877,agent checks the customer's eligibility and available warranty options,service_action,reviewed
+248,square,[Agent generates the extended warranty and adds it to the customer's order],Agent generates the extended warranty and adds it to the customer's order,1701,1776,agent generates the extended warranty and adds it to the customer's order,service_action,reviewed
+249,round,(After a few minutes),After a few minutes,1422,1443,after a few minutes,elapsed_time,reviewed
+249,round,(555),555,1831,1836,555,non_event,reviewed
+250,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,935,978,customer is put on hold for a few minutes,hold_wait,reviewed
+250,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,1963,2006,customer is put on hold for a few minutes,hold_wait,reviewed
+251,round,(pause),pause,755,762,pause,elapsed_time,reviewed
+252,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,2047,2090,customer is put on hold for a few minutes,hold_wait,reviewed
+252,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,2635,2678,customer is put on hold for a few minutes,hold_wait,reviewed
+253,square,[Agent puts the customer on hold briefly to check the refund status],Agent puts the customer on hold briefly to check the refund status,586,654,agent puts the customer on hold briefly to check the refund status,hold_wait,reviewed
+254,round,(CoD),CoD,169,174,cod,non_event,reviewed
+255,round,(OTG),OTG,54,59,otg,non_event,reviewed
+256,square,[Agent updates the email address in the system],Agent updates the email address in the system,1489,1536,agent updates the email address in the system,service_action,reviewed
+257,square,[Agent puts the customer on hold briefly to investigate the issue],Agent puts the customer on hold briefly to investigate the issue,901,967,agent puts the customer on hold briefly to investigate the issue,hold_wait,reviewed
+259,square,[Agent transfers the call to the Returns and Exchanges team],Agent transfers the call to the Returns and Exchanges team,1700,1760,agent transfers the call to the returns and exchanges team,handoff,reviewed
+259,square,[Returns and Exchanges team puts the customer on hold to check the availability],Returns and Exchanges team puts the customer on hold to check the availability,2588,2668,returns and exchanges team puts the customer on hold to check the availability,hold_wait,reviewed
+260,round,(A few minutes later),A few minutes later,998,1019,a few minutes later,elapsed_time,reviewed
+262,square,[After a few minutes],After a few minutes,1419,1440,after a few minutes,elapsed_time,reviewed
+262,square,[After a few minutes],After a few minutes,2194,2215,after a few minutes,elapsed_time,reviewed
+263,round,(After a few minutes),After a few minutes,432,453,after a few minutes,elapsed_time,reviewed
+263,round,(After a few minutes),After a few minutes,958,979,after a few minutes,elapsed_time,reviewed
+264,square,[Agent puts the customer on hold to check the order details],Agent puts the customer on hold to check the order details,443,503,agent puts the customer on hold to check the order details,hold_wait,reviewed
+266,asterisk,*hangs up*,hangs up,1714,1724,hangs up,call_end,reviewed
+270,round,(OTG),OTG,83,88,otg,non_event,reviewed
+271,round,(After a few minutes),After a few minutes,1141,1162,after a few minutes,elapsed_time,reviewed
+273,round,(Customer is put on hold for a minute.),Customer is put on hold for a minute.,432,471,customer is put on hold for a minute,hold_wait,reviewed
+273,round,(Customer is put on hold for a minute.),Customer is put on hold for a minute.,1096,1135,customer is put on hold for a minute,hold_wait,reviewed
+273,round,(Customer is put on hold for a minute.),Customer is put on hold for a minute.,1914,1953,customer is put on hold for a minute,hold_wait,reviewed
+274,square,[After a brief hold],After a brief hold,650,670,after a brief hold,hold_wait,reviewed
+274,square,[After a brief hold],After a brief hold,1373,1393,after a brief hold,hold_wait,reviewed
+274,square,[After a brief hold],After a brief hold,1784,1804,after a brief hold,hold_wait,reviewed
+279,square,[After a few minutes],After a few minutes,1896,1917,after a few minutes,elapsed_time,reviewed
+280,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,502,540,customer is put on hold for a minute,hold_wait,reviewed
+281,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,979,1022,customer is put on hold for a few minutes,hold_wait,reviewed
+282,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,879,917,customer is put on hold for a minute,hold_wait,reviewed
+282,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,1437,1480,customer is put on hold for a few minutes,hold_wait,reviewed
+284,square,[Agent puts the customer on hold to check the order details],Agent puts the customer on hold to check the order details,548,608,agent puts the customer on hold to check the order details,hold_wait,reviewed
+286,square,[Agent transfers the call to the Returns and Exchanges team],Agent transfers the call to the Returns and Exchanges team,670,730,agent transfers the call to the returns and exchanges team,handoff,reviewed
+287,square,[Agent puts the customer on hold briefly to look up the information],Agent puts the customer on hold briefly to look up the information,542,610,agent puts the customer on hold briefly to look up the information,hold_wait,reviewed
+287,square,[Agent puts the customer on hold briefly to check the policy],Agent puts the customer on hold briefly to check the policy,1216,1277,agent puts the customer on hold briefly to check the policy,hold_wait,reviewed
+288,round,(Agent puts the customer on hold for a few minutes),Agent puts the customer on hold for a few minutes,1231,1282,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+289,round,(Agent puts the customer on hold for 2 minutes while she checks the availability of faster delivery options.),Agent puts the customer on hold for 2 minutes while she checks the availability of faster delivery options.,828,937,agent puts the customer on hold for 2 minutes while she checks the availability of faster delivery options,hold_wait,reviewed
+291,square,[Agent puts the customer on hold and checks the nearest store location],Agent puts the customer on hold and checks the nearest store location,853,924,agent puts the customer on hold and checks the nearest store location,hold_wait,reviewed
+292,square,[Agent puts the customer on hold briefly to check the issue],Agent puts the customer on hold briefly to check the issue,563,623,agent puts the customer on hold briefly to check the issue,hold_wait,reviewed
+292,square,[Agent initiates the return and exchange process and provides the customer with the necessary instructions],Agent initiates the return and exchange process and provides the customer with the necessary instructions,2295,2402,agent initiates the return and exchange process and provides the customer with the necessary instructions,service_action,reviewed
+293,square,[Agent puts the customer on hold briefly to check the warranty status],Agent puts the customer on hold briefly to check the warranty status,912,982,agent puts the customer on hold briefly to check the warranty status,hold_wait,reviewed
+296,round,(Customer puts the call on hold for a minute.),Customer puts the call on hold for a minute.,1460,1506,customer puts the call on hold for a minute,hold_wait,reviewed
+298,square,[Agent puts the customer on hold to check the account details],Agent puts the customer on hold to check the account details,580,642,agent puts the customer on hold to check the account details,hold_wait,reviewed
+299,round,(Customer is put on hold),Customer is put on hold,629,654,customer is put on hold,hold_wait,reviewed
+300,square,[Agent transfers the call to the senior agent],Agent transfers the call to the senior agent,870,916,agent transfers the call to the senior agent,handoff,reviewed
+301,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,717,755,customer is put on hold for a minute,hold_wait,reviewed
+301,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,1441,1484,customer is put on hold for a few minutes,hold_wait,reviewed
+301,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,2291,2329,customer is put on hold for a minute,hold_wait,reviewed
+305,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,1026,1064,customer is put on hold for a minute,hold_wait,reviewed
+305,round,(Customer provides the address and preferred date and time),Customer provides the address and preferred date and time,1523,1582,customer provides the address and preferred date and time,customer_action,reviewed
+306,square,[Agent puts the customer on hold briefly to check the invoice status],Agent puts the customer on hold briefly to check the invoice status,788,857,agent puts the customer on hold briefly to check the invoice status,hold_wait,reviewed
+309,square,[Customer receives the code and provides it to the agent],Customer receives the code and provides it to the agent,1040,1097,customer receives the code and provides it to the agent,customer_action,reviewed
+310,round,(Agent puts the call on hold for a minute to check the order status.),Agent puts the call on hold for a minute to check the order status.,587,656,agent puts the call on hold for a minute to check the order status,hold_wait,reviewed
+310,round,(Agent puts the call on hold for a minute to check the options available.),Agent puts the call on hold for a minute to check the options available.,1474,1548,agent puts the call on hold for a minute to check the options available,hold_wait,reviewed
+311,round,(Customer is put on hold for a few minutes.),Customer is put on hold for a few minutes.,983,1027,customer is put on hold for a few minutes,hold_wait,reviewed
+313,square,[Agent checks the details of the order],Agent checks the details of the order,459,498,agent checks the details of the order,service_action,reviewed
+313,square,[Agent puts the customer on hold and contacts the team],Agent puts the customer on hold and contacts the team,1145,1200,agent puts the customer on hold and contacts the team,hold_wait,reviewed
+316,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,481,532,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+316,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,1121,1172,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+319,round,(pause),pause,1075,1082,pause,elapsed_time,reviewed
+321,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,748,786,customer is put on hold for a minute,hold_wait,reviewed
+321,round,(Customer provides the email address),Customer provides the email address,1719,1756,customer provides the email address,customer_action,reviewed
+322,round,(After a few minutes),After a few minutes,1218,1239,after a few minutes,elapsed_time,reviewed
+322,round,(After a few minutes),After a few minutes,1616,1637,after a few minutes,elapsed_time,reviewed
+323,square,[After a brief hold],After a brief hold,1005,1025,after a brief hold,hold_wait,reviewed
+324,round,(The agent puts the customer on hold for a minute),The agent puts the customer on hold for a minute,696,746,the agent puts the customer on hold for a minute,hold_wait,reviewed
+324,round,(Customer provides the details),Customer provides the details,2104,2135,customer provides the details,customer_action,reviewed
+325,round,(After a few minutes),After a few minutes,867,888,after a few minutes,elapsed_time,reviewed
+326,square,[Agent puts the customer on hold for a minute],Agent puts the customer on hold for a minute,566,612,agent puts the customer on hold for a minute,hold_wait,reviewed
+326,square,[Agent puts the customer on hold for a minute],Agent puts the customer on hold for a minute,1104,1150,agent puts the customer on hold for a minute,hold_wait,reviewed
+327,round,(Agent puts the customer on hold and checks the billing details),Agent puts the customer on hold and checks the billing details,812,876,agent puts the customer on hold and checks the billing details,hold_wait,reviewed
+329,round,(After a few minutes),After a few minutes,1033,1054,after a few minutes,elapsed_time,reviewed
+330,square,[Agent puts the customer on hold to check the availability],Agent puts the customer on hold to check the availability,1203,1262,agent puts the customer on hold to check the availability,hold_wait,reviewed
+331,round,(Customer on hold for 2 minutes),Customer on hold for 2 minutes,913,945,customer on hold for 2 minutes,hold_wait,reviewed
+332,round,"(Agent puts the call on hold, checks the order details, and comes back on the line.)","Agent puts the call on hold, checks the order details, and comes back on the line.",865,949,"agent puts the call on hold, checks the order details, and comes back on the line",hold_wait,reviewed
+333,square,[Agent puts the customer on hold to check with the technical team],Agent puts the customer on hold to check with the technical team,1563,1629,agent puts the customer on hold to check with the technical team,hold_wait,reviewed
+334,round,(Customer on hold for 2 minutes),Customer on hold for 2 minutes,593,625,customer on hold for 2 minutes,hold_wait,reviewed
+335,round,(Customer on hold for 2 minutes),Customer on hold for 2 minutes,971,1003,customer on hold for 2 minutes,hold_wait,reviewed
+338,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,1027,1070,customer is put on hold for a few minutes,hold_wait,reviewed
+339,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,1909,1952,customer is put on hold for a few minutes,hold_wait,reviewed
+341,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,671,709,customer is put on hold for a minute,hold_wait,reviewed
+342,round,(Customer is put on hold),Customer is put on hold,721,746,customer is put on hold,hold_wait,reviewed
+343,round,(Customer is put on hold for a few minutes while the agent checks the details),Customer is put on hold for a few minutes while the agent checks the details,666,744,customer is put on hold for a few minutes while the agent checks the details,hold_wait,reviewed
+344,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,745,783,customer is put on hold for a minute,hold_wait,reviewed
+344,round,(Customer is guided through the process),Customer is guided through the process,1682,1722,customer is guided through the process,customer_action,reviewed
+347,round,(Customer on hold for 2 minutes),Customer on hold for 2 minutes,980,1012,customer on hold for 2 minutes,hold_wait,reviewed
+347,round,(Customer on hold for 3 minutes),Customer on hold for 3 minutes,1453,1485,customer on hold for 3 minutes,hold_wait,reviewed
+347,round,(Customer on hold for 4 minutes),Customer on hold for 4 minutes,1920,1952,customer on hold for 4 minutes,hold_wait,reviewed
+348,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,833,876,customer is put on hold for a few minutes,hold_wait,reviewed
+348,asterisk,*hangs up*,hangs up,2147,2157,hangs up,call_end,reviewed
+350,round,(Customer puts the call on hold for a few minutes),Customer puts the call on hold for a few minutes,1302,1352,customer puts the call on hold for a few minutes,hold_wait,reviewed
+350,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,1746,1789,customer is put on hold for a few minutes,hold_wait,reviewed
+350,round,(Customer hangs up),Customer hangs up,2856,2875,customer hangs up,call_end,reviewed
+351,round,(Agent puts the call on hold for a few minutes),Agent puts the call on hold for a few minutes,833,880,agent puts the call on hold for a few minutes,hold_wait,reviewed
+351,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,2034,2077,customer is put on hold for a few minutes,hold_wait,reviewed
+351,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,2467,2510,customer is put on hold for a few minutes,hold_wait,reviewed
+352,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,795,833,customer is put on hold for a minute,hold_wait,reviewed
+352,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,1627,1670,customer is put on hold for a few minutes,hold_wait,reviewed
+353,round,(Customer is put on hold for a few minutes.),Customer is put on hold for a few minutes.,760,804,customer is put on hold for a few minutes,hold_wait,reviewed
+354,square,[Agent checks the customer's order status],Agent checks the customer's order status,466,508,agent checks the customer's order status,service_action,reviewed
+354,square,[Agent checks the shipping cost],Agent checks the shipping cost,1533,1565,agent checks the shipping cost,service_action,reviewed
+355,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,569,612,customer is put on hold for a few minutes,hold_wait,reviewed
+355,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,985,1028,customer is put on hold for a few minutes,hold_wait,reviewed
+355,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,1544,1587,customer is put on hold for a few minutes,hold_wait,reviewed
+355,round,(555),555,2154,2159,555,non_event,reviewed
+355,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,2677,2720,customer is put on hold for a few minutes,hold_wait,reviewed
+358,square,[Agent puts the customer on hold to check the account details],Agent puts the customer on hold to check the account details,535,597,agent puts the customer on hold to check the account details,hold_wait,reviewed
+358,square,[Agent puts the customer on hold to check the order details],Agent puts the customer on hold to check the order details,1909,1969,agent puts the customer on hold to check the order details,hold_wait,reviewed
+358,square,[Agent puts the customer on hold to update the delivery address],Agent puts the customer on hold to update the delivery address,2500,2564,agent puts the customer on hold to update the delivery address,hold_wait,reviewed
+359,square,[Customer tries to sign up with a personal email ID but still faces the same issue],Customer tries to sign up with a personal email ID but still faces the same issue,818,901,customer tries to sign up with a personal email id but still faces the same issue,customer_action,reviewed
+359,square,[Agent transfers the call to the technical team],Agent transfers the call to the technical team,1231,1279,agent transfers the call to the technical team,handoff,reviewed
+359,square,[Technical team registers the personal email ID and informs the customer],Technical team registers the personal email ID and informs the customer,2000,2073,technical team registers the personal email id and informs the customer,service_action,reviewed
+361,round,(Customer is on hold for a few minutes),Customer is on hold for a few minutes,1267,1306,customer is on hold for a few minutes,hold_wait,reviewed
+361,round,(Customer is on hold for a few more minutes),Customer is on hold for a few more minutes,1953,1997,customer is on hold for a few more minutes,hold_wait,reviewed
+362,round,(OTG),OTG,62,67,otg,non_event,reviewed
+362,round,(Senior Executive picks up the call),Senior Executive picks up the call,2066,2102,senior executive picks up the call,service_action,reviewed
+362,round,(After a few minutes),After a few minutes,3502,3523,after a few minutes,elapsed_time,reviewed
+363,square,[Agent puts the customer on hold briefly to look up the information],Agent puts the customer on hold briefly to look up the information,484,552,agent puts the customer on hold briefly to look up the information,hold_wait,reviewed
+364,square,[Agent puts the customer on hold to check the order details],Agent puts the customer on hold to check the order details,479,539,agent puts the customer on hold to check the order details,hold_wait,reviewed
+365,square,[After a few minutes],After a few minutes,1651,1672,after a few minutes,elapsed_time,reviewed
+366,round,(Agent puts the customer on hold for a minute),Agent puts the customer on hold for a minute,1283,1329,agent puts the customer on hold for a minute,hold_wait,reviewed
+368,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,420,471,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+369,square,[After a brief hold],After a brief hold,1017,1037,after a brief hold,hold_wait,reviewed
+370,round,(Customer is put on hold for a minute.),Customer is put on hold for a minute.,521,560,customer is put on hold for a minute,hold_wait,reviewed
+370,round,(Customer tries to log in.),Customer tries to log in.,1404,1431,customer tries to log in,customer_action,reviewed
+371,round,(CoD),CoD,544,549,cod,non_event,reviewed
+372,round,(a few moments later),a few moments later,1282,1303,a few moments later,elapsed_time,reviewed
+374,round,(Customer is on hold for a couple of minutes),Customer is on hold for a couple of minutes,590,635,customer is on hold for a couple of minutes,hold_wait,reviewed
+375,square,[Agent puts the customer on hold and contacts the courier service],Agent puts the customer on hold and contacts the courier service,1075,1141,agent puts the customer on hold and contacts the courier service,hold_wait,reviewed
+376,round,(Customer is on hold for a minute),Customer is on hold for a minute,580,614,customer is on hold for a minute,hold_wait,reviewed
+377,square,[Agent puts the customer on hold to check the warranty details],Agent puts the customer on hold to check the warranty details,814,877,agent puts the customer on hold to check the warranty details,hold_wait,reviewed
+379,round,(Customer is put on hold for a minute.),Customer is put on hold for a minute.,708,747,customer is put on hold for a minute,hold_wait,reviewed
+380,square,[Agent puts the customer on hold to check the order details],Agent puts the customer on hold to check the order details,625,685,agent puts the customer on hold to check the order details,hold_wait,reviewed
+380,square,[Agent puts the customer on hold to check the estimated delivery date],Agent puts the customer on hold to check the estimated delivery date,1502,1572,agent puts the customer on hold to check the estimated delivery date,hold_wait,reviewed
+381,round,(Customer is put on hold for a few minutes.),Customer is put on hold for a few minutes.,1116,1160,customer is put on hold for a few minutes,hold_wait,reviewed
+382,round,(One-Time Password),One-Time Password,1173,1192,one-time password,non_event,reviewed
+384,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,448,486,customer is put on hold for a minute,hold_wait,reviewed
+384,round,(Customer checks her email),Customer checks her email,905,932,customer checks her email,customer_action,reviewed
+384,round,(Customer tries to log in),Customer tries to log in,1189,1215,customer tries to log in,customer_action,reviewed
+384,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,1362,1405,customer is put on hold for a few minutes,hold_wait,reviewed
+384,round,(Customer is transferred to the senior technical support team),Customer is transferred to the senior technical support team,1630,1692,customer is transferred to the senior technical support team,handoff,reviewed
+384,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,2150,2193,customer is put on hold for a few minutes,hold_wait,reviewed
+384,round,(Customer tries to log in),Customer tries to log in,2485,2511,customer tries to log in,customer_action,reviewed
+385,round,(Customer on hold for a few minutes),Customer on hold for a few minutes,928,964,customer on hold for a few minutes,hold_wait,reviewed
+386,round,(Agent puts the customer on hold and checks the order status),Agent puts the customer on hold and checks the order status,574,635,agent puts the customer on hold and checks the order status,hold_wait,reviewed
+386,round,(Agent puts the customer on hold and checks with the more experienced team member),Agent puts the customer on hold and checks with the more experienced team member,1479,1561,agent puts the customer on hold and checks with the more experienced team member,hold_wait,reviewed
+386,round,(Customer is transferred to a more experienced agent),Customer is transferred to a more experienced agent,2096,2149,customer is transferred to a more experienced agent,handoff,reviewed
+386,round,(Customer and the experienced agent discuss the issue further and come up with a solution),Customer and the experienced agent discuss the issue further and come up with a solution,2611,2701,customer and the experienced agent discuss the issue further and come up with a solution,joint_action,reviewed
+387,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,672,710,customer is put on hold for a minute,hold_wait,reviewed
+388,square,[After a brief hold],After a brief hold,470,490,after a brief hold,hold_wait,reviewed
+389,round,(Agent puts the customer on hold for a few minutes to check for available pickup dates and times.),Agent puts the customer on hold for a few minutes to check for available pickup dates and times.,1140,1238,agent puts the customer on hold for a few minutes to check for available pickup dates and times,hold_wait,reviewed
+390,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,1546,1584,customer is put on hold for a minute,hold_wait,reviewed
+391,round,(Customer on hold for a few minutes),Customer on hold for a few minutes,570,606,customer on hold for a few minutes,hold_wait,reviewed
+394,round,(pause),pause,714,721,pause,elapsed_time,reviewed
+395,square,[Agent puts the customer on hold to check the order status],Agent puts the customer on hold to check the order status,407,466,agent puts the customer on hold to check the order status,hold_wait,reviewed
+395,square,[Agent puts the customer on hold to process the replacement order],Agent puts the customer on hold to process the replacement order,1705,1771,agent puts the customer on hold to process the replacement order,hold_wait,reviewed
+396,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,772,810,customer is put on hold for a minute,hold_wait,reviewed
+399,round,(After a few minutes),After a few minutes,1320,1341,after a few minutes,elapsed_time,reviewed
+400,round,(Customer is put on hold),Customer is put on hold,591,616,customer is put on hold,hold_wait,reviewed
+400,round,(Customer is put on hold),Customer is put on hold,1405,1430,customer is put on hold,hold_wait,reviewed
+403,square,[After a few minutes],After a few minutes,1033,1054,after a few minutes,elapsed_time,reviewed
+405,square,[Agent puts the customer on hold and checks the customer's mobile number in the system],Agent puts the customer on hold and checks the customer's mobile number in the system,873,960,agent puts the customer on hold and checks the customer's mobile number in the system,hold_wait,reviewed
+405,square,[Customer tries to reset the password and successfully logs in],Customer tries to reset the password and successfully logs in,1529,1592,customer tries to reset the password and successfully logs in,customer_action,reviewed
+406,round,(OTG),OTG,175,180,otg,non_event,reviewed
+406,round,(Customer waits for a minute),Customer waits for a minute,1011,1040,customer waits for a minute,hold_wait,reviewed
+406,round,(Customer waits for a minute),Customer waits for a minute,1790,1819,customer waits for a minute,hold_wait,reviewed
+407,round,(Customer on hold for a minute),Customer on hold for a minute,473,504,customer on hold for a minute,hold_wait,reviewed
+408,square,[Agent puts the customer on hold briefly to investigate the issue],Agent puts the customer on hold briefly to investigate the issue,885,951,agent puts the customer on hold briefly to investigate the issue,hold_wait,reviewed
+411,square,[After a few minutes],After a few minutes,975,996,after a few minutes,elapsed_time,reviewed
+413,round,(555),555,395,400,555,non_event,reviewed
+413,square,[Agent puts the customer on hold briefly to check the order details],Agent puts the customer on hold briefly to check the order details,529,597,agent puts the customer on hold briefly to check the order details,hold_wait,reviewed
+413,square,[Agent puts the customer on hold briefly to check the available modes of refund],Agent puts the customer on hold briefly to check the available modes of refund,1100,1180,agent puts the customer on hold briefly to check the available modes of refund,hold_wait,reviewed
+413,square,[Agent transfers the call to the supervisor],Agent transfers the call to the supervisor,1918,1962,agent transfers the call to the supervisor,handoff,reviewed
+413,round,(555),555,2494,2499,555,non_event,reviewed
+413,square,[Supervisor puts the customer on hold briefly to check the order details],Supervisor puts the customer on hold briefly to check the order details,2633,2706,supervisor puts the customer on hold briefly to check the order details,hold_wait,reviewed
+413,square,[Supervisor transfers the call to the manager],Supervisor transfers the call to the manager,3664,3710,supervisor transfers the call to the manager,handoff,reviewed
+413,round,(555),555,4237,4242,555,non_event,reviewed
+413,square,[Manager puts the customer on hold briefly to check the order details],Manager puts the customer on hold briefly to check the order details,4373,4443,manager puts the customer on hold briefly to check the order details,hold_wait,reviewed
+413,square,[Manager processes the refund and the discount],Manager processes the refund and the discount,5171,5218,manager processes the refund and the discount,service_action,reviewed
+414,round,(CoD),CoD,736,741,cod,non_event,reviewed
+414,square,[Agent puts the customer on hold and arranges the pickup],Agent puts the customer on hold and arranges the pickup,1809,1866,agent puts the customer on hold and arranges the pickup,hold_wait,reviewed
+415,round,(Agent puts the call on hold for a minute or two),Agent puts the call on hold for a minute or two,643,692,agent puts the call on hold for a minute or two,hold_wait,reviewed
+415,round,(Customer is put on hold for a few seconds),Customer is put on hold for a few seconds,1646,1689,customer is put on hold for a few seconds,hold_wait,reviewed
+415,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,2273,2316,customer is put on hold for a few minutes,hold_wait,reviewed
+418,round,(Customer is put on hold),Customer is put on hold,499,524,customer is put on hold,hold_wait,reviewed
+420,square,[Agent sends a verification code to the customer's mobile number],Agent sends a verification code to the customer's mobile number,962,1027,agent sends a verification code to the customer's mobile number,service_action,reviewed
+420,square,[Agent updates the email ID on the customer's account],Agent updates the email ID on the customer's account,1458,1512,agent updates the email id on the customer's account,service_action,reviewed
+421,square,[Agent puts the customer on hold for a few minutes while they check the warranty details],Agent puts the customer on hold for a few minutes while they check the warranty details,636,725,agent puts the customer on hold for a few minutes while they check the warranty details,hold_wait,reviewed
+422,square,[Agent transfers the call to the installation team],Agent transfers the call to the installation team,1953,2004,agent transfers the call to the installation team,handoff,reviewed
+423,round,(Customer is put on hold for a minute.),Customer is put on hold for a minute.,699,738,customer is put on hold for a minute,hold_wait,reviewed
+423,round,(Customer is put on hold for a few minutes.),Customer is put on hold for a few minutes.,1981,2025,customer is put on hold for a few minutes,hold_wait,reviewed
+425,square,[Agent checks the status of the order],Agent checks the status of the order,553,591,agent checks the status of the order,service_action,reviewed
+425,round,(CoD),CoD,689,694,cod,non_event,reviewed
+427,square,[Agent puts the customer on hold to check the order details],Agent puts the customer on hold to check the order details,597,657,agent puts the customer on hold to check the order details,hold_wait,reviewed
+427,square,[Agent puts the customer on hold to check the email records],Agent puts the customer on hold to check the email records,1276,1336,agent puts the customer on hold to check the email records,hold_wait,reviewed
+430,square,[After a brief hold],After a brief hold,417,437,after a brief hold,hold_wait,reviewed
+431,round,(Customer is put on hold for a few minutes.),Customer is put on hold for a few minutes.,725,769,customer is put on hold for a few minutes,hold_wait,reviewed
+433,round,(Customer is put on hold for a minute.),Customer is put on hold for a minute.,451,490,customer is put on hold for a minute,hold_wait,reviewed
+433,round,(Customer is put on hold for a minute.),Customer is put on hold for a minute.,1277,1316,customer is put on hold for a minute,hold_wait,reviewed
+433,round,(Customer is put on hold for a minute.),Customer is put on hold for a minute.,1806,1845,customer is put on hold for a minute,hold_wait,reviewed
+435,round,(pause),pause,1091,1098,pause,elapsed_time,reviewed
+435,round,(pause),pause,1230,1237,pause,elapsed_time,reviewed
+436,square,[Agent puts the customer on hold briefly to look up the information],Agent puts the customer on hold briefly to look up the information,443,511,agent puts the customer on hold briefly to look up the information,hold_wait,reviewed
+436,square,[Agent puts the customer on hold briefly to check the policy],Agent puts the customer on hold briefly to check the policy,850,911,agent puts the customer on hold briefly to check the policy,hold_wait,reviewed
+437,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,802,845,customer is put on hold for a few minutes,hold_wait,reviewed
+438,round,(Agent puts the customer on hold for a few minutes),Agent puts the customer on hold for a few minutes,1645,1696,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+439,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,779,822,customer is put on hold for a few minutes,hold_wait,reviewed
+440,square,[Agent puts the customer on hold to check the account details],Agent puts the customer on hold to check the account details,545,607,agent puts the customer on hold to check the account details,hold_wait,reviewed
+440,square,[Agent puts the customer on hold to generate the invoice],Agent puts the customer on hold to generate the invoice,1084,1141,agent puts the customer on hold to generate the invoice,hold_wait,reviewed
+444,round,(After a few minutes),After a few minutes,418,439,after a few minutes,elapsed_time,reviewed
+444,round,(After a few minutes),After a few minutes,1354,1375,after a few minutes,elapsed_time,reviewed
+445,round,(CoD),CoD,218,223,cod,non_event,reviewed
+448,round,(One Time Password),One Time Password,904,923,one time password,non_event,reviewed
+449,square,[Agent puts the customer on hold to check the details],Agent puts the customer on hold to check the details,657,711,agent puts the customer on hold to check the details,hold_wait,reviewed
+449,square,[Agent puts the customer on hold to check the warranty and troubleshooting steps],Agent puts the customer on hold to check the warranty and troubleshooting steps,1590,1671,agent puts the customer on hold to check the warranty and troubleshooting steps,hold_wait,reviewed
+449,square,[Customer checks the water source],Customer checks the water source,2275,2309,customer checks the water source,customer_action,reviewed
+449,square,[Customer removes the filter],Customer removes the filter,2480,2509,customer removes the filter,customer_action,reviewed
+449,square,[Customer inserts the filter],Customer inserts the filter,2713,2742,customer inserts the filter,customer_action,reviewed
+451,round,(puts customer on hold for a minute),puts customer on hold for a minute,940,976,puts customer on hold for a minute,hold_wait,reviewed
+452,square,[Agent puts the customer on hold for a minute],Agent puts the customer on hold for a minute,681,727,agent puts the customer on hold for a minute,hold_wait,reviewed
+455,square,[Agent puts the customer on hold briefly to investigate the issue],Agent puts the customer on hold briefly to investigate the issue,481,547,agent puts the customer on hold briefly to investigate the issue,hold_wait,reviewed
+456,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,560,598,customer is put on hold for a minute,hold_wait,reviewed
+456,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,845,888,customer is put on hold for a few minutes,hold_wait,reviewed
+456,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,1525,1568,customer is put on hold for a few minutes,hold_wait,reviewed
+456,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,2154,2197,customer is put on hold for a few minutes,hold_wait,reviewed
+456,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,2743,2786,customer is put on hold for a few minutes,hold_wait,reviewed
+457,round,(After a few seconds),After a few seconds,1339,1360,after a few seconds,elapsed_time,reviewed
+457,round,(After a few seconds),After a few seconds,1540,1561,after a few seconds,elapsed_time,reviewed
+457,round,(After a few seconds),After a few seconds,2185,2206,after a few seconds,elapsed_time,reviewed
+460,round,(puts the customer on hold for a few minutes),puts the customer on hold for a few minutes,1139,1184,puts the customer on hold for a few minutes,hold_wait,reviewed
+461,round,(Agent checks the details),Agent checks the details,497,523,agent checks the details,service_action,reviewed
+461,round,(Customer is on hold for a minute.),Customer is on hold for a minute.,906,941,customer is on hold for a minute,hold_wait,reviewed
+461,round,(Agent checks the cost),Agent checks the cost,1778,1801,agent checks the cost,service_action,reviewed
+463,round,(Agent puts the customer on hold for a few minutes to check the status of the order),Agent puts the customer on hold for a few minutes to check the status of the order,981,1065,agent puts the customer on hold for a few minutes to check the status of the order,hold_wait,reviewed
+464,round,(Junior Agent puts the customer on hold for a few minutes.),Junior Agent puts the customer on hold for a few minutes.,729,788,junior agent puts the customer on hold for a few minutes,hold_wait,reviewed
+464,round,(Junior Agent checks the order details again.),Junior Agent checks the order details again.,1197,1243,junior agent checks the order details again,service_action,reviewed
+464,round,(Customer is transferred to the billing team.),Customer is transferred to the billing team.,1598,1644,customer is transferred to the billing team,handoff,reviewed
+464,round,(Customer is put on hold for a few minutes.),Customer is put on hold for a few minutes.,2060,2104,customer is put on hold for a few minutes,hold_wait,reviewed
+465,round,(Customer is on hold for a few minutes),Customer is on hold for a few minutes,621,660,customer is on hold for a few minutes,hold_wait,reviewed
+465,round,(Customer is on hold for a few minutes),Customer is on hold for a few minutes,1410,1449,customer is on hold for a few minutes,hold_wait,reviewed
+467,square,[Agent puts the customer on hold for a few minutes to check the order details],Agent puts the customer on hold for a few minutes to check the order details,614,692,agent puts the customer on hold for a few minutes to check the order details,hold_wait,reviewed
+467,square,[Agent puts the customer on hold for a few minutes to cancel the current order and place a new order],Agent puts the customer on hold for a few minutes to cancel the current order and place a new order,2539,2640,agent puts the customer on hold for a few minutes to cancel the current order and place a new order,hold_wait,reviewed
+471,round,(put on hold for a minute),put on hold for a minute,398,424,put on hold for a minute,hold_wait,reviewed
+471,round,(put on hold for a minute),put on hold for a minute,905,931,put on hold for a minute,hold_wait,reviewed
+473,square,[Agent puts the customer on hold to check the system],Agent puts the customer on hold to check the system,625,678,agent puts the customer on hold to check the system,hold_wait,reviewed
+474,round,(After a brief hold),After a brief hold,514,534,after a brief hold,hold_wait,reviewed
+475,round,(Customer is put on hold),Customer is put on hold,521,546,customer is put on hold,hold_wait,reviewed
+477,round,(Customer is put on hold for a few minutes.),Customer is put on hold for a few minutes.,616,660,customer is put on hold for a few minutes,hold_wait,reviewed
+478,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,489,540,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+478,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,1071,1122,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+479,square,[Agent puts the customer on hold to check the order status],Agent puts the customer on hold to check the order status,441,500,agent puts the customer on hold to check the order status,hold_wait,reviewed
+479,square,[Agent puts the customer on hold to check the availability of the product in Canada],Agent puts the customer on hold to check the availability of the product in Canada,1291,1375,agent puts the customer on hold to check the availability of the product in canada,hold_wait,reviewed
+479,square,[Agent puts the customer on hold to transfer the call to the senior team members],Agent puts the customer on hold to transfer the call to the senior team members,2069,2150,agent puts the customer on hold to transfer the call to the senior team members,hold_wait,reviewed
+480,square,[Agent puts the customer on hold for a few minutes while he investigates the issue],Agent puts the customer on hold for a few minutes while he investigates the issue,483,566,agent puts the customer on hold for a few minutes while he investigates the issue,hold_wait,reviewed
+481,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,445,483,customer is put on hold for a minute,hold_wait,reviewed
+481,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,896,939,customer is put on hold for a few minutes,hold_wait,reviewed
+482,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,970,1021,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+483,round,(puts customer on hold for a minute),puts customer on hold for a minute,642,678,puts customer on hold for a minute,hold_wait,reviewed
+486,round,(After a few minutes),After a few minutes,983,1004,after a few minutes,elapsed_time,reviewed
+487,square,[After a brief hold],After a brief hold,526,546,after a brief hold,hold_wait,reviewed
+487,square,[After a few minutes of hold],After a few minutes of hold,1031,1060,after a few minutes of hold,hold_wait,reviewed
+490,square,[Agent checks the website],Agent checks the website,536,562,agent checks the website,service_action,reviewed
+490,square,[Agent puts the customer on hold and consults with a senior team member],Agent puts the customer on hold and consults with a senior team member,1191,1263,agent puts the customer on hold and consults with a senior team member,hold_wait,reviewed
+490,square,[Customer tries to sign up using the new country code],Customer tries to sign up using the new country code,1514,1568,customer tries to sign up using the new country code,customer_action,reviewed
+492,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,573,611,customer is put on hold for a minute,hold_wait,reviewed
+492,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,912,955,customer is put on hold for a few minutes,hold_wait,reviewed
+493,square,[Agent puts the customer on hold briefly to investigate the issue],Agent puts the customer on hold briefly to investigate the issue,700,766,agent puts the customer on hold briefly to investigate the issue,hold_wait,reviewed
+493,square,[Agent transfers the call to the customer support center],Agent transfers the call to the customer support center,1693,1750,agent transfers the call to the customer support center,handoff,reviewed
+493,square,[The call ends],The call ends,3070,3085,the call ends,call_end,reviewed
+494,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,756,799,customer is put on hold for a few minutes,hold_wait,reviewed
+495,round,(Agent puts the customer on hold for a minute),Agent puts the customer on hold for a minute,627,673,agent puts the customer on hold for a minute,hold_wait,reviewed
+499,round,(Customer holds on for a minute),Customer holds on for a minute,652,684,customer holds on for a minute,hold_wait,reviewed
+500,square,[Agent puts the customer on hold to check the account details],Agent puts the customer on hold to check the account details,477,539,agent puts the customer on hold to check the account details,hold_wait,reviewed
+500,square,[Agent puts the customer on hold to check the order details],Agent puts the customer on hold to check the order details,1405,1465,agent puts the customer on hold to check the order details,hold_wait,reviewed
+502,round,(Customer on hold for a few minutes),Customer on hold for a few minutes,490,526,customer on hold for a few minutes,hold_wait,reviewed
+502,round,(Agent checks again),Agent checks again,958,978,agent checks again,service_action,reviewed
+504,round,(holds for a minute),holds for a minute,628,648,holds for a minute,hold_wait,reviewed
+506,round,(Customer on hold for a few minutes),Customer on hold for a few minutes,1043,1079,customer on hold for a few minutes,hold_wait,reviewed
+507,square,[Agent puts the customer on hold for a few minutes while he investigates the issue],Agent puts the customer on hold for a few minutes while he investigates the issue,561,644,agent puts the customer on hold for a few minutes while he investigates the issue,hold_wait,reviewed
+508,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,740,778,customer is put on hold for a minute,hold_wait,reviewed
+509,square,[Agent puts the customer on hold to check the warranty details],Agent puts the customer on hold to check the warranty details,692,755,agent puts the customer on hold to check the warranty details,hold_wait,reviewed
+511,square,[Agent puts the customer on hold briefly to look up the information],Agent puts the customer on hold briefly to look up the information,519,587,agent puts the customer on hold briefly to look up the information,hold_wait,reviewed
+511,square,[Agent provides the website link and guides the customer through the registration process],Agent provides the website link and guides the customer through the registration process,982,1072,agent provides the website link and guides the customer through the registration process,service_action,reviewed
+512,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,507,558,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+512,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,1167,1218,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+513,round,(Agent puts the call on hold for a minute to check),Agent puts the call on hold for a minute to check,527,578,agent puts the call on hold for a minute to check,hold_wait,reviewed
+513,round,(After a few minutes),After a few minutes,1019,1040,after a few minutes,elapsed_time,reviewed
+513,round,(Sarah transfers the call to a senior team member),Sarah transfers the call to a senior team member,1433,1483,sarah transfers the call to a senior team member,handoff,reviewed
+513,round,(Senior Team Member puts the call on hold for a minute to check),Senior Team Member puts the call on hold for a minute to check,2006,2070,senior team member puts the call on hold for a minute to check,hold_wait,reviewed
+513,round,(After a few minutes),After a few minutes,2537,2558,after a few minutes,elapsed_time,reviewed
+516,round,(Agent puts the customer on hold for two minutes),Agent puts the customer on hold for two minutes,748,797,agent puts the customer on hold for two minutes,hold_wait,reviewed
+517,round,(Sarah transfers the call to her supervisor),Sarah transfers the call to her supervisor,1461,1505,sarah transfers the call to her supervisor,handoff,reviewed
+518,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,508,559,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+518,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,1221,1272,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+518,square,[Customer uninstalls and reinstalls the app],Customer uninstalls and reinstalls the app,1630,1674,customer uninstalls and reinstalls the app,customer_action,reviewed
+519,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,467,518,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+519,square,[Agent creates an account for the customer],Agent creates an account for the customer,1333,1376,agent creates an account for the customer,service_action,reviewed
+519,square,[Agent processes the payment],Agent processes the payment,1651,1680,agent processes the payment,service_action,reviewed
+521,round,(Customer on hold for 2 minutes),Customer on hold for 2 minutes,510,542,customer on hold for 2 minutes,hold_wait,reviewed
+522,square,[After a brief hold],After a brief hold,563,583,after a brief hold,hold_wait,reviewed
+523,round,(Customer tries plugging the Pendrive into a different USB port and a different computer.),Customer tries plugging the Pendrive into a different USB port and a different computer.,1296,1386,customer tries plugging the pendrive into a different usb port and a different computer,customer_action,reviewed
+525,round,(Agent puts the customer on hold for two minutes),Agent puts the customer on hold for two minutes,329,378,agent puts the customer on hold for two minutes,hold_wait,reviewed
+525,round,(Agent puts the customer on hold for three minutes),Agent puts the customer on hold for three minutes,948,999,agent puts the customer on hold for three minutes,hold_wait,reviewed
+526,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,1038,1076,customer is put on hold for a minute,hold_wait,reviewed
+526,round,(Customer tries to attach the wand to the main body),Customer tries to attach the wand to the main body,1352,1404,customer tries to attach the wand to the main body,customer_action,reviewed
+527,round,(Agent puts the customer on hold and checks the return policy of the seller),Agent puts the customer on hold and checks the return policy of the seller,1037,1113,agent puts the customer on hold and checks the return policy of the seller,hold_wait,reviewed
+529,round,(A few minutes later),A few minutes later,425,446,a few minutes later,elapsed_time,reviewed
+529,round,(Customer is put on hold for two minutes),Customer is put on hold for two minutes,867,908,customer is put on hold for two minutes,hold_wait,reviewed
+530,square,[customer provides the links],customer provides the links,1068,1097,customer provides the links,customer_action,reviewed
+530,square,[agent puts the customer on hold for a couple of minutes while they check the links],agent puts the customer on hold for a couple of minutes while they check the links,1168,1252,agent puts the customer on hold for a couple of minutes while they check the links,hold_wait,reviewed
+531,round,(A few minutes later),A few minutes later,1894,1915,a few minutes later,elapsed_time,reviewed
+531,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,2517,2560,customer is put on hold for a few minutes,hold_wait,reviewed
+531,round,(A few minutes later),A few minutes later,3225,3246,a few minutes later,elapsed_time,reviewed
+535,round,(Customer on hold for 2 minutes),Customer on hold for 2 minutes,840,872,customer on hold for 2 minutes,hold_wait,reviewed
+536,round,(Customer checks the email and confirms the code with the agent.),Customer checks the email and confirms the code with the agent.,841,906,customer checks the email and confirms the code with the agent,customer_action,reviewed
+536,round,(Customer receives the code and confirms it with the agent.),Customer receives the code and confirms it with the agent.,1062,1122,customer receives the code and confirms it with the agent,customer_action,reviewed
+537,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,526,564,customer is put on hold for a minute,hold_wait,reviewed
+537,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,998,1041,customer is put on hold for a few minutes,hold_wait,reviewed
+538,square,[Agent checks the customer's account and troubleshoots the issue],Agent checks the customer's account and troubleshoots the issue,610,675,agent checks the customer's account and troubleshoots the issue,service_action,reviewed
+538,square,[Customer follows the agent's instructions and links their mobile number to their account],Customer follows the agent's instructions and links their mobile number to their account,1221,1311,customer follows the agent's instructions and links their mobile number to their account,customer_action,reviewed
+538,square,[Customer logs out and logs back in with their mobile number successfully],Customer logs out and logs back in with their mobile number successfully,1558,1632,customer logs out and logs back in with their mobile number successfully,customer_action,reviewed
+539,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,569,607,customer is put on hold for a minute,hold_wait,reviewed
+539,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,1275,1318,customer is put on hold for a few minutes,hold_wait,reviewed
+539,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,1951,1994,customer is put on hold for a few minutes,hold_wait,reviewed
+539,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,2563,2606,customer is put on hold for a few minutes,hold_wait,reviewed
+541,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,1340,1383,customer is put on hold for a few minutes,hold_wait,reviewed
+541,round,(Customer confirms the code),Customer confirms the code,1989,2017,customer confirms the code,customer_action,reviewed
+541,round,(Customer provides the required information),Customer provides the required information,2153,2197,customer provides the required information,customer_action,reviewed
+545,round,(Agent puts the customer on hold for a minute while checking the order details),Agent puts the customer on hold for a minute while checking the order details,627,706,agent puts the customer on hold for a minute while checking the order details,hold_wait,reviewed
+546,round,(Agent puts the customer on hold and contacts the courier service provider),Agent puts the customer on hold and contacts the courier service provider,1424,1499,agent puts the customer on hold and contacts the courier service provider,hold_wait,reviewed
+549,round,(Agent puts the customer on hold for 3 minutes while she checks the possibility of changing the pickup location.),Agent puts the customer on hold for 3 minutes while she checks the possibility of changing the pickup location.,757,870,agent puts the customer on hold for 3 minutes while she checks the possibility of changing the pickup location,hold_wait,reviewed
+549,round,(Agent puts the customer on hold for 2 minutes while she consults with her supervisor.),Agent puts the customer on hold for 2 minutes while she consults with her supervisor.,1848,1935,agent puts the customer on hold for 2 minutes while she consults with her supervisor,hold_wait,reviewed
+550,round,(After a few minutes),After a few minutes,369,390,after a few minutes,elapsed_time,reviewed
+550,round,(After a few minutes),After a few minutes,1738,1759,after a few minutes,elapsed_time,reviewed
+551,round,(Agent checks the account and confirms the details),Agent checks the account and confirms the details,511,562,agent checks the account and confirms the details,service_action,reviewed
+551,round,(Customer clears the cache and cookies and tries to log in again),Customer clears the cache and cookies and tries to log in again,956,1021,customer clears the cache and cookies and tries to log in again,customer_action,reviewed
+551,round,(Agent checks the account and confirms the details),Agent checks the account and confirms the details,1145,1196,agent checks the account and confirms the details,service_action,reviewed
+553,square,[Agent checks the customer's order and the return policy],Agent checks the customer's order and the return policy,658,715,agent checks the customer's order and the return policy,service_action,reviewed
+553,square,[Agent calculates the refund amount based on the customer's payment method and the return policy],Agent calculates the refund amount based on the customer's payment method and the return policy,1911,2008,agent calculates the refund amount based on the customer's payment method and the return policy,service_action,reviewed
+555,round,(CoD),CoD,1145,1150,cod,non_event,reviewed
+555,round,(After a few minutes),After a few minutes,1694,1715,after a few minutes,elapsed_time,reviewed
+556,round,(After a few minutes),After a few minutes,1561,1582,after a few minutes,elapsed_time,reviewed
+558,round,(Customer is put on hold),Customer is put on hold,510,535,customer is put on hold,hold_wait,reviewed
+560,round,(hold for a minute),hold for a minute,416,435,hold for a minute,hold_wait,reviewed
+560,round,(transfer call),transfer call,925,940,transfer call,handoff,reviewed
+560,round,(hold for a minute),hold for a minute,1366,1385,hold for a minute,hold_wait,reviewed
+561,square,[puts the customer on hold and checks the reactivation steps],puts the customer on hold and checks the reactivation steps,740,801,puts the customer on hold and checks the reactivation steps,hold_wait,reviewed
+561,square,[puts the customer on hold and checks with the supervisor],puts the customer on hold and checks with the supervisor,1296,1354,puts the customer on hold and checks with the supervisor,hold_wait,reviewed
+562,round,(After a few minutes),After a few minutes,1495,1516,after a few minutes,elapsed_time,reviewed
+565,round,(Customer on hold for 1 minute),Customer on hold for 1 minute,642,673,customer on hold for 1 minute,hold_wait,reviewed
+566,round,(Agent puts the customer on hold and checks the order details),Agent puts the customer on hold and checks the order details,805,867,agent puts the customer on hold and checks the order details,hold_wait,reviewed
+567,square,[Agent puts the customer on hold briefly to check the availability],Agent puts the customer on hold briefly to check the availability,531,598,agent puts the customer on hold briefly to check the availability,hold_wait,reviewed
+567,square,[Agent puts the customer on hold briefly to check with the senior team members],Agent puts the customer on hold briefly to check with the senior team members,1471,1550,agent puts the customer on hold briefly to check with the senior team members,hold_wait,reviewed
+567,square,[Agent transfers the call to the supervisor],Agent transfers the call to the supervisor,2161,2205,agent transfers the call to the supervisor,handoff,reviewed
+567,square,[Supervisor puts the customer on hold briefly to check the availability],Supervisor puts the customer on hold briefly to check the availability,2709,2781,supervisor puts the customer on hold briefly to check the availability,hold_wait,reviewed
+568,square,[After a few minutes],After a few minutes,927,948,after a few minutes,elapsed_time,reviewed
+569,square,[Agent puts the customer on hold briefly to check the issue],Agent puts the customer on hold briefly to check the issue,508,568,agent puts the customer on hold briefly to check the issue,hold_wait,reviewed
+569,square,[Agent puts the customer on hold briefly to check the availability and charges],Agent puts the customer on hold briefly to check the availability and charges,1481,1560,agent puts the customer on hold briefly to check the availability and charges,hold_wait,reviewed
+569,square,[Agent initiates the return and exchange process and provides the customer with the necessary instructions],Agent initiates the return and exchange process and provides the customer with the necessary instructions,1992,2099,agent initiates the return and exchange process and provides the customer with the necessary instructions,service_action,reviewed
+572,square,[Agent checks the account details],Agent checks the account details,511,545,agent checks the account details,service_action,reviewed
+573,square,[Agent puts the customer on hold briefly to check the issue],Agent puts the customer on hold briefly to check the issue,571,631,agent puts the customer on hold briefly to check the issue,hold_wait,reviewed
+573,square,[Customer checks the air filter],Customer checks the air filter,1631,1663,customer checks the air filter,customer_action,reviewed
+573,square,[Customer checks the outdoor unit],Customer checks the outdoor unit,2188,2222,customer checks the outdoor unit,customer_action,reviewed
+574,square,[Agent puts the customer on hold and transfers the call to a senior agent],Agent puts the customer on hold and transfers the call to a senior agent,1416,1490,agent puts the customer on hold and transfers the call to a senior agent,handoff,reviewed
+577,square,[Agent puts the customer on hold and checks the order details],Agent puts the customer on hold and checks the order details,661,723,agent puts the customer on hold and checks the order details,hold_wait,reviewed
+578,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,678,729,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+580,round,(Agent puts the customer on hold and checks the system),Agent puts the customer on hold and checks the system,636,691,agent puts the customer on hold and checks the system,hold_wait,reviewed
+580,round,(Agent puts the customer on hold for a minute and checks the system),Agent puts the customer on hold for a minute and checks the system,993,1061,agent puts the customer on hold for a minute and checks the system,hold_wait,reviewed
+583,round,(Agent puts the customer on hold for a few minutes.),Agent puts the customer on hold for a few minutes.,944,996,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+583,round,(Agent puts the customer on hold for a few minutes.),Agent puts the customer on hold for a few minutes.,1767,1819,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+584,round,(Agent puts the customer on hold for 2 minutes while she checks the order status.),Agent puts the customer on hold for 2 minutes while she checks the order status.,523,605,agent puts the customer on hold for 2 minutes while she checks the order status,hold_wait,reviewed
+584,round,(Agent puts the customer on hold for 2 minutes while she checks the estimated delivery date.),Agent puts the customer on hold for 2 minutes while she checks the estimated delivery date.,1059,1152,agent puts the customer on hold for 2 minutes while she checks the estimated delivery date,hold_wait,reviewed
+586,round,(Customer is put on hold for a few minutes while the agent looks into the issue),Customer is put on hold for a few minutes while the agent looks into the issue,961,1041,customer is put on hold for a few minutes while the agent looks into the issue,hold_wait,reviewed
+588,round,(After a few minutes),After a few minutes,411,432,after a few minutes,elapsed_time,reviewed
+588,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,845,888,customer is put on hold for a few minutes,hold_wait,reviewed
+588,round,(After a few minutes),After a few minutes,1232,1253,after a few minutes,elapsed_time,reviewed
+588,round,(After a few minutes),After a few minutes,1693,1714,after a few minutes,elapsed_time,reviewed
+589,square,[Agent puts the customer on hold to check the product details],Agent puts the customer on hold to check the product details,706,768,agent puts the customer on hold to check the product details,hold_wait,reviewed
+589,square,[Agent puts the customer on hold to check for discounts],Agent puts the customer on hold to check for discounts,1690,1746,agent puts the customer on hold to check for discounts,hold_wait,reviewed
+590,round,(Agent puts the customer on hold for a minute and checks the system),Agent puts the customer on hold for a minute and checks the system,1090,1158,agent puts the customer on hold for a minute and checks the system,hold_wait,reviewed
+591,round,(Agent puts the customer on hold for a minute while checking the policy),Agent puts the customer on hold for a minute while checking the policy,739,811,agent puts the customer on hold for a minute while checking the policy,hold_wait,reviewed
+592,round,(Customer is put on hold),Customer is put on hold,1028,1053,customer is put on hold,hold_wait,reviewed
+592,round,(Customer is transferred to the exchange specialist),Customer is transferred to the exchange specialist,2052,2104,customer is transferred to the exchange specialist,handoff,reviewed
+592,round,(Customer is put on hold),Customer is put on hold,2857,2882,customer is put on hold,hold_wait,reviewed
+592,round,(Customer is put on hold),Customer is put on hold,4806,4831,customer is put on hold,hold_wait,reviewed
+593,square,[Agent puts the customer on hold to check the order details],Agent puts the customer on hold to check the order details,447,507,agent puts the customer on hold to check the order details,hold_wait,reviewed
+596,round,(puts the customer on hold for a few minutes to check the manual),puts the customer on hold for a few minutes to check the manual,1123,1188,puts the customer on hold for a few minutes to check the manual,hold_wait,reviewed
+596,round,(Customer follows the steps given by the agent),Customer follows the steps given by the agent,1317,1364,customer follows the steps given by the agent,customer_action,reviewed
+597,round,(Customer on hold for 2-3 minutes),Customer on hold for 2-3 minutes,1364,1398,customer on hold for 2-3 minutes,hold_wait,reviewed
+597,round,(pause),pause,1818,1825,pause,elapsed_time,reviewed
+598,round,(Agent checks the system and finds that the cashback offer is not being applied due to a technical glitch.),Agent checks the system and finds that the cashback offer is not being applied due to a technical glitch.,1331,1438,agent checks the system and finds that the cashback offer is not being applied due to a technical glitch,service_action,reviewed
+599,round,(puts the customer on hold for a few minutes),puts the customer on hold for a few minutes,1733,1778,puts the customer on hold for a few minutes,hold_wait,reviewed
+599,round,(puts the customer on hold for a few minutes),puts the customer on hold for a few minutes,2354,2399,puts the customer on hold for a few minutes,hold_wait,reviewed
+599,round,(transfers the call to the supervisor),transfers the call to the supervisor,3016,3054,transfers the call to the supervisor,handoff,reviewed
+599,round,(puts the customer on hold for a few minutes),puts the customer on hold for a few minutes,3432,3477,puts the customer on hold for a few minutes,hold_wait,reviewed
+603,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,569,620,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+603,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,1026,1077,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+603,square,[Agent generates the discount code and provides it to the customer],Agent generates the discount code and provides it to the customer,1732,1799,agent generates the discount code and provides it to the customer,service_action,reviewed
+604,round,(OTP),OTP,870,875,otp,non_event,reviewed
+606,round,(Agent puts the call on hold for a minute.),Agent puts the call on hold for a minute.,411,454,agent puts the call on hold for a minute,hold_wait,reviewed
+607,round,(Customer is put on hold for a few minutes.),Customer is put on hold for a few minutes.,1706,1750,customer is put on hold for a few minutes,hold_wait,reviewed
+611,round,(Customer is put on hold for a minute.),Customer is put on hold for a minute.,1565,1604,customer is put on hold for a minute,hold_wait,reviewed
+613,round,(CoD),CoD,182,187,cod,non_event,reviewed
+614,square,[Agent puts the customer on hold to check the order status],Agent puts the customer on hold to check the order status,442,501,agent puts the customer on hold to check the order status,hold_wait,reviewed
+614,square,[Agent puts the customer on hold to check the delivery status],Agent puts the customer on hold to check the delivery status,875,937,agent puts the customer on hold to check the delivery status,hold_wait,reviewed
+614,square,[Agent puts the customer on hold to check the delivery options],Agent puts the customer on hold to check the delivery options,1736,1799,agent puts the customer on hold to check the delivery options,hold_wait,reviewed
+615,round,(One Time Password),One Time Password,806,825,one time password,non_event,reviewed
+617,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,635,673,customer is put on hold for a minute,hold_wait,reviewed
+618,square,[Agent puts the customer on hold briefly to look up the information],Agent puts the customer on hold briefly to look up the information,647,715,agent puts the customer on hold briefly to look up the information,hold_wait,reviewed
+618,square,[Agent puts the customer on hold briefly to check the policy],Agent puts the customer on hold briefly to check the policy,1331,1392,agent puts the customer on hold briefly to check the policy,hold_wait,reviewed
+619,round,(After a few minutes),After a few minutes,526,547,after a few minutes,elapsed_time,reviewed
+619,round,(After a few minutes),After a few minutes,1188,1209,after a few minutes,elapsed_time,reviewed
+620,round,(OTG),OTG,163,168,otg,non_event,reviewed
+621,round,(Customer is put on hold for a minute.),Customer is put on hold for a minute.,336,375,customer is put on hold for a minute,hold_wait,reviewed
+621,round,(Customer is put on hold for a minute.),Customer is put on hold for a minute.,942,981,customer is put on hold for a minute,hold_wait,reviewed
+622,round,(Agent puts the customer on hold for two minutes),Agent puts the customer on hold for two minutes,597,646,agent puts the customer on hold for two minutes,hold_wait,reviewed
+622,round,(Agent reactivates the customer's account),Agent reactivates the customer's account,1323,1365,agent reactivates the customer's account,service_action,reviewed
+622,round,(Customer tries logging in and confirms that it's working),Customer tries logging in and confirms that it's working,1534,1592,customer tries logging in and confirms that it's working,customer_action,reviewed
+623,square,[Agent puts the customer on hold to check the order details],Agent puts the customer on hold to check the order details,551,611,agent puts the customer on hold to check the order details,hold_wait,reviewed
+626,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,1007,1050,customer is put on hold for a few minutes,hold_wait,reviewed
+626,round,(Customer clears the cache and cookies),Customer clears the cache and cookies,1288,1327,customer clears the cache and cookies,customer_action,reviewed
+627,square,[puts the customer on hold and checks the troubleshooting steps],puts the customer on hold and checks the troubleshooting steps,1338,1402,puts the customer on hold and checks the troubleshooting steps,hold_wait,reviewed
+629,square,[Agent puts the customer on hold briefly to check the issue],Agent puts the customer on hold briefly to check the issue,467,527,agent puts the customer on hold briefly to check the issue,hold_wait,reviewed
+629,square,[Agent puts the customer on hold briefly to check the issue],Agent puts the customer on hold briefly to check the issue,879,939,agent puts the customer on hold briefly to check the issue,hold_wait,reviewed
+631,square,[After a brief hold],After a brief hold,495,515,after a brief hold,hold_wait,reviewed
+632,square,[Agent puts the customer on hold briefly to look up the information],Agent puts the customer on hold briefly to look up the information,515,583,agent puts the customer on hold briefly to look up the information,hold_wait,reviewed
+632,square,[Agent puts the customer on hold briefly to check with the senior team members],Agent puts the customer on hold briefly to check with the senior team members,1384,1463,agent puts the customer on hold briefly to check with the senior team members,hold_wait,reviewed
+632,square,[Agent puts the customer on hold briefly to check the policy],Agent puts the customer on hold briefly to check the policy,2091,2152,agent puts the customer on hold briefly to check the policy,hold_wait,reviewed
+633,round,(Agent puts the customer on hold and checks with the team),Agent puts the customer on hold and checks with the team,1068,1126,agent puts the customer on hold and checks with the team,hold_wait,reviewed
+633,round,(Agent checks with the team),Agent checks with the team,1840,1868,agent checks with the team,service_action,reviewed
+635,asterisk,*hangs up*,hangs up,2384,2394,hangs up,call_end,reviewed
+635,asterisk,*sighs*,sighs,2403,2410,sighs,affective_cue,reviewed
+636,round,(pause),pause,460,467,pause,elapsed_time,reviewed
+637,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,975,1018,customer is put on hold for a few minutes,hold_wait,reviewed
+638,round,(Customer is put on hold for a few minutes.),Customer is put on hold for a few minutes.,1897,1941,customer is put on hold for a few minutes,hold_wait,reviewed
+641,round,(OTG),OTG,60,65,otg,non_event,reviewed
+641,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,644,682,customer is put on hold for a minute,hold_wait,reviewed
+642,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,461,499,customer is put on hold for a minute,hold_wait,reviewed
+642,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,1114,1157,customer is put on hold for a few minutes,hold_wait,reviewed
+643,round,(Agent puts the customer on hold and consults with the supervisor),Agent puts the customer on hold and consults with the supervisor,1132,1198,agent puts the customer on hold and consults with the supervisor,hold_wait,reviewed
+643,round,(Agent puts the customer on hold and checks for nearby locations),Agent puts the customer on hold and checks for nearby locations,2119,2184,agent puts the customer on hold and checks for nearby locations,hold_wait,reviewed
+644,square,[After a brief hold],After a brief hold,512,532,after a brief hold,hold_wait,reviewed
+644,square,[After a brief hold],After a brief hold,1127,1147,after a brief hold,hold_wait,reviewed
+645,round,(OTG),OTG,215,220,otg,non_event,reviewed
+645,round,(CoD),CoD,246,251,cod,non_event,reviewed
+646,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,880,931,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+648,square,[Agent puts the customer on hold to check the account details],Agent puts the customer on hold to check the account details,463,525,agent puts the customer on hold to check the account details,hold_wait,reviewed
+648,square,[Agent puts the customer on hold to reset the password],Agent puts the customer on hold to reset the password,1114,1169,agent puts the customer on hold to reset the password,hold_wait,reviewed
+652,round,(Agent puts the customer on hold for two minutes),Agent puts the customer on hold for two minutes,1009,1058,agent puts the customer on hold for two minutes,hold_wait,reviewed
+652,round,(Agent puts the customer on hold for three minutes),Agent puts the customer on hold for three minutes,2043,2094,agent puts the customer on hold for three minutes,hold_wait,reviewed
+653,round,(123),123,495,500,123,non_event,reviewed
+653,round,(123),123,2087,2092,123,non_event,reviewed
+653,round,(Customer checks the email and phone),Customer checks the email and phone,2346,2383,customer checks the email and phone,customer_action,reviewed
+653,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,2596,2639,customer is put on hold for a few minutes,hold_wait,reviewed
+654,round,(a few minutes pass),a few minutes pass,1089,1109,a few minutes pass,elapsed_time,reviewed
+655,round,(OTG),OTG,176,181,otg,non_event,reviewed
+656,round,(Customer is put on hold for a few minutes while the agent checks the return policy),Customer is put on hold for a few minutes while the agent checks the return policy,1034,1118,customer is put on hold for a few minutes while the agent checks the return policy,hold_wait,reviewed
+657,square,[Agent puts the customer on hold for a minute],Agent puts the customer on hold for a minute,498,544,agent puts the customer on hold for a minute,hold_wait,reviewed
+658,round,(Customer is on hold for a minute.),Customer is on hold for a minute.,631,666,customer is on hold for a minute,hold_wait,reviewed
+660,square,[Agent puts the customer on hold and checks the account details and speaker information],Agent puts the customer on hold and checks the account details and speaker information,622,710,agent puts the customer on hold and checks the account details and speaker information,hold_wait,reviewed
+660,square,[Customer tries to verify the mobile number and email ID],Customer tries to verify the mobile number and email ID,1378,1435,customer tries to verify the mobile number and email id,customer_action,reviewed
+660,square,[Customer changes the email ID linked to the account],Customer changes the email ID linked to the account,1783,1836,customer changes the email id linked to the account,customer_action,reviewed
+661,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,979,1017,customer is put on hold for a minute,hold_wait,reviewed
+661,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,1866,1904,customer is put on hold for a minute,hold_wait,reviewed
+661,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,2474,2512,customer is put on hold for a minute,hold_wait,reviewed
+662,square,[Agent puts the customer on hold to check the account details],Agent puts the customer on hold to check the account details,662,724,agent puts the customer on hold to check the account details,hold_wait,reviewed
+664,round,(Agent transfers the call to the shipping team.),Agent transfers the call to the shipping team.,1072,1120,agent transfers the call to the shipping team,handoff,reviewed
+664,round,(Customer is put on hold for a few minutes.),Customer is put on hold for a few minutes.,1873,1917,customer is put on hold for a few minutes,hold_wait,reviewed
+665,round,(After a few seconds),After a few seconds,967,988,after a few seconds,elapsed_time,reviewed
+666,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,602,653,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+667,round,(Customer on hold for 2 minutes),Customer on hold for 2 minutes,540,572,customer on hold for 2 minutes,hold_wait,reviewed
+667,round,(Customer tries to create an account but faces an error message),Customer tries to create an account but faces an error message,1333,1397,customer tries to create an account but faces an error message,customer_action,reviewed
+667,round,(Customer on hold for 2 minutes),Customer on hold for 2 minutes,1912,1944,customer on hold for 2 minutes,hold_wait,reviewed
+667,round,(Customer checks the email and successfully resets the password),Customer checks the email and successfully resets the password,2168,2232,customer checks the email and successfully resets the password,customer_action,reviewed
+668,round,(Customer is put on hold),Customer is put on hold,579,604,customer is put on hold,hold_wait,reviewed
+669,round,(puts the customer on hold for a few minutes to check the status),puts the customer on hold for a few minutes to check the status,1067,1132,puts the customer on hold for a few minutes to check the status,hold_wait,reviewed
+670,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,767,805,customer is put on hold for a minute,hold_wait,reviewed
+671,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,1249,1300,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+671,asterisk,*hangs up*,hangs up,2464,2474,hangs up,call_end,reviewed
+673,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,708,751,customer is put on hold for a few minutes,hold_wait,reviewed
+673,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,1266,1309,customer is put on hold for a few minutes,hold_wait,reviewed
+674,round,(Customer is put on hold for a few minutes.),Customer is put on hold for a few minutes.,522,566,customer is put on hold for a few minutes,hold_wait,reviewed
+675,square,[After a brief hold],After a brief hold,436,456,after a brief hold,hold_wait,reviewed
+675,square,[After a brief hold],After a brief hold,1810,1830,after a brief hold,hold_wait,reviewed
+675,square,[After a brief hold],After a brief hold,2363,2383,after a brief hold,hold_wait,reviewed
+676,square,[Agent puts the customer on hold to check the refund status],Agent puts the customer on hold to check the refund status,581,641,agent puts the customer on hold to check the refund status,hold_wait,reviewed
+677,round,(Customer on hold for 1-2 minutes),Customer on hold for 1-2 minutes,782,816,customer on hold for 1-2 minutes,hold_wait,reviewed
+680,round,(Customer on hold for 2 minutes),Customer on hold for 2 minutes,536,568,customer on hold for 2 minutes,hold_wait,reviewed
+681,round,(Customer is put on hold for a minute.),Customer is put on hold for a minute.,536,575,customer is put on hold for a minute,hold_wait,reviewed
+681,round,(Customer is transferred to the store locator team.),Customer is transferred to the store locator team.,1822,1874,customer is transferred to the store locator team,handoff,reviewed
+681,round,(Customer is put on hold for a minute.),Customer is put on hold for a minute.,2366,2405,customer is put on hold for a minute,hold_wait,reviewed
+681,round,(Customer hangs up.),Customer hangs up.,3293,3313,customer hangs up,call_end,reviewed
+681,round,(Customer has hung up.),Customer has hung up.,3356,3379,customer has hung up,call_end,reviewed
+682,round,(Customer is put on hold for a few minutes.),Customer is put on hold for a few minutes.,537,581,customer is put on hold for a few minutes,hold_wait,reviewed
+683,round,(Agent places the customer on hold for a few minutes while they investigate the issue.),Agent places the customer on hold for a few minutes while they investigate the issue.,767,854,agent places the customer on hold for a few minutes while they investigate the issue,hold_wait,reviewed
+685,square,[After a brief hold],After a brief hold,571,591,after a brief hold,hold_wait,reviewed
+686,round,(puts customer on hold for a few minutes),puts customer on hold for a few minutes,662,703,puts customer on hold for a few minutes,hold_wait,reviewed
+686,round,(pause),pause,1143,1150,pause,elapsed_time,reviewed
+687,square,[Agent puts the customer on hold to check the account details],Agent puts the customer on hold to check the account details,702,764,agent puts the customer on hold to check the account details,hold_wait,reviewed
+687,square,[Agent puts the customer on hold to check the purchase date],Agent puts the customer on hold to check the purchase date,2158,2218,agent puts the customer on hold to check the purchase date,hold_wait,reviewed
+688,square,[After a few minutes],After a few minutes,772,793,after a few minutes,elapsed_time,reviewed
+690,round,(Agent puts the customer on hold for a moment to check the information),Agent puts the customer on hold for a moment to check the information,904,975,agent puts the customer on hold for a moment to check the information,hold_wait,reviewed
+690,round,(Agent puts the customer on hold for a moment to check the information),Agent puts the customer on hold for a moment to check the information,1759,1830,agent puts the customer on hold for a moment to check the information,hold_wait,reviewed
+691,round,(Customer puts the call on hold for a minute.),Customer puts the call on hold for a minute.,1954,2000,customer puts the call on hold for a minute,hold_wait,reviewed
+693,round,(OTG),OTG,97,102,otg,non_event,reviewed
+693,round,(Customer is put on hold),Customer is put on hold,462,487,customer is put on hold,hold_wait,reviewed
+694,square,[Agent puts the customer on hold briefly to check the details],Agent puts the customer on hold briefly to check the details,1521,1583,agent puts the customer on hold briefly to check the details,hold_wait,reviewed
+697,round,(Agent puts the customer on hold for a minute),Agent puts the customer on hold for a minute,858,904,agent puts the customer on hold for a minute,hold_wait,reviewed
+698,round,(Agent puts the customer on hold for a few minutes to check the availability and delivery options),Agent puts the customer on hold for a few minutes to check the availability and delivery options,670,768,agent puts the customer on hold for a few minutes to check the availability and delivery options,hold_wait,reviewed
+701,round,(CoD),CoD,420,425,cod,non_event,reviewed
+701,round,(555),555,860,865,555,non_event,reviewed
+702,round,(RMA),RMA,1301,1306,rma,non_event,reviewed
+704,square,[Customer enters the code and completes the verification process],Customer enters the code and completes the verification process,1113,1178,customer enters the code and completes the verification process,customer_action,reviewed
+705,square,[Agent puts the customer on hold and checks the order details],Agent puts the customer on hold and checks the order details,576,638,agent puts the customer on hold and checks the order details,hold_wait,reviewed
+705,square,[Agent sends a new verification code and waits for the customer to receive it],Agent sends a new verification code and waits for the customer to receive it,1493,1571,agent sends a new verification code and waits for the customer to receive it,hold_wait,reviewed
+705,square,[Agent verifies the customer's mobile number and email address],Agent verifies the customer's mobile number and email address,1740,1803,agent verifies the customer's mobile number and email address,service_action,reviewed
+706,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,680,718,customer is put on hold for a minute,hold_wait,reviewed
+707,round,(555),555,548,553,555,non_event,reviewed
+707,round,(555),555,1102,1107,555,non_event,reviewed
+707,round,(Customer tries logging in again),Customer tries logging in again,1392,1425,customer tries logging in again,customer_action,reviewed
+708,round,(Customer is on hold for a minute),Customer is on hold for a minute,1073,1107,customer is on hold for a minute,hold_wait,reviewed
+709,round,(Customer on hold for a few minutes),Customer on hold for a few minutes,591,627,customer on hold for a few minutes,hold_wait,reviewed
+710,square,[Agent puts the customer on hold to check the ongoing offers],Agent puts the customer on hold to check the ongoing offers,704,765,agent puts the customer on hold to check the ongoing offers,hold_wait,reviewed
+711,square,[Agent puts the customer on hold to check the delivery charges],Agent puts the customer on hold to check the delivery charges,513,576,agent puts the customer on hold to check the delivery charges,hold_wait,reviewed
+711,square,[Agent puts the customer on hold to check the estimated delivery date],Agent puts the customer on hold to check the estimated delivery date,885,955,agent puts the customer on hold to check the estimated delivery date,hold_wait,reviewed
+713,round,(Agent puts the customer on hold for a few minutes and confirms with the senior team member),Agent puts the customer on hold for a few minutes and confirms with the senior team member,1027,1119,agent puts the customer on hold for a few minutes and confirms with the senior team member,hold_wait,reviewed
+714,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,1143,1194,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+715,round,(Customer is put on hold for a minute.),Customer is put on hold for a minute.,411,450,customer is put on hold for a minute,hold_wait,reviewed
+717,round,(Customer is put on hold for a few minutes.),Customer is put on hold for a few minutes.,601,645,customer is put on hold for a few minutes,hold_wait,reviewed
+719,round,(987),987,1336,1341,987,non_event,reviewed
+721,square,[After a brief hold],After a brief hold,597,617,after a brief hold,hold_wait,reviewed
+722,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,376,414,customer is put on hold for a minute,hold_wait,reviewed
+723,square,[Agent transfers the call to the senior agent],Agent transfers the call to the senior agent,1388,1434,agent transfers the call to the senior agent,handoff,reviewed
+723,square,[After a few minutes of hold time],After a few minutes of hold time,1894,1928,after a few minutes of hold time,hold_wait,reviewed
+724,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,413,451,customer is put on hold for a minute,hold_wait,reviewed
+725,round,(Agent puts the customer on hold to check the website),Agent puts the customer on hold to check the website,1442,1496,agent puts the customer on hold to check the website,hold_wait,reviewed
+726,round,(Customer is on hold for a minute),Customer is on hold for a minute,843,877,customer is on hold for a minute,hold_wait,reviewed
+726,round,(Customer is on hold for a minute),Customer is on hold for a minute,1905,1939,customer is on hold for a minute,hold_wait,reviewed
+726,round,(Customer is transferred to the supervisor),Customer is transferred to the supervisor,2172,2215,customer is transferred to the supervisor,handoff,reviewed
+726,round,(The supervisor checks the order details),The supervisor checks the order details,2674,2715,the supervisor checks the order details,service_action,reviewed
+728,round,(Customer is on hold for a few minutes),Customer is on hold for a few minutes,858,897,customer is on hold for a few minutes,hold_wait,reviewed
+730,round,(Customer is put on hold),Customer is put on hold,661,686,customer is put on hold,hold_wait,reviewed
+730,round,(Customer is put on hold),Customer is put on hold,1670,1695,customer is put on hold,hold_wait,reviewed
+731,square,[Agent puts the customer on hold to check the account details],Agent puts the customer on hold to check the account details,1661,1723,agent puts the customer on hold to check the account details,hold_wait,reviewed
+732,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,423,474,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+732,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,884,935,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+732,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,1283,1334,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+733,asterisk,*Agent puts the customer on hold for a minute*,Agent puts the customer on hold for a minute,631,677,agent puts the customer on hold for a minute,hold_wait,reviewed
+734,round,(Customer is put on hold),Customer is put on hold,577,602,customer is put on hold,hold_wait,reviewed
+734,round,(Customer is put on hold),Customer is put on hold,1491,1516,customer is put on hold,hold_wait,reviewed
+735,square,[After a brief hold],After a brief hold,603,623,after a brief hold,hold_wait,reviewed
+735,square,[After a brief hold],After a brief hold,1971,1991,after a brief hold,hold_wait,reviewed
+735,square,[After a brief hold],After a brief hold,2474,2494,after a brief hold,hold_wait,reviewed
+735,square,[After a brief hold],After a brief hold,3232,3252,after a brief hold,hold_wait,reviewed
+736,round,(After a few minutes),After a few minutes,1266,1287,after a few minutes,elapsed_time,reviewed
+737,round,(Customer is put on hold for a few minutes.),Customer is put on hold for a few minutes.,761,805,customer is put on hold for a few minutes,hold_wait,reviewed
+738,round,(Customer is put on hold),Customer is put on hold,471,496,customer is put on hold,hold_wait,reviewed
+739,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,1425,1468,customer is put on hold for a few minutes,hold_wait,reviewed
+742,round,(Agent puts the customer on hold and checks the website),Agent puts the customer on hold and checks the website,500,556,agent puts the customer on hold and checks the website,hold_wait,reviewed
+743,round,(After a few minutes),After a few minutes,686,707,after a few minutes,elapsed_time,reviewed
+743,round,(After a few minutes),After a few minutes,1447,1468,after a few minutes,elapsed_time,reviewed
+744,square,[Agent puts the customer on hold briefly to check the order status],Agent puts the customer on hold briefly to check the order status,494,561,agent puts the customer on hold briefly to check the order status,hold_wait,reviewed
+744,square,[Agent puts the customer on hold briefly to check the shipping details],Agent puts the customer on hold briefly to check the shipping details,1063,1134,agent puts the customer on hold briefly to check the shipping details,hold_wait,reviewed
+746,round,(Agent transfers the call to the technical support team),Agent transfers the call to the technical support team,1715,1771,agent transfers the call to the technical support team,handoff,reviewed
+746,round,(Customer hangs up),Customer hangs up,2691,2710,customer hangs up,call_end,reviewed
+747,square,[Agent transfers the call to the supervisor],Agent transfers the call to the supervisor,2267,2311,agent transfers the call to the supervisor,handoff,reviewed
+747,square,[Supervisor puts the customer on hold to check with the team],Supervisor puts the customer on hold to check with the team,2744,2805,supervisor puts the customer on hold to check with the team,hold_wait,reviewed
+748,round,"(Agent puts the call on hold, checks with the delivery team, and comes back on the line.)","Agent puts the call on hold, checks with the delivery team, and comes back on the line.",589,678,"agent puts the call on hold, checks with the delivery team, and comes back on the line",hold_wait,reviewed
+749,square,[Agent puts the customer on hold to check the account details],Agent puts the customer on hold to check the account details,535,597,agent puts the customer on hold to check the account details,hold_wait,reviewed
+751,square,[Agent puts the customer on hold briefly to investigate the issue],Agent puts the customer on hold briefly to investigate the issue,793,859,agent puts the customer on hold briefly to investigate the issue,hold_wait,reviewed
+751,square,[Agent puts the customer on hold momentarily to resend the invoices],Agent puts the customer on hold momentarily to resend the invoices,1246,1314,agent puts the customer on hold momentarily to resend the invoices,hold_wait,reviewed
+753,square,[Agent transfers the call to the exchange team],Agent transfers the call to the exchange team,889,936,agent transfers the call to the exchange team,handoff,reviewed
+753,square,[The exchange team transfers the call back to the agent],The exchange team transfers the call back to the agent,2056,2112,the exchange team transfers the call back to the agent,handoff,reviewed
+754,round,(pause),pause,414,421,pause,elapsed_time,reviewed
+754,round,(123),123,2215,2220,123,non_event,reviewed
+755,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,771,809,customer is put on hold for a minute,hold_wait,reviewed
+755,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,1727,1770,customer is put on hold for a few minutes,hold_wait,reviewed
+756,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,1358,1409,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+757,square,[Agent puts the customer on hold for a minute],Agent puts the customer on hold for a minute,476,522,agent puts the customer on hold for a minute,hold_wait,reviewed
+757,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,904,955,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+759,round,(OTG),OTG,57,62,otg,non_event,reviewed
+759,round,(Customer is put on hold for a few minutes.),Customer is put on hold for a few minutes.,503,547,customer is put on hold for a few minutes,hold_wait,reviewed
+760,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,573,611,customer is put on hold for a minute,hold_wait,reviewed
+761,round,(Customer is put on hold),Customer is put on hold,503,528,customer is put on hold,hold_wait,reviewed
+762,square,[Agent puts the customer on hold to check the order status],Agent puts the customer on hold to check the order status,468,527,agent puts the customer on hold to check the order status,hold_wait,reviewed
+762,square,[Agent puts the customer on hold to check for any issues],Agent puts the customer on hold to check for any issues,1307,1364,agent puts the customer on hold to check for any issues,hold_wait,reviewed
+764,round,(Customer is put on hold for a few minutes.),Customer is put on hold for a few minutes.,750,794,customer is put on hold for a few minutes,hold_wait,reviewed
+773,square,[Agent puts the customer on hold and checks the order status],Agent puts the customer on hold and checks the order status,570,631,agent puts the customer on hold and checks the order status,hold_wait,reviewed
+774,square,[Agent puts the customer on hold to update the email address],Agent puts the customer on hold to update the email address,1144,1205,agent puts the customer on hold to update the email address,hold_wait,reviewed
+776,round,(Customer on hold for two minutes),Customer on hold for two minutes,769,803,customer on hold for two minutes,hold_wait,reviewed
+776,round,(Customer on hold for one minute),Customer on hold for one minute,1176,1209,customer on hold for one minute,hold_wait,reviewed
+776,round,(Customer hangs up),Customer hangs up,1869,1888,customer hangs up,call_end,reviewed
+780,round,(Customer on hold for a minute),Customer on hold for a minute,870,901,customer on hold for a minute,hold_wait,reviewed
+783,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,975,1026,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+787,round,(Customer is put on hold for a few minutes.),Customer is put on hold for a few minutes.,877,921,customer is put on hold for a few minutes,hold_wait,reviewed
+788,round,(Agent puts the customer on hold for a minute),Agent puts the customer on hold for a minute,376,422,agent puts the customer on hold for a minute,hold_wait,reviewed
+788,round,(Agent puts the customer on hold for another minute),Agent puts the customer on hold for another minute,753,805,agent puts the customer on hold for another minute,hold_wait,reviewed
+789,square,[Agent puts the customer on hold for a few minutes while checking the order status],Agent puts the customer on hold for a few minutes while checking the order status,588,671,agent puts the customer on hold for a few minutes while checking the order status,hold_wait,reviewed
+793,square,[Agent puts the customer on hold briefly to check the order details],Agent puts the customer on hold briefly to check the order details,588,656,agent puts the customer on hold briefly to check the order details,hold_wait,reviewed
+793,square,[Agent puts the customer on hold briefly to check with the billing team],Agent puts the customer on hold briefly to check with the billing team,1146,1218,agent puts the customer on hold briefly to check with the billing team,hold_wait,reviewed
+794,round,(Customer is on hold for a couple of minutes),Customer is on hold for a couple of minutes,908,953,customer is on hold for a couple of minutes,hold_wait,reviewed
+796,square,[Junior agent puts the customer on hold to check the manual],Junior agent puts the customer on hold to check the manual,680,740,junior agent puts the customer on hold to check the manual,hold_wait,reviewed
+796,square,[Junior agent puts the customer on hold to check the order details],Junior agent puts the customer on hold to check the order details,1908,1975,junior agent puts the customer on hold to check the order details,hold_wait,reviewed
+797,round,(Agent puts the customer on hold and investigates the issue),Agent puts the customer on hold and investigates the issue,1232,1292,agent puts the customer on hold and investigates the issue,hold_wait,reviewed
+798,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,533,584,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+799,square,[Agent puts the customer on hold to check the order details],Agent puts the customer on hold to check the order details,456,516,agent puts the customer on hold to check the order details,hold_wait,reviewed
+799,square,[Customer puts the call on hold to clear the browser cache and cookies],Customer puts the call on hold to clear the browser cache and cookies,1904,1975,customer puts the call on hold to clear the browser cache and cookies,hold_wait,reviewed
+800,square,[Agent puts the customer on hold to check the order details],Agent puts the customer on hold to check the order details,547,607,agent puts the customer on hold to check the order details,hold_wait,reviewed
+801,square,[Agent puts the customer on hold to check the account details],Agent puts the customer on hold to check the account details,384,446,agent puts the customer on hold to check the account details,hold_wait,reviewed
+801,square,[Agent puts the customer on hold to make the changes to the account],Agent puts the customer on hold to make the changes to the account,1658,1726,agent puts the customer on hold to make the changes to the account,hold_wait,reviewed
+802,round,(After a few minutes),After a few minutes,552,573,after a few minutes,elapsed_time,reviewed
+803,square,[Agent puts the customer on hold to check the order details],Agent puts the customer on hold to check the order details,592,652,agent puts the customer on hold to check the order details,hold_wait,reviewed
+803,square,[Agent puts the customer on hold to check the availability of the monitor],Agent puts the customer on hold to check the availability of the monitor,1231,1305,agent puts the customer on hold to check the availability of the monitor,hold_wait,reviewed
+804,square,[Agent puts the customer on hold briefly to look up the information],Agent puts the customer on hold briefly to look up the information,871,939,agent puts the customer on hold briefly to look up the information,hold_wait,reviewed
+805,round,(Agent puts the customer on hold for a few minutes.),Agent puts the customer on hold for a few minutes.,821,873,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+806,square,[Agent puts the customer on hold to check the availability of the washing machine],Agent puts the customer on hold to check the availability of the washing machine,474,556,agent puts the customer on hold to check the availability of the washing machine,hold_wait,reviewed
+806,square,[Agent puts the customer on hold to check the inventory for similar products],Agent puts the customer on hold to check the inventory for similar products,1274,1351,agent puts the customer on hold to check the inventory for similar products,hold_wait,reviewed
+806,square,[Agent puts the customer on hold to process the order],Agent puts the customer on hold to process the order,1832,1886,agent puts the customer on hold to process the order,hold_wait,reviewed
+808,round,(Agent puts the customer on hold for a minute and checks with the senior team members),Agent puts the customer on hold for a minute and checks with the senior team members,1209,1295,agent puts the customer on hold for a minute and checks with the senior team members,hold_wait,reviewed
+811,square,[After a brief hold],After a brief hold,877,897,after a brief hold,hold_wait,reviewed
+811,square,[After a few minutes],After a few minutes,1073,1094,after a few minutes,elapsed_time,reviewed
+812,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,851,889,customer is put on hold for a minute,hold_wait,reviewed
+813,round,(After a few minutes),After a few minutes,1018,1039,after a few minutes,elapsed_time,reviewed
+815,square,[Agent puts the customer on hold and checks the details],Agent puts the customer on hold and checks the details,631,687,agent puts the customer on hold and checks the details,hold_wait,reviewed
+815,square,[Agent checks the details and initiates the return process],Agent checks the details and initiates the return process,1267,1326,agent checks the details and initiates the return process,service_action,reviewed
+816,round,(Customer is put on hold for a minute.),Customer is put on hold for a minute.,713,752,customer is put on hold for a minute,hold_wait,reviewed
+817,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,532,575,customer is put on hold for a few minutes,hold_wait,reviewed
+817,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,1739,1782,customer is put on hold for a few minutes,hold_wait,reviewed
+817,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,2227,2270,customer is put on hold for a few minutes,hold_wait,reviewed
+818,round,(Agent puts the customer on hold and checks the status of the order),Agent puts the customer on hold and checks the status of the order,876,944,agent puts the customer on hold and checks the status of the order,hold_wait,reviewed
+819,round,(Customer is put on hold),Customer is put on hold,516,541,customer is put on hold,hold_wait,reviewed
+822,square,[Agent puts the customer on hold briefly to look up the information],Agent puts the customer on hold briefly to look up the information,419,487,agent puts the customer on hold briefly to look up the information,hold_wait,reviewed
+825,round,(After a few minutes),After a few minutes,742,763,after a few minutes,elapsed_time,reviewed
+827,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,1267,1318,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+828,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,1132,1183,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+828,square,[Agent updates the order and confirms the details with the customer],Agent updates the order and confirms the details with the customer,1761,1829,agent updates the order and confirms the details with the customer,service_action,reviewed
+830,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,817,868,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+830,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,1413,1464,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+830,square,[Agent troubleshoots the issue and provides assistance to the customer],Agent troubleshoots the issue and provides assistance to the customer,1927,1998,agent troubleshoots the issue and provides assistance to the customer,service_action,reviewed
+832,square,[Agent puts the customer on hold briefly to check the issue],Agent puts the customer on hold briefly to check the issue,993,1053,agent puts the customer on hold briefly to check the issue,hold_wait,reviewed
+832,square,[Agent transfers the call to the supervisor],Agent transfers the call to the supervisor,1869,1913,agent transfers the call to the supervisor,handoff,reviewed
+832,square,[Supervisor puts the customer on hold briefly to check the issue],Supervisor puts the customer on hold briefly to check the issue,2337,2402,supervisor puts the customer on hold briefly to check the issue,hold_wait,reviewed
+833,square,[Agent puts the customer on hold to check the order details],Agent puts the customer on hold to check the order details,534,594,agent puts the customer on hold to check the order details,hold_wait,reviewed
+836,round,(Customer is put on hold for a minute.),Customer is put on hold for a minute.,1239,1278,customer is put on hold for a minute,hold_wait,reviewed
+836,round,(Customer tries to change the password.),Customer tries to change the password.,1614,1654,customer tries to change the password,customer_action,reviewed
+838,round,(Customer is put on hold for a minute.),Customer is put on hold for a minute.,390,429,customer is put on hold for a minute,hold_wait,reviewed
+839,square,[Agent puts the customer on hold to check the order details],Agent puts the customer on hold to check the order details,446,506,agent puts the customer on hold to check the order details,hold_wait,reviewed
+839,square,[Agent sends the invoice to the customer's email address],Agent sends the invoice to the customer's email address,995,1052,agent sends the invoice to the customer's email address,service_action,reviewed
+840,round,(Customer is put on hold),Customer is put on hold,674,699,customer is put on hold,hold_wait,reviewed
+840,round,(Customer receives the code and provides it to the agent),Customer receives the code and provides it to the agent,1634,1691,customer receives the code and provides it to the agent,customer_action,reviewed
+840,round,(Customer is put on hold),Customer is put on hold,1821,1846,customer is put on hold,hold_wait,reviewed
+841,square,[Agent puts the customer on hold briefly to investigate the issue],Agent puts the customer on hold briefly to investigate the issue,572,638,agent puts the customer on hold briefly to investigate the issue,hold_wait,reviewed
+841,square,[Agent puts the customer on hold momentarily to verify the refund status],Agent puts the customer on hold momentarily to verify the refund status,1160,1233,agent puts the customer on hold momentarily to verify the refund status,hold_wait,reviewed
+842,round,(Customer is transferred to the account information specialist),Customer is transferred to the account information specialist,1453,1516,customer is transferred to the account information specialist,handoff,reviewed
+842,round,(Customer is put on hold),Customer is put on hold,2133,2158,customer is put on hold,hold_wait,reviewed
+842,round,(Customer is put on hold),Customer is put on hold,2757,2782,customer is put on hold,hold_wait,reviewed
+843,round,(Agent puts the customer on hold for a minute while checking the return policy),Agent puts the customer on hold for a minute while checking the return policy,666,745,agent puts the customer on hold for a minute while checking the return policy,hold_wait,reviewed
+844,round,(Customer is put on hold),Customer is put on hold,524,549,customer is put on hold,hold_wait,reviewed
+844,round,(Customer is put on hold),Customer is put on hold,1260,1285,customer is put on hold,hold_wait,reviewed
+844,round,(Customer is put on hold),Customer is put on hold,1711,1736,customer is put on hold,hold_wait,reviewed
+845,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,464,515,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+845,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,989,1040,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+846,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,1167,1210,customer is put on hold for a few minutes,hold_wait,reviewed
+848,round,(Customer is put on hold),Customer is put on hold,481,506,customer is put on hold,hold_wait,reviewed
+849,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,793,844,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+849,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,1925,1976,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+850,round,(Sighs),Sighs,837,844,sighs,affective_cue,reviewed
+850,round,(Agent puts the customer on hold and contacts the shipping partner),Agent puts the customer on hold and contacts the shipping partner,858,925,agent puts the customer on hold and contacts the shipping partner,hold_wait,reviewed
+850,round,(Agent puts the customer on hold and discusses the issue with the supervisor),Agent puts the customer on hold and discusses the issue with the supervisor,1499,1576,agent puts the customer on hold and discusses the issue with the supervisor,hold_wait,reviewed
+851,round,(Agent puts the customer on hold for a minute while checking the status of the order),Agent puts the customer on hold for a minute while checking the status of the order,1338,1423,agent puts the customer on hold for a minute while checking the status of the order,hold_wait,reviewed
+852,round,"(Agent puts the call on hold, checks with the billing team, and comes back on the line.)","Agent puts the call on hold, checks with the billing team, and comes back on the line.",658,746,"agent puts the call on hold, checks with the billing team, and comes back on the line",hold_wait,reviewed
+854,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,688,731,customer is put on hold for a few minutes,hold_wait,reviewed
+854,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,1177,1220,customer is put on hold for a few minutes,hold_wait,reviewed
+855,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,642,680,customer is put on hold for a minute,hold_wait,reviewed
+855,round,(Customer receives the code and provides it to the agent),Customer receives the code and provides it to the agent,1257,1314,customer receives the code and provides it to the agent,customer_action,reviewed
+855,round,(Customer tries to log in),Customer tries to log in,1483,1509,customer tries to log in,customer_action,reviewed
+857,round,(Customer is put on hold),Customer is put on hold,1740,1765,customer is put on hold,hold_wait,reviewed
+860,square,[Agent checks the details of the order],Agent checks the details of the order,622,661,agent checks the details of the order,service_action,reviewed
+860,square,[Agent confirms the customer's contact details and address],Agent confirms the customer's contact details and address,1449,1508,agent confirms the customer's contact details and address,service_action,reviewed
+861,round,(Agent puts the customer on hold and contacts the delivery service provider),Agent puts the customer on hold and contacts the delivery service provider,853,929,agent puts the customer on hold and contacts the delivery service provider,hold_wait,reviewed
+862,square,[After a brief hold],After a brief hold,1151,1171,after a brief hold,hold_wait,reviewed
+862,square,[After a few minutes],After a few minutes,2198,2219,after a few minutes,elapsed_time,reviewed
+863,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,1135,1173,customer is put on hold for a minute,hold_wait,reviewed
+864,round,(CoD),CoD,458,463,cod,non_event,reviewed
+864,square,[Agent puts the customer on hold and transfers the call to the supervisor],Agent puts the customer on hold and transfers the call to the supervisor,1715,1789,agent puts the customer on hold and transfers the call to the supervisor,handoff,reviewed
+864,square,[Supervisor puts the customer on hold and checks the status of the refund],Supervisor puts the customer on hold and checks the status of the refund,2423,2497,supervisor puts the customer on hold and checks the status of the refund,hold_wait,reviewed
+865,square,[Agent puts the customer on hold to check the order details],Agent puts the customer on hold to check the order details,562,622,agent puts the customer on hold to check the order details,hold_wait,reviewed
+866,round,(On hold for a minute),On hold for a minute,990,1012,on hold for a minute,hold_wait,reviewed
+869,round,(Customer on hold for a few minutes),Customer on hold for a few minutes,603,639,customer on hold for a few minutes,hold_wait,reviewed
+869,round,(after a few minutes),after a few minutes,1459,1480,after a few minutes,elapsed_time,reviewed
+871,square,[After a brief hold],After a brief hold,1546,1566,after a brief hold,hold_wait,reviewed
+873,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,1734,1777,customer is put on hold for a few minutes,hold_wait,reviewed
+874,round,(OTG),OTG,80,85,otg,non_event,reviewed
+875,round,(puts the customer on hold for a few minutes),puts the customer on hold for a few minutes,475,520,puts the customer on hold for a few minutes,hold_wait,reviewed
+875,round,(puts the customer on hold for a few minutes),puts the customer on hold for a few minutes,1102,1147,puts the customer on hold for a few minutes,hold_wait,reviewed
+875,square,[Agent transfers the call to the supervisor],Agent transfers the call to the supervisor,1916,1960,agent transfers the call to the supervisor,handoff,reviewed
+875,round,(puts the customer on hold for a few minutes),puts the customer on hold for a few minutes,2332,2377,puts the customer on hold for a few minutes,hold_wait,reviewed
+876,square,[Agent puts the customer on hold to check the account details],Agent puts the customer on hold to check the account details,515,577,agent puts the customer on hold to check the account details,hold_wait,reviewed
+876,square,[Agent puts the customer on hold to check the account details],Agent puts the customer on hold to check the account details,1572,1634,agent puts the customer on hold to check the account details,hold_wait,reviewed
+876,square,[Customer puts the call on hold to check the bank statements],Customer puts the call on hold to check the bank statements,1867,1928,customer puts the call on hold to check the bank statements,hold_wait,reviewed
+876,square,[Agent puts the customer on hold to retrieve the invoices],Agent puts the customer on hold to retrieve the invoices,2260,2318,agent puts the customer on hold to retrieve the invoices,hold_wait,reviewed
+878,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,586,637,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+878,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,1053,1104,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+879,square,[Agent puts the customer on hold briefly to look up the information],Agent puts the customer on hold briefly to look up the information,564,632,agent puts the customer on hold briefly to look up the information,hold_wait,reviewed
+879,square,[After a few minutes],After a few minutes,1223,1244,after a few minutes,elapsed_time,reviewed
+879,square,"[Customer clicks on the ""Submit"" button]","Customer clicks on the ""Submit"" button",1440,1480,"customer clicks on the ""submit"" button",customer_action,reviewed
+880,round,(After a few minutes),After a few minutes,1511,1532,after a few minutes,elapsed_time,reviewed
+881,round,(frustrated),frustrated,440,452,frustrated,affective_cue,reviewed
+881,round,(sighs),sighs,831,838,sighs,affective_cue,reviewed
+881,round,(checks),checks,1184,1192,checks,customer_action,reviewed
+881,round,(tries),tries,1330,1337,tries,customer_action,reviewed
+881,round,(reluctantly),reluctantly,1636,1649,reluctantly,affective_cue,reviewed
+881,round,(Customer is on hold for a few minutes),Customer is on hold for a few minutes,1731,1770,customer is on hold for a few minutes,hold_wait,reviewed
+881,round,(grumpily),grumpily,2215,2225,grumpily,affective_cue,reviewed
+882,round,(Agent puts customer on hold for a few minutes),Agent puts customer on hold for a few minutes,754,801,agent puts customer on hold for a few minutes,hold_wait,reviewed
+884,round,(Agent puts the customer on hold for a minute while checking the customer's order and the warranty policy),Agent puts the customer on hold for a minute while checking the customer's order and the warranty policy,727,833,agent puts the customer on hold for a minute while checking the customer's order and the warranty policy,hold_wait,reviewed
+885,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,1001,1044,customer is put on hold for a few minutes,hold_wait,reviewed
+886,square,[After a few minutes],After a few minutes,955,976,after a few minutes,elapsed_time,reviewed
+886,square,[After a few minutes],After a few minutes,2225,2246,after a few minutes,elapsed_time,reviewed
+889,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,469,520,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+889,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,826,877,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+890,round,(Agent puts the customer on hold for a few minutes to check the account details),Agent puts the customer on hold for a few minutes to check the account details,1407,1487,agent puts the customer on hold for a few minutes to check the account details,hold_wait,reviewed
+891,round,(Customer on hold for a few minutes),Customer on hold for a few minutes,664,700,customer on hold for a few minutes,hold_wait,reviewed
+892,square,[After a brief hold],After a brief hold,623,643,after a brief hold,hold_wait,reviewed
+895,square,[The agent puts the customer on hold and checks the eligibility for return or exchange],The agent puts the customer on hold and checks the eligibility for return or exchange,1128,1215,the agent puts the customer on hold and checks the eligibility for return or exchange,hold_wait,reviewed
+895,square,[The customer tries the troubleshooting steps],The customer tries the troubleshooting steps,1766,1812,the customer tries the troubleshooting steps,customer_action,reviewed
+896,round,(Agent puts the customer on hold for two minutes),Agent puts the customer on hold for two minutes,684,733,agent puts the customer on hold for two minutes,hold_wait,reviewed
+896,round,(Agent puts the customer on hold for three minutes),Agent puts the customer on hold for three minutes,1306,1357,agent puts the customer on hold for three minutes,hold_wait,reviewed
+897,round,(After a few minutes),After a few minutes,1236,1257,after a few minutes,elapsed_time,reviewed
+899,square,[Agent puts the customer on hold to check the refund status],Agent puts the customer on hold to check the refund status,696,756,agent puts the customer on hold to check the refund status,hold_wait,reviewed
+901,square,[Agent puts the customer on hold to investigate the issue],Agent puts the customer on hold to investigate the issue,1185,1243,agent puts the customer on hold to investigate the issue,hold_wait,reviewed
+902,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,1004,1047,customer is put on hold for a few minutes,hold_wait,reviewed
+902,asterisk,*hangs up*,hangs up,2516,2526,hangs up,call_end,reviewed
+903,round,(Customer on hold for a minute),Customer on hold for a minute,596,627,customer on hold for a minute,hold_wait,reviewed
+903,round,(Customer checks the statement),Customer checks the statement,971,1002,customer checks the statement,customer_action,reviewed
+904,round,(After a few minutes),After a few minutes,446,467,after a few minutes,elapsed_time,reviewed
+905,square,[Agent transfers the call to the Returns and Exchanges team],Agent transfers the call to the Returns and Exchanges team,611,671,agent transfers the call to the returns and exchanges team,handoff,reviewed
+906,square,[Agent puts the customer on hold to check the order details],Agent puts the customer on hold to check the order details,725,785,agent puts the customer on hold to check the order details,hold_wait,reviewed
+907,round,(pause),pause,367,374,pause,elapsed_time,reviewed
+907,round,(pause),pause,711,718,pause,elapsed_time,reviewed
+907,round,(pause),pause,992,999,pause,elapsed_time,reviewed
+908,square,[Agent puts the customer on hold to check the issue],Agent puts the customer on hold to check the issue,743,795,agent puts the customer on hold to check the issue,hold_wait,reviewed
+908,square,[Agent initiates the OTP delivery process from her end],Agent initiates the OTP delivery process from her end,1546,1601,agent initiates the otp delivery process from her end,service_action,reviewed
+909,round,(Customer is put on hold),Customer is put on hold,477,502,customer is put on hold,hold_wait,reviewed
+909,round,(Customer is put on hold),Customer is put on hold,1277,1302,customer is put on hold,hold_wait,reviewed
+909,round,(Customer is put on hold),Customer is put on hold,1649,1674,customer is put on hold,hold_wait,reviewed
+909,round,(Customer is put on hold),Customer is put on hold,2294,2319,customer is put on hold,hold_wait,reviewed
+911,round,(Customer is on hold for a minute.),Customer is on hold for a minute.,612,647,customer is on hold for a minute,hold_wait,reviewed
+911,round,(Customer is on hold for a minute.),Customer is on hold for a minute.,1338,1373,customer is on hold for a minute,hold_wait,reviewed
+913,square,[Agent checks the return policy for the product],Agent checks the return policy for the product,477,525,agent checks the return policy for the product,service_action,reviewed
+914,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,457,508,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+914,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,877,928,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+915,round,(Agent puts the customer on hold for a few minutes while checking the order status),Agent puts the customer on hold for a few minutes while checking the order status,598,681,agent puts the customer on hold for a few minutes while checking the order status,hold_wait,reviewed
+916,round,(Customer is put on hold for a few minutes.),Customer is put on hold for a few minutes.,777,821,customer is put on hold for a few minutes,hold_wait,reviewed
+916,round,(Customer is transferred to a more experienced team member.),Customer is transferred to a more experienced team member.,2108,2168,customer is transferred to a more experienced team member,handoff,reviewed
+916,round,(Customer is put on hold for a few minutes.),Customer is put on hold for a few minutes.,2615,2659,customer is put on hold for a few minutes,hold_wait,reviewed
+917,round,(Customer tries to verify the mobile number but fails to receive the verification code.),Customer tries to verify the mobile number but fails to receive the verification code.,939,1027,customer tries to verify the mobile number but fails to receive the verification code,customer_action,reviewed
+917,round,(Customer is put on hold for a minute.),Customer is put on hold for a minute.,1538,1577,customer is put on hold for a minute,hold_wait,reviewed
+917,round,(Customer tries again and receives the verification code.),Customer tries again and receives the verification code.,1836,1894,customer tries again and receives the verification code,customer_action,reviewed
+917,round,(Customer verifies the mobile number successfully.),Customer verifies the mobile number successfully.,2192,2243,customer verifies the mobile number successfully,customer_action,reviewed
+919,square,[Agent puts the customer on hold briefly to look up the information],Agent puts the customer on hold briefly to look up the information,446,514,agent puts the customer on hold briefly to look up the information,hold_wait,reviewed
+919,square,[Customer tries the troubleshooting steps],Customer tries the troubleshooting steps,1456,1498,customer tries the troubleshooting steps,customer_action,reviewed
+923,square,[Agent puts the customer on hold briefly to reset the password],Agent puts the customer on hold briefly to reset the password,1328,1391,agent puts the customer on hold briefly to reset the password,hold_wait,reviewed
+925,square,[Agent puts the call on hold],Agent puts the call on hold,597,626,agent puts the call on hold,hold_wait,reviewed
+925,square,[After a few minutes],After a few minutes,628,649,after a few minutes,elapsed_time,reviewed
+925,square,[Agent transfers the call to the supervisor],Agent transfers the call to the supervisor,1983,2027,agent transfers the call to the supervisor,handoff,reviewed
+925,square,[Supervisor puts the call on hold],Supervisor puts the call on hold,2394,2428,supervisor puts the call on hold,hold_wait,reviewed
+925,square,[After a few minutes],After a few minutes,2430,2451,after a few minutes,elapsed_time,reviewed
+926,round,(After a few minutes),After a few minutes,729,750,after a few minutes,elapsed_time,reviewed
+928,round,(After a few minutes),After a few minutes,1361,1382,after a few minutes,elapsed_time,reviewed
+930,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,652,703,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+931,square,[country code],country code,1056,1070,country code,non_event,reviewed
+931,square,[phone number],phone number,1070,1084,phone number,non_event,reviewed
+933,square,[Agent puts the customer on hold to check the status],Agent puts the customer on hold to check the status,563,616,agent puts the customer on hold to check the status,hold_wait,reviewed
+933,square,[Agent puts the customer on hold to check the bank details],Agent puts the customer on hold to check the bank details,1279,1338,agent puts the customer on hold to check the bank details,hold_wait,reviewed
+934,round,(After a few minutes),After a few minutes,1006,1027,after a few minutes,elapsed_time,reviewed
+934,round,(a brief hold),a brief hold,1360,1374,a brief hold,hold_wait,reviewed
+935,square,[Agent puts the customer on hold and checks the account details],Agent puts the customer on hold and checks the account details,870,934,agent puts the customer on hold and checks the account details,hold_wait,reviewed
+935,square,[Agent sends the verification code to the customer's mobile number],Agent sends the verification code to the customer's mobile number,1304,1371,agent sends the verification code to the customer's mobile number,service_action,reviewed
+935,square,[Agent updates the email ID on the account],Agent updates the email ID on the account,1792,1835,agent updates the email id on the account,service_action,reviewed
+936,square,[Agent puts the customer on hold briefly to check the order details],Agent puts the customer on hold briefly to check the order details,550,618,agent puts the customer on hold briefly to check the order details,hold_wait,reviewed
+937,round,(Customer is put on hold),Customer is put on hold,479,504,customer is put on hold,hold_wait,reviewed
+938,round,(Customer is put on hold for 2 minutes),Customer is put on hold for 2 minutes,708,747,customer is put on hold for 2 minutes,hold_wait,reviewed
+938,round,(Customer is transferred to the Returns and Refunds team),Customer is transferred to the Returns and Refunds team,1765,1822,customer is transferred to the returns and refunds team,handoff,reviewed
+939,round,(Agent puts the customer on hold for a few minutes),Agent puts the customer on hold for a few minutes,1240,1291,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+939,round,(After a few minutes),After a few minutes,1704,1725,after a few minutes,elapsed_time,reviewed
+939,round,(123),123,2085,2090,123,non_event,reviewed
+939,round,(Agent puts the customer on hold for a few minutes),Agent puts the customer on hold for a few minutes,2642,2693,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+939,round,(After a few minutes),After a few minutes,3111,3132,after a few minutes,elapsed_time,reviewed
+940,square,[After a brief hold],After a brief hold,568,588,after a brief hold,hold_wait,reviewed
+941,round,(Customer is put on hold for a few minutes.),Customer is put on hold for a few minutes.,449,493,customer is put on hold for a few minutes,hold_wait,reviewed
+941,round,(Customer is put on hold for a few minutes.),Customer is put on hold for a few minutes.,1291,1335,customer is put on hold for a few minutes,hold_wait,reviewed
+943,round,(puts customer on hold for a minute),puts customer on hold for a minute,420,456,puts customer on hold for a minute,hold_wait,reviewed
+944,round,(Customer is put on hold for a minute.),Customer is put on hold for a minute.,1092,1131,customer is put on hold for a minute,hold_wait,reviewed
+947,square,[Agent puts the customer on hold for a minute],Agent puts the customer on hold for a minute,557,603,agent puts the customer on hold for a minute,hold_wait,reviewed
+948,square,[Agent puts the customer on hold briefly to look up the information],Agent puts the customer on hold briefly to look up the information,501,569,agent puts the customer on hold briefly to look up the information,hold_wait,reviewed
+953,square,[Agent puts the customer on hold briefly to investigate the issue],Agent puts the customer on hold briefly to investigate the issue,465,531,agent puts the customer on hold briefly to investigate the issue,hold_wait,reviewed
+954,square,[After a few minutes],After a few minutes,804,825,after a few minutes,elapsed_time,reviewed
+954,square,[After a few minutes],After a few minutes,1410,1431,after a few minutes,elapsed_time,reviewed
+956,square,[Agent puts the customer on hold to check the order details],Agent puts the customer on hold to check the order details,405,465,agent puts the customer on hold to check the order details,hold_wait,reviewed
+956,square,[Agent puts the customer on hold to check the return details],Agent puts the customer on hold to check the return details,1310,1371,agent puts the customer on hold to check the return details,hold_wait,reviewed
+957,round,(Customer on hold for 2 minutes),Customer on hold for 2 minutes,614,646,customer on hold for 2 minutes,hold_wait,reviewed
+957,round,(Customer on hold for 3 minutes),Customer on hold for 3 minutes,1612,1644,customer on hold for 3 minutes,hold_wait,reviewed
+958,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,701,739,customer is put on hold for a minute,hold_wait,reviewed
+960,round,(Customer is put on hold for two minutes),Customer is put on hold for two minutes,1002,1043,customer is put on hold for two minutes,hold_wait,reviewed
+961,round,(Customer is on hold for a couple of minutes),Customer is on hold for a couple of minutes,1077,1122,customer is on hold for a couple of minutes,hold_wait,reviewed
+962,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,471,522,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+962,square,[Agent puts the customer on hold for a few minutes],Agent puts the customer on hold for a few minutes,1251,1302,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+962,square,[Agent transfers the call to her supervisor],Agent transfers the call to her supervisor,1745,1789,agent transfers the call to her supervisor,handoff,reviewed
+962,square,[Supervisor puts the customer on hold for a few minutes],Supervisor puts the customer on hold for a few minutes,2238,2294,supervisor puts the customer on hold for a few minutes,hold_wait,reviewed
+964,square,[Agent puts the customer on hold briefly to check the order status],Agent puts the customer on hold briefly to check the order status,462,529,agent puts the customer on hold briefly to check the order status,hold_wait,reviewed
+966,round,(Customer is on hold for a few minutes),Customer is on hold for a few minutes,1512,1551,customer is on hold for a few minutes,hold_wait,reviewed
+967,square,[Agent puts the customer on hold to check the order details],Agent puts the customer on hold to check the order details,623,683,agent puts the customer on hold to check the order details,hold_wait,reviewed
+967,square,[Agent transfers the call to the billing department],Agent transfers the call to the billing department,1428,1480,agent transfers the call to the billing department,handoff,reviewed
+967,square,[Billing Agent puts the customer on hold to check the order details],Billing Agent puts the customer on hold to check the order details,2151,2219,billing agent puts the customer on hold to check the order details,hold_wait,reviewed
+968,round,(Agent puts the customer on hold for a few minutes),Agent puts the customer on hold for a few minutes,1153,1204,agent puts the customer on hold for a few minutes,hold_wait,reviewed
+971,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,741,784,customer is put on hold for a few minutes,hold_wait,reviewed
+971,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,1295,1338,customer is put on hold for a few minutes,hold_wait,reviewed
+972,round,(Customer is put on hold for two minutes),Customer is put on hold for two minutes,589,630,customer is put on hold for two minutes,hold_wait,reviewed
+972,round,(Customer is put on hold for three minutes),Customer is put on hold for three minutes,1267,1310,customer is put on hold for three minutes,hold_wait,reviewed
+972,round,(Customer is put on hold for five minutes),Customer is put on hold for five minutes,1725,1767,customer is put on hold for five minutes,hold_wait,reviewed
+972,round,(hangs up),hangs up,2394,2404,hangs up,call_end,reviewed
+973,round,(Customer is put on hold while the agent checks the account details),Customer is put on hold while the agent checks the account details,804,872,customer is put on hold while the agent checks the account details,hold_wait,reviewed
+974,square,[Agent puts the customer on hold to check the order details],Agent puts the customer on hold to check the order details,443,503,agent puts the customer on hold to check the order details,hold_wait,reviewed
+975,round,(After a few minutes),After a few minutes,1206,1227,after a few minutes,elapsed_time,reviewed
+976,square,[Agent puts the customer on hold for a minute],Agent puts the customer on hold for a minute,581,627,agent puts the customer on hold for a minute,hold_wait,reviewed
+978,round,(Customer on hold for a minute),Customer on hold for a minute,1039,1070,customer on hold for a minute,hold_wait,reviewed
+979,square,[Agent puts the customer on hold to check the availability],Agent puts the customer on hold to check the availability,1336,1395,agent puts the customer on hold to check the availability,hold_wait,reviewed
+980,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,672,710,customer is put on hold for a minute,hold_wait,reviewed
+981,square,[Agent puts the customer on hold to check the account details],Agent puts the customer on hold to check the account details,645,707,agent puts the customer on hold to check the account details,hold_wait,reviewed
+981,square,[Agent puts the customer on hold to check the model details],Agent puts the customer on hold to check the model details,1536,1596,agent puts the customer on hold to check the model details,hold_wait,reviewed
+983,round,(After a few minutes),After a few minutes,975,996,after a few minutes,elapsed_time,reviewed
+983,round,(CoD),CoD,1165,1170,cod,non_event,reviewed
+986,square,[Agent puts the customer on hold briefly to look up the information],Agent puts the customer on hold briefly to look up the information,423,491,agent puts the customer on hold briefly to look up the information,hold_wait,reviewed
+986,square,[Agent puts the customer on hold and contacts the delivery partner],Agent puts the customer on hold and contacts the delivery partner,940,1007,agent puts the customer on hold and contacts the delivery partner,hold_wait,reviewed
+987,round,(After a few minutes),After a few minutes,1134,1155,after a few minutes,elapsed_time,reviewed
+987,round,(After a few minutes),After a few minutes,1496,1517,after a few minutes,elapsed_time,reviewed
+988,round,(After a few minutes),After a few minutes,1107,1128,after a few minutes,elapsed_time,reviewed
+989,round,(Agent puts the customer on hold for two minutes),Agent puts the customer on hold for two minutes,601,650,agent puts the customer on hold for two minutes,hold_wait,reviewed
+990,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,689,732,customer is put on hold for a few minutes,hold_wait,reviewed
+990,round,(Customer provides the bank details),Customer provides the bank details,1868,1904,customer provides the bank details,customer_action,reviewed
+992,square,[After a brief hold],After a brief hold,1094,1114,after a brief hold,hold_wait,reviewed
+993,round,(Customer on hold for 5 minutes),Customer on hold for 5 minutes,950,982,customer on hold for 5 minutes,hold_wait,reviewed
+993,round,(Customer explains the issue),Customer explains the issue,1938,1967,customer explains the issue,customer_action,reviewed
+993,round,(Customer agrees to the appointment),Customer agrees to the appointment,2126,2162,customer agrees to the appointment,customer_action,reviewed
+995,round,(After a few minutes),After a few minutes,849,870,after a few minutes,elapsed_time,reviewed
+995,round,(After a few minutes),After a few minutes,1708,1729,after a few minutes,elapsed_time,reviewed
+996,round,(Customer is put on hold for a minute),Customer is put on hold for a minute,928,966,customer is put on hold for a minute,hold_wait,reviewed
+996,round,(Customer is put on hold for a few minutes),Customer is put on hold for a few minutes,1823,1866,customer is put on hold for a few minutes,hold_wait,reviewed
+998,square,[Agent puts the customer on hold and checks with the supervisor],Agent puts the customer on hold and checks with the supervisor,860,924,agent puts the customer on hold and checks with the supervisor,hold_wait,reviewed
+999,round,(Customer is put on hold),Customer is put on hold,494,519,customer is put on hold,hold_wait,reviewed
+1000,round,(Customer is put on hold),Customer is put on hold,442,467,customer is put on hold,hold_wait,reviewed
