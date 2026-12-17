@@ -4,19 +4,99 @@ ollama_host: http://localhost:11434
 
 # Хоёуланг нь 12 GB-д зэрэг ачаалах боломжгүй: дараалан ажиллуулж, тус бүрийг unload хийнэ.
 models:
+  # hf_tokenizer: токен тоолох HF repo (tokenizer + chat template). Gemma: base-д chat template байхгүй тул -it
   - name: qwen3.5-9b
     tag: qwen3.5:9b            # Q4_K_M, ~6.6 GB
+    hf_tokenizer: Qwen/Qwen3.5-9B
   - name: gemma4-12b-qat
     tag: gemma4:12b-it-qat     # Q4_0 QAT, ~7.2 GB
+    hf_tokenizer: google/gemma-4-12B-it
 
-# Хоёр загварт ижил тохиргоо (шударга харьцуулалт)
+# Хоёр загварт ижил тохиргоо (харьцуулалт). Шийдвэр: notebook 04-ийн 3-р хэсэг
 options:
   temperature: 0
   seed: 42
-  num_ctx: 8192
+  # хамгийн урт оролт 1375 + num_predict 512 + эцсийн prompt-ийн нөөц 1024 = 2911 -> 4096
+  num_ctx: 4096
   num_predict: 512
+
+# Sentiment (notebook 05): options-ийг дарна. Шийдвэр: notebook 05-ын 2-р хэсэг
+sentiment:
+  options:
+    # хамгийн урт оролт 3757 (prompt v2) + num_predict 512 = 4269 -> 8192
+    num_ctx: 8192
+
+# Sentiment eval, guide v2 (notebook 05b): мессеж бүрт тусдаа дуудлага. Шийдвэр: notebook 05b-ийн 3-р хэсэг
+sentiment_v2:
+  options:
+    num_ctx: 4096
+    # гаралт {"score": n} ~10 токен
+    num_predict: 32
 
 # Зөвхөн "thinking" capability-тай загварт илгээнэ
 think: false
 keep_alive: 10m
 request_timeout_s: 900
+# Topic (notebook 06): шийдвэр notebook 06-ийн 2-р хэсэг (04-ийн арга: оролт + num_predict -> num_ctx)
+topics:
+  # discovery, refinement, taxonomy-г энэ загвараар; assignment-ийг хоёр загвараар eval хийнэ
+  discovery_model: gemma4-12b-qat
+  seed: 42
+  # 11.3: taxonomy дахин гаргахад тогтвортой эсэх (v1: discovery-ийн дараалал, v2: KMeans seed + 90% дэд түүвэр)
+  stability_seeds: [7, 2024]
+  v2_stability_runs: 10
+  v2_subsample: 0.9
+  stages:
+    # хамгийн урт оролт 1424 + 256 = 1680 -> 2048
+    extract: {num_ctx: 2048, num_predict: 256}
+    # жагсаалт <= 80 topic (~1900 токен) гэж тооцсон: ~2300 + 128 -> 4096 (давбал ContextOverflow)
+    discover_main: {num_ctx: 4096, num_predict: 128}
+    # discovery-ийн дараа тоолно (5-р хэсэг)
+    refine: {num_ctx: 8192, num_predict: 4096}
+    assign_main: {num_ctx: 4096, num_predict: 512}
+    discover_sub: {num_ctx: 4096, num_predict: 128}
+    # бодит жагсаалттай хамгийн урт оролт + 256 <= 2048 (06-ийн 9-р хэсэг)
+    assign_sub: {num_ctx: 2048, num_predict: 256}
+# Eval түүвэр (notebook 03b)
+sampling:
+  embedding_model: qwen3-embedding:0.6b    # Q8_0, 596M, 1024 хэмжээс
+  hf_tokenizer: Qwen/Qwen3-Embedding-0.6B
+  # Qwen3-Embedding: даалгаврын instruction-тэй ("Instruct: ...\nQuery:...")
+  instruction: Identify the main topic or issue of the customer service conversation
+  # бүтэн ярианы хамгийн урт оролт 1166 -> 2048 (03b-ийн 2-р хэсэг)
+  embed_options: {num_ctx: 2048}
+  seed: 42
+  # түүврийн хэмжээ: 95%, p = 0.5, ±margin
+  margin: 0.10
+  # 7-р алхам, ярианы түвшний sentiment: хамгийн урт оролт 1757 + 256 = 2013 -> 2048
+  classify_sentiment: {num_ctx: 2048, num_predict: 256}
+  # 7.2: кластерын topic-ийн тодорхойлолт (нэг дуудлага), ангилал (бүх 997-ийн хамгийн урт оролт)
+  define_topics: {num_ctx: 4096, num_predict: 1024}
+  classify_topic: {num_ctx: 4096, num_predict: 512}
+  # 8: sentiment-ийн ангилал бүр, topic бүрт баталгаажсан хамгийн бага тоо
+  min_per_class: 10
+# Agent зан төлөв (notebook 07): conversation бүрт нэг дуудлага, agent мессеж бүрийн код + шинж
+agent_behavior:
+  # prompt ~1300 + хамгийн урт яриа ~2000 + num_predict 2048 -> 8192. 07-ийн 4-р хэсэгт бодит токеноор assert
+  options: {num_ctx: 8192, num_predict: 2048}
+  # Ярианы төгсгөлийн төлөв (07-ийн 2.2): prompt ~600 + хамгийн урт яриа ~2000 + 32 -> 4096
+  end_options: {num_ctx: 4096, num_predict: 32}
+# Conversation scoring (notebook 07_conversation_scoring)
+scoring:
+  # STEP 02: rubric турших pilot. Pool = sentiment gold (100). Квот-хамралтын greedy, seed бүрээр дахин эхэлж хамгийн сайныг
+  pilot: {n: 20, seed: 42, restarts: 200}
+  # Шийдвэрлэлтийн төлөв (сонголтын шинж): хамгийн урт оролт 1584 + 256 = 1840 -> 2048 (2.2-т assert)
+  resolution: {num_ctx: 2048, num_predict: 256}
+  # STEP 04: zero-shot rubric prompt (system + user). Гаралт ~700-850 токен (C0567 дээр туршсан) -> num_predict 2048.
+  # Бүх 997-ийн хамгийн урт оролт + 2048 -> num_ctx (4.1-д assert)
+  zero_shot: {num_ctx: 8192, num_predict: 2048}
+# Conversation scoring-ийн лавлах judge (Claude API, src/claude_judge.py). Өгөгдөл машинаас гарна:
+# MCST data-governance gate зөвшөөрсний дараа л governance_approved: true (түүнээс өмнө код API дуудахгүй)
+claude_judge:
+  governance_approved: false
+  model: claude-opus-5-5
+  # Opus 5.5-ийн default нь medium; үнэлгээ (judgment) тул high
+  effort: high
+  max_tokens: 16000
+  # $ / 1M token, Claude Opus 5.5 (2026-11-03): cache_write = 5 минутын cache
+  price: {input: 4.0, output: 20.0, cache_read: 0.2, cache_write: 5.0}
