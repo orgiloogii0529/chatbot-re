@@ -1,0 +1,3 @@
+name,tag,family,parameter_size,quantization_level,context_length,capabilities,size_gb
+qwen3.5-9b,qwen3.5:9b,qwen35,9.0B,Q4_K_M,262144,"completion, vision, tools, thinking",6.55
+gemma4-12b-qat,gemma4:12b-it-qat,gemma4,11.9B,Q4_0,262144,"completion, vision, audio, tools, thinking",7.15

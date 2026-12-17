@@ -1,0 +1,857 @@
+conversation_id,content,error,attempts,prompt_tokens,output_tokens,total_s
+7,"{
+  ""1"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""3"": {""codes"": [""APOLOGY"", ""COMMITMENT""], ""refusal_basis"": """", ""commitment_actor"": ""self"", ""commitment_action"": ""no"", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""5"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""7"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""9"": {""codes"": [""EMPATHY"", ""EXPLANATION""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""11"": {""codes"": [""APOLOGY"", ""REFUSAL"", ""COMMITMENT""], ""refusal_basis"": ""operational"", ""commitment_actor"": ""self"", ""commitment_action"": ""no"", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""13"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""14"": {""codes"": [""ACTION_TAKEN"", ""COMMITMENT""], ""refusal_basis"": """", ""commitment_actor"": ""unspecified"", ""commitment_action"": ""no"", ""commitment_time"": ""yes"", ""escalation_mode"": """"},
+  ""16"": {""codes"": [""COMMITMENT""], ""refusal_basis"": """", ""commitment_actor"": ""other"", ""commitment_action"": ""yes"", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""18"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""20"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""22"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}
+}",,1,1899,581,8.115337403
+11,"{""1"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}, ""3"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}, ""5"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}, ""6"": {""codes"": [""EXPLANATION""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}, ""8"": {""codes"": [""ACTION_TAKEN"", ""COMMITMENT""], ""refusal_basis"": """", ""commitment_actor"": ""unspecified"", ""commitment_action"": ""yes"", ""commitment_time"": ""no"", ""escalation_mode"": """"}, ""10"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}, ""12"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}}",,1,1546,303,4.782315347
+13,"{
+  ""1"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""3"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""5"": {""codes"": [""EXPLANATION""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""7"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""9"": {""codes"": [""ACTION_TAKEN"", ""COMMITMENT""], ""refusal_basis"": """", ""commitment_actor"": ""unspecified"", ""commitment_action"": ""yes"", ""commitment_time"": ""no"", ""escalation_mode"": """"},
+  ""11"": {""codes"": [""EMPATHY"", ""APOLOGY"", ""COMMITMENT""], ""refusal_basis"": """", ""commitment_actor"": ""unspecified"", ""commitment_action"": ""no"", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""13"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}
+}",,1,1655,342,5.042967443
+29,"{
+  ""2"": {
+    ""codes"": [
+      ""APOLOGY""
+    ],
+    ""refusal_basis"": """",
+    ""commitment_actor"": """",
+    ""commitment_action"": """",
+    ""commitment_time"": """",
+    ""escalation_mode"": """"
+  },
+  ""4"": {
+    ""codes"": [],
+    ""refusal_basis"": """",
+    ""commitment_actor"": """",
+    ""commitment_action"": """",
+    ""commitment_time"": """",
+    ""escalation_mode"": """"
+  },
+  ""6"": {
+    ""codes"": [
+      ""EMPATHY""
+    ],
+    ""refusal_basis"": """",
+    ""commitment_actor"": """",
+    ""commitment_action"": """",
+    ""commitment_time"": """",
+    ""escalation_mode"": """"
+  },
+  ""7"": {
+    ""codes"": [
+      ""REFUSAL"",
+      ""APOLOGY""
+    ],
+    ""refusal_basis"": ""operational"",
+    ""commitment_actor"": """",
+    ""commitment_action"": """",
+    ""commitment_time"": """",
+    ""escalation_mode"": """"
+  },
+  ""9"": {
+    ""codes"": [
+      ""EMPATHY"",
+      ""REFUSAL"",
+      ""ALTERNATIVE""
+    ],
+    ""refusal_basis"": ""operational"",
+    ""commitment_actor"": """",
+    ""commitment_action"": """",
+    ""commitment_time"": """",
+    ""escalation_mode"": """"
+  },
+  ""11"": {
+    ""codes"": [],
+    ""refusal_basis"": """",
+    ""commitment_actor"": """",
+    ""commitment_action"": """",
+    ""commitment_time"": """",
+    ""escalation_mode"": """"
+  },
+  ""12"": {
+    ""codes"": [
+      ""ACTION_TAKEN""
+    ],
+    ""refusal_basis"": """",
+    ""commitment_actor"": """",
+    ""commitment_action"": """",
+    ""commitment_time"": """",
+    ""escalation_mode"": """"
+  },
+  ""14"": {
+    ""codes"": [
+      ""ACTION_TAKEN"",
+      ""COMMITMENT""
+    ],
+    ""refusal_basis"": """",
+    ""commitment_actor"": ""unspecified"",
+    ""commitment_action"": ""yes"",
+    ""commitment_time"": ""yes"",
+    ""escalation_mode"": """"
+  },
+  ""16"": {
+    ""codes"": [],
+    ""refusal_basis"": """",
+    ""commitment_actor"": """",
+    ""commitment_action"": """",
+    ""commitment_time"": """",
+    ""escalation_mode"": """"
+  },
+  ""18"": {
+    ""codes"": [],
+    ""refusal_basis"": """",
+    ""commitment_actor"": """",
+    ""commitment_action"": """",
+    ""commitment_time"": """",
+    ""escalation_mode"": """"
+  }
+}",,1,1867,675,9.661397815
+43,"{
+  ""1"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""3"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""5"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""7"": {""codes"": [""REFUSAL""], ""refusal_basis"": ""operational"", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""9"": {""codes"": [""EMPATHY"", ""EXPLANATION""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""11"": {""codes"": [""APOLOGY"", ""COMMITMENT""], ""refusal_basis"": """", ""commitment_actor"": ""self"", ""commitment_action"": ""no"", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""13"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""15"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""17"": {""codes"": [""EMPATHY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}
+}",,1,1831,425,6.282222371
+52,"{
+  ""1"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""3"": {""codes"": [""APOLOGY"", ""EMPATHY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""5"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""7"": {""codes"": [""APOLOGY"", ""EMPATHY"", ""ACTION_TAKEN"", ""COMMITMENT""], ""refusal_basis"": """", ""commitment_actor"": ""unspecified"", ""commitment_action"": ""yes"", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""9"": {""codes"": [""COMMITMENT""], ""refusal_basis"": """", ""commitment_actor"": ""self"", ""commitment_action"": ""yes"", ""commitment_time"": ""yes"", ""escalation_mode"": """"},
+  ""11"": {""codes"": [""COMPENSATION"", ""COMMITMENT""], ""refusal_basis"": """", ""commitment_actor"": ""self"", ""commitment_action"": ""yes"", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""13"": {""codes"": [""ACTION_TAKEN""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""15"": {""codes"": [""EMPATHY"", ""APOLOGY"", ""COMMITMENT""], ""refusal_basis"": """", ""commitment_actor"": ""unspecified"", ""commitment_action"": ""no"", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""17"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""19"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}
+}",,1,1900,501,7.255478415
+54,"{
+  ""1"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""3"": {""codes"": [""APOLOGY"", ""EMPATHY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""5"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""6"": {""codes"": [""REFUSAL""], ""refusal_basis"": ""policy"", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""8"": {""codes"": [""EMPATHY"", ""REFUSAL"", ""ALTERNATIVE""], ""refusal_basis"": ""policy"", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""10"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""12"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""14"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}
+}",,1,1721,373,5.519706894
+55,"{
+  ""1"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""3"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""5"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""7"": {""codes"": [""EMPATHY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""8"": {""codes"": [""APOLOGY"", ""REFUSAL"", ""ALTERNATIVE""], ""refusal_basis"": ""operational"", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""10"": {""codes"": [""APOLOGY"", ""REFUSAL"", ""ALTERNATIVE""], ""refusal_basis"": ""operational"", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""12"": {""codes"": [""EMPATHY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""13"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""15"": {""codes"": [""EMPATHY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""17"": {""codes"": [""APOLOGY"", ""COMPENSATION""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""19"": {""codes"": [""ACTION_TAKEN"", ""COMMITMENT""], ""refusal_basis"": """", ""commitment_actor"": ""unspecified"", ""commitment_action"": ""yes"", ""commitment_time"": ""no"", ""escalation_mode"": """"},
+  ""21"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""23"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}
+}",,1,1938,624,8.9737995
+64,"{
+  ""2"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""4"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""6"": {""codes"": [""APOLOGY"", ""REFUSAL""], ""refusal_basis"": ""policy"", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""8"": {""codes"": [""EMPATHY"", ""REFUSAL"", ""ALTERNATIVE""], ""refusal_basis"": ""operational"", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""10"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""12"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""14"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""16"": {""codes"": [""APOLOGY"", ""ACTION_TAKEN"", ""COMMITMENT""], ""refusal_basis"": """", ""commitment_actor"": ""unspecified"", ""commitment_action"": ""yes"", ""commitment_time"": ""no"", ""escalation_mode"": """"},
+  ""18"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""20"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""22"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}
+}",,1,1887,516,7.89039531
+70,"{
+  ""1"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""3"": {""codes"": [""APOLOGY"", ""EMPATHY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""5"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""6"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""8"": {""codes"": [""EXPLANATION""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""10"": {""codes"": [""COMPENSATION"", ""COMMITMENT""], ""refusal_basis"": """", ""commitment_actor"": ""self"", ""commitment_action"": ""yes"", ""commitment_time"": ""yes"", ""escalation_mode"": """"},
+  ""12"": {""codes"": [""COMMITMENT""], ""refusal_basis"": """", ""commitment_actor"": ""unspecified"", ""commitment_action"": ""yes"", ""commitment_time"": ""yes"", ""escalation_mode"": """"},
+  ""14"": {""codes"": [""COMMITMENT""], ""refusal_basis"": """", ""commitment_actor"": ""unspecified"", ""commitment_action"": ""yes"", ""commitment_time"": ""yes"", ""escalation_mode"": """"},
+  ""16"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""18"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""20"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}
+}",,1,1980,519,7.851374454
+104,"{""2"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}, ""4"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}, ""6"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}, ""8"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}, ""10"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}, ""12"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}, ""14"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}, ""16"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}, ""18"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}}",,1,1744,366,5.494622575
+127,"{
+  ""1"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""3"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""5"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""7"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""9"": {""codes"": [""EXPLANATION"", ""APOLOGY"", ""COMMITMENT""], ""refusal_basis"": """", ""commitment_actor"": ""unspecified"", ""commitment_action"": ""yes"", ""commitment_time"": ""yes"", ""escalation_mode"": """"},
+  ""11"": {""codes"": [""EMPATHY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""13"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""15"": {""codes"": [""ACTION_TAKEN"", ""COMMITMENT""], ""refusal_basis"": """", ""commitment_actor"": ""unspecified"", ""commitment_action"": ""yes"", ""commitment_time"": ""yes"", ""escalation_mode"": """"},
+  ""17"": {""codes"": [""EMPATHY"", ""APOLOGY"", ""COMMITMENT""], ""refusal_basis"": """", ""commitment_actor"": ""unspecified"", ""commitment_action"": ""no"", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""19"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}
+}",,1,1856,496,7.19118543
+138,"{
+  ""1"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""3"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""5"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""7"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""8"": {""codes"": [""APOLOGY"", ""EXPLANATION"", ""ALTERNATIVE""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""10"": {""codes"": [""COMMITMENT""], ""refusal_basis"": """", ""commitment_actor"": ""self"", ""commitment_action"": ""yes"", ""commitment_time"": ""no"", ""escalation_mode"": """"},
+  ""12"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""13"": {""codes"": [""APOLOGY"", ""EXPLANATION"", ""ACTION_TAKEN"", ""COMMITMENT""], ""refusal_basis"": """", ""commitment_actor"": ""unspecified"", ""commitment_action"": ""yes"", ""commitment_time"": ""yes"", ""escalation_mode"": """"},
+  ""15"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""17"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}
+}",,1,1811,479,6.938325991
+156,"{
+  ""1"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""3"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""5"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""7"": {""codes"": [""EMPATHY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""8"": {""codes"": [""EMPATHY"", ""ALTERNATIVE""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""10"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""12"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""13"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""15"": {""codes"": [""ACTION_TAKEN"", ""COMMITMENT""], ""refusal_basis"": """", ""commitment_actor"": ""unspecified"", ""commitment_action"": ""yes"", ""commitment_time"": ""no"", ""escalation_mode"": """"},
+  ""17"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""19"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}
+}",,1,1834,501,7.245525296
+217,"{
+  ""1"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""3"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""5"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""7"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""9"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""11"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""13"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}
+}",,1,1656,299,4.43930112
+282,"{
+  ""1"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""3"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""5"": {""codes"": [""EXPLANATION""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""7"": {""codes"": [""EMPATHY"", ""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""8"": {""codes"": [""EXPLANATION"", ""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""10"": {""codes"": [""EMPATHY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""11"": {""codes"": [""COMPENSATION"", ""ACTION_TAKEN"", ""COMMITMENT""], ""refusal_basis"": """", ""commitment_actor"": ""other"", ""commitment_action"": ""yes"", ""commitment_time"": ""yes"", ""escalation_mode"": """"},
+  ""13"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""15"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}
+}",,1,1736,431,6.269714822
+343,"{""1"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}, ""3"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}, ""5"": {""codes"": [""EMPATHY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}, ""6"": {""codes"": [""APOLOGY"", ""EXPLANATION""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}, ""8"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}, ""10"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}, ""12"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}}",,1,1603,298,4.409272691
+351,"{
+  ""1"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""3"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""5"": {""codes"": [""ACTION_TAKEN""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""7"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""9"": {""codes"": [""APOLOGY"", ""EXPLANATION"", ""COMMITMENT""], ""refusal_basis"": """", ""commitment_actor"": ""unspecified"", ""commitment_action"": ""yes"", ""commitment_time"": ""yes"", ""escalation_mode"": """"},
+  ""11"": {""codes"": [""EMPATHY"", ""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""13"": {""codes"": [""APOLOGY"", ""REFUSAL"", ""COMPENSATION""], ""refusal_basis"": ""operational"", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""15"": {""codes"": [""EMPATHY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""17"": {""codes"": [""ESCALATION""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": ""live""},
+  ""18"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""20"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""21"": {""codes"": [""ALTERNATIVE""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""23"": {""codes"": [""COMMITMENT""], ""refusal_basis"": """", ""commitment_actor"": ""self"", ""commitment_action"": ""yes"", ""commitment_time"": ""yes"", ""escalation_mode"": """"},
+  ""25"": {""codes"": [""COMMITMENT""], ""refusal_basis"": """", ""commitment_actor"": ""self"", ""commitment_action"": ""yes"", ""commitment_time"": ""yes"", ""escalation_mode"": """"},
+  ""27"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}
+}",,1,2070,727,10.411259343
+359,"{
+  ""1"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""3"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""5"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""7"": {""codes"": [""ALTERNATIVE""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""10"": {""codes"": [""APOLOGY"", ""ESCALATION""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": ""live""},
+  ""12"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""13"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""15"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""17"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""19"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""20"": {""codes"": [""ACTION_TAKEN""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""22"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""24"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}
+}",,1,1887,574,8.417578239
+372,"{
+  ""1"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""3"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""5"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""7"": {""codes"": [""REFUSAL"", ""ALTERNATIVE""], ""refusal_basis"": ""policy"", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""9"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""11"": {""codes"": [""COMMITMENT""], ""refusal_basis"": """", ""commitment_actor"": ""other"", ""commitment_action"": ""yes"", ""commitment_time"": ""no"", ""escalation_mode"": """"},
+  ""13"": {""codes"": [""EMPATHY"", ""REFUSAL""], ""refusal_basis"": ""policy"", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""15"": {""codes"": [""COMMITMENT""], ""refusal_basis"": """", ""commitment_actor"": ""other"", ""commitment_action"": ""yes"", ""commitment_time"": ""no"", ""escalation_mode"": """"},
+  ""17"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}
+}",,1,1815,429,6.335938154
+396,"{
+  ""2"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""4"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""6"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""7"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""9"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""11"": {""codes"": [""COMMITMENT""], ""refusal_basis"": """", ""commitment_actor"": ""self"", ""commitment_action"": ""yes"", ""commitment_time"": ""no"", ""escalation_mode"": """"},
+  ""13"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""15"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}
+}",,1,1742,354,5.211180507
+419,"{
+  ""2"": {
+    ""codes"": [
+      ""APOLOGY""
+    ],
+    ""refusal_basis"": """",
+    ""commitment_actor"": """",
+    ""commitment_action"": """",
+    ""commitment_time"": """",
+    ""escalation_mode"": """"
+  },
+  ""4"": {
+    ""codes"": [],
+    ""refusal_basis"": """",
+    ""commitment_actor"": """",
+    ""commitment_action"": """",
+    ""commitment_time"": """",
+    ""escalation_mode"": """"
+  },
+  ""6"": {
+    ""codes"": [
+      ""APOLOGY""
+    ],
+    ""refusal_basis"": """",
+    ""commitment_actor"": """",
+    ""commitment_action"": """",
+    ""commitment_time"": """",
+    ""escalation_mode"": """"
+  },
+  ""8"": {
+    ""codes"": [
+      ""APOLOGY""
+    ],
+    ""refusal_basis"": """",
+    ""commitment_actor"": """",
+    ""commitment_action"": """",
+    ""commitment_time"": """",
+    ""escalation_mode"": """"
+  },
+  ""10"": {
+    ""codes"": [
+      ""ALTERNATIVE""
+    ],
+    ""refusal_basis"": """",
+    ""commitment_actor"": """",
+    ""commitment_action"": """",
+    ""commitment_time"": """",
+    ""escalation_mode"": """"
+  },
+  ""12"": {
+    ""codes"": [
+      ""COMMITMENT""
+    ],
+    ""refusal_basis"": """",
+    ""commitment_actor"": ""unspecified"",
+    ""commitment_action"": ""yes"",
+    ""commitment_time"": ""yes"",
+    ""escalation_mode"": """"
+  },
+  ""14"": {
+    ""codes"": [
+      ""EMPATHY""
+    ],
+    ""refusal_basis"": """",
+    ""commitment_actor"": """",
+    ""commitment_action"": """",
+    ""commitment_time"": """",
+    ""escalation_mode"": """"
+  },
+  ""16"": {
+    ""codes"": [
+      ""COMPENSATION"",
+      ""COMMITMENT""
+    ],
+    ""refusal_basis"": """",
+    ""commitment_actor"": ""unspecified"",
+    ""commitment_action"": ""yes"",
+    ""commitment_time"": ""yes"",
+    ""escalation_mode"": """"
+  },
+  ""18"": {
+    ""codes"": [
+      ""APOLOGY""
+    ],
+    ""refusal_basis"": """",
+    ""commitment_actor"": """",
+    ""commitment_action"": """",
+    ""commitment_time"": """",
+    ""escalation_mode"": """"
+  },
+  ""20"": {
+    ""codes"": [
+      ""EMPATHY"",
+      ""COMMITMENT""
+    ],
+    ""refusal_basis"": """",
+    ""commitment_actor"": ""unspecified"",
+    ""commitment_action"": ""no"",
+    ""commitment_time"": """",
+    ""escalation_mode"": """"
+  },
+  ""22"": {
+    ""codes"": [],
+    ""refusal_basis"": """",
+    ""commitment_actor"": """",
+    ""commitment_action"": """",
+    ""commitment_time"": """",
+    ""escalation_mode"": """"
+  }
+}",,1,1890,751,10.707978036
+521,"{
+  ""1"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""3"": {""codes"": [""APOLOGY"", ""EMPATHY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""5"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""6"": {""codes"": [""APOLOGY"", ""COMMITMENT""], ""refusal_basis"": """", ""commitment_actor"": ""self"", ""commitment_action"": ""no"", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""8"": {""codes"": [""ACTION_TAKEN"", ""COMMITMENT""], ""refusal_basis"": """", ""commitment_actor"": ""self"", ""commitment_action"": ""yes"", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""10"": {""codes"": [""APOLOGY"", ""EXPLANATION"", ""COMMITMENT""], ""refusal_basis"": """", ""commitment_actor"": ""unspecified"", ""commitment_action"": ""no"", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""12"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""14"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}
+}",,1,1669,391,5.778762196
+566,"{
+  ""1"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""3"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""5"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""7"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""9"": {""codes"": [""APOLOGY"", ""EXPLANATION"", ""ACTION_TAKEN"", ""COMMITMENT""], ""refusal_basis"": """", ""commitment_actor"": ""unspecified"", ""commitment_action"": ""yes"", ""commitment_time"": ""yes"", ""escalation_mode"": """"},
+  ""11"": {""codes"": [""COMMITMENT""], ""refusal_basis"": """", ""commitment_actor"": ""unspecified"", ""commitment_action"": ""yes"", ""commitment_time"": ""yes"", ""escalation_mode"": """"},
+  ""13"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""15"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}
+}",,1,1649,386,5.61418834
+567,"{""1"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+""3"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+""5"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+""6"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+""8"": {""codes"": [""EMPATHY"", ""APOLOGY"", ""EXPLANATION""], ""refusal_basis"": ""operational"", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+""10"": {""codes"": [""APOLOGY"", ""REFUSAL""], ""refusal_basis"": ""operational"", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+""12"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+""13"": {""codes"": [""APOLOGY""], ""refusal_basis"": ""operational"", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+""15"": {""codes"": [""APOLOGY"", ""REFUSAL"", ""ESCALATION""], ""refusal_basis"": ""operational"", ""commitment_actor"": ""other"", ""commitment_action"": ""yes"", ""commitment_time"": """", ""escalation_mode"": ""live""},
+""17"": {""codes"": [""ESCALATION""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": ""live""},
+""18"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+""20"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+""22"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+""23"": {""codes"": [""APOLOGY""], ""refusal_basis"": ""operational"", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+""25"": {""codes"": [""EMPATHY"", ""APOLOGY"", ""EXPLANATION""], ""refusal_basis"": ""operational"", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+""27"": {""codes"": [""APOLOGY"", ""REFUSAL"", ""COMPENSATION""], ""refusal_basis"": ""operational"", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+""29"": {""codes"": [""ACTION_TAKEN""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+""31"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+""33"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}}",,1,2240,903,12.889539112
+590,"{""1"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}, ""3"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}, ""5"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}, ""7"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}, ""9"": {""codes"": [""ACTION_TAKEN""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}, ""11"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}, ""13"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}, ""15"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}}",,1,1701,332,5.034901082
+630,"{
+  ""2"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""4"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""6"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""8"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""10"": {""codes"": [""EXPLANATION"", ""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""12"": {""codes"": [""EMPATHY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""14"": {""codes"": [""ACTION_TAKEN""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""16"": {""codes"": [""EMPATHY"", ""APOLOGY"", ""COMPENSATION""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""18"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""20"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""22"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}
+}",,1,1858,507,7.380355368
+645,"{
+  ""1"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""3"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""5"": {""codes"": [""EMPATHY"", ""COMMITMENT""], ""refusal_basis"": """", ""commitment_actor"": ""self"", ""commitment_action"": ""no"", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""7"": {""codes"": [""EXPLANATION""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""9"": {""codes"": [""EMPATHY"", ""EXPLANATION""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""11"": {""codes"": [""APOLOGY"", ""ESCALATION"", ""COMMITMENT""], ""refusal_basis"": """", ""commitment_actor"": ""other"", ""commitment_action"": ""yes"", ""commitment_time"": """", ""escalation_mode"": ""callback""},
+  ""13"": {""codes"": [""ACTION_TAKEN"", ""ESCALATION"", ""COMMITMENT""], ""refusal_basis"": """", ""commitment_actor"": ""other"", ""commitment_action"": ""yes"", ""commitment_time"": ""yes"", ""escalation_mode"": ""callback""},
+  ""15"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""17"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}
+}",,1,1836,454,6.596729691
+661,"{
+  ""2"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""4"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""6"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""8"": {""codes"": [""EMPATHY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""10"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""11"": {""codes"": [""EXPLANATION""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""13"": {""codes"": [""APOLOGY"", ""REFUSAL""], ""refusal_basis"": ""policy"", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""15"": {""codes"": [""EMPATHY"", ""REFUSAL"", ""ESCALATION""], ""refusal_basis"": ""authority"", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": ""live""},
+  ""16"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""18"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""20"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""21"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""23"": {""codes"": [""COMMITMENT""], ""refusal_basis"": """", ""commitment_actor"": ""unspecified"", ""commitment_action"": ""yes"", ""commitment_time"": ""no"", ""escalation_mode"": """"},
+  ""25"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""27"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}
+}",,1,2077,698,10.03005948
+673,"{
+  ""1"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""3"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""5"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""7"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""8"": {""codes"": [""REFUSAL""], ""refusal_basis"": ""operational"", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""10"": {""codes"": [""EMPATHY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""11"": {""codes"": [""APOLOGY"", ""EXPLANATION"", ""ACTION_TAKEN"", ""ESCALATION"", ""COMMITMENT""], ""refusal_basis"": """", ""commitment_actor"": ""other"", ""commitment_action"": ""yes"", ""commitment_time"": ""no"", ""escalation_mode"": ""callback""},
+  ""13"": {""codes"": [""APOLOGY"", ""COMMITMENT"", ""COMPENSATION""], ""refusal_basis"": """", ""commitment_actor"": ""self"", ""commitment_action"": ""yes"", ""commitment_time"": ""no"", ""escalation_mode"": """"},
+  ""15"": {""codes"": [""EMPATHY"", ""COMMITMENT""], ""refusal_basis"": """", ""commitment_actor"": ""unspecified"", ""commitment_action"": ""yes"", ""commitment_time"": ""no"", ""escalation_mode"": """"},
+  ""17"": {""codes"": [""EMPATHY"", ""COMMITMENT""], ""refusal_basis"": """", ""commitment_actor"": ""self"", ""commitment_action"": ""yes"", ""commitment_time"": ""no"", ""escalation_mode"": """"}
+}",,1,1896,517,7.573703769
+674,"{
+  ""2"": {
+    ""codes"": [
+      ""APOLOGY""
+    ],
+    ""refusal_basis"": """",
+    ""commitment_actor"": """",
+    ""commitment_action"": """",
+    ""commitment_time"": """",
+    ""escalation_mode"": """"
+  },
+  ""4"": {
+    ""codes"": [],
+    ""refusal_basis"": """",
+    ""commitment_actor"": """",
+    ""commitment_action"": """",
+    ""commitment_time"": """",
+    ""escalation_mode"": """"
+  },
+  ""5"": {
+    ""codes"": [
+      ""APOLOGY""
+    ],
+    ""refusal_basis"": """",
+    ""commitment_actor"": """",
+    ""commitment_action"": """",
+    ""commitment_time"": """",
+    ""escalation_mode"": """"
+  },
+  ""7"": {
+    ""codes"": [
+      ""EXPLANATION"",
+      ""COMMITMENT""
+    ],
+    ""refusal_basis"": """",
+    ""commitment_actor"": ""unspecified"",
+    ""commitment_action"": ""no"",
+    ""commitment_time"": """",
+    ""escalation_mode"": """"
+  },
+  ""9"": {
+    ""codes"": [
+      ""EMPATHY"",
+      ""APOLOGY"",
+      ""REFUSAL""
+    ],
+    ""refusal_basis"": ""operational"",
+    ""commitment_actor"": """",
+    ""commitment_action"": """",
+    ""commitment_time"": """",
+    ""escalation_mode"": """"
+  },
+  ""11"": {
+    ""codes"": [
+      ""EMPATHY"",
+      ""APOLOGY"",
+      ""REFUSAL""
+    ],
+    ""refusal_basis"": ""operational"",
+    ""commitment_actor"": """",
+    ""commitment_action"": """",
+    ""commitment_time"": """",
+    ""escalation_mode"": """"
+  },
+  ""13"": {
+    ""codes"": [
+      ""EMPATHY"",
+      ""APOLOGY"",
+      ""COMMITMENT""
+    ],
+    ""refusal_basis"": """",
+    ""commitment_actor"": ""other"",
+    ""commitment_action"": ""yes"",
+    ""commitment_time"": ""no"",
+    ""escalation_mode"": ""callback""
+  },
+  ""15"": {
+    ""codes"": [
+      ""APOLOGY"",
+      ""REFUSAL"",
+      ""COMPENSATION""
+    ],
+    ""refusal_basis"": ""operational"",
+    ""commitment_actor"": """",
+    ""commitment_action"": """",
+    ""commitment_time"": """",
+    ""escalation_mode"": """"
+  },
+  ""17"": {
+    ""codes"": [
+      ""APOLOGY"",
+      ""REFUSAL"",
+      ""COMMITMENT""
+    ],
+    ""refusal_basis"": ""operational"",
+    ""commitment_actor"": ""unspecified"",
+    ""commitment_action"": ""no"",
+    ""commitment_time"": """",
+    ""escalation_mode"": """"
+  },
+  ""19"": {
+    ""codes"": [
+      ""APOLOGY"",
+      ""REFUSAL"",
+      ""COMMITMENT""
+    ],
+    ""refusal_basis"": ""operational"",
+    ""commitment_actor"": ""self"",
+    ""commitment_action"": ""yes"",
+    ""commitment_time"": """",
+    ""escalation_mode"": """"
+  }
+}",,1,1977,779,11.187969776
+682,"{
+  ""2"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""4"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""5"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""7"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""9"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""11"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}
+}",,1,1620,259,3.95887393
+691,"{
+  ""2"": {
+    ""codes"": [
+      ""EMPATHY""
+    ],
+    ""refusal_basis"": """",
+    ""commitment_actor"": """",
+    ""commitment_action"": """",
+    ""commitment_time"": """",
+    ""escalation_mode"": """"
+  },
+  ""4"": {
+    ""codes"": [
+      ""APOLOGY""
+    ],
+    ""refusal_basis"": """",
+    ""commitment_actor"": """",
+    ""commitment_action"": """",
+    ""commitment_time"": """",
+    ""escalation_mode"": """"
+  },
+  ""6"": {
+    ""codes"": [
+      ""EXPLANATION""
+    ],
+    ""refusal_basis"": """",
+    ""commitment_actor"": """",
+    ""commitment_action"": """",
+    ""commitment_time"": """",
+    ""escalation_mode"": """"
+  },
+  ""8"": {
+    ""codes"": [
+      ""APOLOGY""
+    ],
+    ""refusal_basis"": """",
+    ""commitment_actor"": """",
+    ""commitment_action"": """",
+    ""commitment_time"": """",
+    ""escalation_mode"": """"
+  },
+  ""10"": {
+    ""codes"": [
+      ""ACTION_TAKEN"",
+      ""COMMITMENT""
+    ],
+    ""refusal_basis"": """",
+    ""commitment_actor"": ""self"",
+    ""commitment_action"": ""yes"",
+    ""commitment_time"": """",
+    ""escalation_mode"": """"
+  },
+  ""13"": {
+    ""codes"": [],
+    ""refusal_basis"": """",
+    ""commitment_actor"": """",
+    ""commitment_action"": """",
+    ""commitment_time"": """",
+    ""escalation_mode"": """"
+  },
+  ""15"": {
+    ""codes"": [
+      ""APOLOGY"",
+      ""EMPATHY"",
+      ""COMMITMENT""
+    ],
+    ""refusal_basis"": """",
+    ""commitment_actor"": ""unspecified"",
+    ""commitment_action"": ""no"",
+    ""commitment_time"": """",
+    ""escalation_mode"": """"
+  },
+  ""17"": {
+    ""codes"": [],
+    ""refusal_basis"": """",
+    ""commitment_actor"": """",
+    ""commitment_action"": """",
+    ""commitment_time"": """",
+    ""escalation_mode"": """"
+  }
+}",,1,1888,550,7.898895328
+701,"{
+  ""1"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""3"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""5"": {""codes"": [""EMPATHY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""7"": {""codes"": [""EXPLANATION""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""9"": {""codes"": [""APOLOGY"", ""REFUSAL""], ""refusal_basis"": ""operational"", ""commitment_actor"": ""unspecified"", ""commitment_action"": ""no"", ""commitment_time"": ""no"", ""escalation_mode"": """"},
+  ""11"": {""codes"": [""APOLOGY"", ""COMMITMENT""], ""refusal_basis"": """", ""commitment_actor"": ""self"", ""commitment_action"": ""no"", ""commitment_time"": ""no"", ""escalation_mode"": """"},
+  ""13"": {""codes"": [""EMPATHY"", ""APOLOGY"", ""COMMITMENT""], ""refusal_basis"": """", ""commitment_actor"": ""unspecified"", ""commitment_action"": ""yes"", ""commitment_time"": ""no"", ""escalation_mode"": """"},
+  ""15"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""17"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}
+}",,1,1853,445,6.531018352
+819,"{
+  ""2"": {
+    ""codes"": [],
+    ""refusal_basis"": """",
+    ""commitment_actor"": """",
+    ""commitment_action"": """",
+    ""commitment_time"": """",
+    ""escalation_mode"": """"
+  },
+  ""4"": {
+    ""codes"": [],
+    ""refusal_basis"": """",
+    ""commitment_actor"": """",
+    ""commitment_action"": """",
+    ""commitment_time"": """",
+    ""escalation_mode"": """"
+  },
+  ""5"": {
+    ""codes"": [],
+    ""refusal_basis"": """",
+    ""commitment_actor"": """",
+    ""commitment_action"": """",
+    ""commitment_time"": """",
+    ""escalation_mode"": """"
+  },
+  ""7"": {
+    ""codes"": [],
+    ""refusal_basis"": """",
+    ""commitment_actor"": """",
+    ""commitment_action"": """",
+    ""commitment_time"": """",
+    ""escalation_mode"": """"
+  },
+  ""9"": {
+    ""codes"": [],
+    ""refusal_basis"": """",
+    ""commitment_actor"": """",
+    ""commitment_action"": """",
+    ""commitment_time"": """",
+    ""escalation_mode"": """"
+  },
+  ""11"": {
+    ""codes"": [
+      ""REFUSAL""
+    ],
+    ""refusal_basis"": ""operational"",
+    ""commitment_actor"": """",
+    ""commitment_action"": """",
+    ""commitment_time"": """",
+    ""escalation_mode"": """"
+  },
+  ""13"": {
+    ""codes"": [],
+    ""refusal_basis"": """",
+    ""commitment_actor"": """",
+    ""commitment_action"": """",
+    ""commitment_time"": """",
+    ""escalation_mode"": """"
+  },
+  ""15"": {
+    ""codes"": [],
+    ""refusal_basis"": """",
+    ""commitment_actor"": """",
+    ""commitment_action"": """",
+    ""commitment_time"": """",
+    ""escalation_mode"": """"
+  }
+}",,1,1797,475,6.863389499
+838,"{
+  ""2"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""4"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""5"": {""codes"": [""APOLOGY"", ""EXPLANATION""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""7"": {""codes"": [""EXPLANATION""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""9"": {""codes"": [""EMPATHY"", ""APOLOGY"", ""ESCALATION"", ""COMMITMENT""], ""refusal_basis"": """", ""commitment_actor"": ""other"", ""commitment_action"": ""yes"", ""commitment_time"": ""no"", ""escalation_mode"": ""callback""},
+  ""11"": {""codes"": [""ESCALATION"", ""COMMITMENT""], ""refusal_basis"": """", ""commitment_actor"": ""other"", ""commitment_action"": ""yes"", ""commitment_time"": ""yes"", ""escalation_mode"": ""callback""},
+  ""13"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""15"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}
+}",,1,1649,396,5.738378123
+840,"{
+  ""1"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""3"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""5"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""7"": {""codes"": [""EMPATHY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""8"": {""codes"": [""EXPLANATION""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""10"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""12"": {""codes"": [""ACTION_TAKEN""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""14"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""16"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""17"": {""codes"": [""ACTION_TAKEN""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""18"": {""codes"": [""ACTION_TAKEN""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""20"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""22"": {""codes"": [""EMPATHY"", ""APOLOGY"", ""EXPLANATION""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""24"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""26"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}
+}",,1,2003,682,9.767232311
+868,"{
+  ""1"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""3"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""5"": {""codes"": [""REFUSAL""], ""refusal_basis"": ""policy"", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""7"": {""codes"": [""EMPATHY"", ""REFUSAL"", ""ALTERNATIVE""], ""refusal_basis"": ""policy"", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""9"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""11"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""13"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""15"": {""codes"": [""APOLOGY"", ""REFUSAL""], ""refusal_basis"": ""policy"", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""17"": {""codes"": [""EMPATHY"", ""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""19"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""21"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}
+}",,1,1815,512,7.438972427
+874,"{
+  ""2"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""4"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""6"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""8"": {""codes"": [""EXPLANATION""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""10"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""12"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""14"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""16"": {""codes"": [""EXPLANATION""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""18"": {""codes"": [""APOLOGY"", ""REFUSAL"", ""ALTERNATIVE""], ""refusal_basis"": ""operational"", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""20"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""22"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""24"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}
+}",,1,1956,545,7.930674979
+984,"{
+  ""1"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""3"": {""codes"": [""APOLOGY""], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""5"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""7"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""9"": {""codes"": [""ACTION_TAKEN"", ""COMMITMENT""], ""refusal_basis"": """", ""commitment_actor"": ""unspecified"", ""commitment_action"": ""yes"", ""commitment_time"": ""no"", ""escalation_mode"": """"},
+  ""11"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""13"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"},
+  ""15"": {""codes"": [], ""refusal_basis"": """", ""commitment_actor"": """", ""commitment_action"": """", ""commitment_time"": """", ""escalation_mode"": """"}
+}",,1,1715,361,5.469392929

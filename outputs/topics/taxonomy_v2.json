@@ -1,0 +1,80 @@
+{
+  "Price Adjustments and Discounts": {
+    "description": "This topic covers inquiries regarding price discrepancies, requests for retroactive discounts, and the application of promotional codes or exchange offers.",
+    "subtopics": {
+      "Price Discrepancies and Matching": "Inquiries regarding inconsistent pricing across the website, requests for price matching with competitors, and price guarantees on backordered items.",
+      "Promotional and Retroactive Discounts": "Inquiries regarding the application of promotional codes, requests for retroactive discounts on completed orders, and questions about expired or future offers.",
+      "Loyalty and Cashback Rewards": "Inquiries regarding the accumulation, redemption, and eligibility of loyalty points and instant cashback promotions.",
+      "Shipping and Return Fees": "Inquiries regarding eligibility for shipping discounts and disputes or clarifications regarding fees deducted during the return process.",
+      "Exchange and Service Adjustments": "Inquiries regarding the terms of trade-in exchange discounts and requests for goodwill discounts due to service issues or price drops.",
+      "Refund Policy Exceptions": "Requests for full refunds that fall outside of standard policy windows, often requiring supervisor approval."
+    }
+  },
+  "Account Access and Verification": {
+    "description": "This topic focuses on troubleshooting login issues, including password resets, account unlocking, and multi-factor authentication verification.",
+    "subtopics": {
+      "Account Registration and Creation": "Guidance on creating new accounts, including registration restrictions and international number setup.",
+      "Identity Verification": "Procedures for verifying user identities via email, mobile numbers, or manual documentation.",
+      "Password and Access Recovery": "Assistance with resetting passwords, unlocking accounts from failed attempts, and managing verification attempt limits.",
+      "OTP and Verification Troubleshooting": "Troubleshooting issues related to the delivery and receipt of one-time passwords or verification codes.",
+      "Profile Management": "Procedures for updating core account details, including mobile number registration and manual email updates.",
+      "Account Status Changes": "Procedures for deactivating, reactivating, or addressing account suspensions.",
+      "Platform Technical Issues": "Troubleshooting login failures caused by technical glitches on specific platforms like the mobile app or website."
+    }
+  },
+  "Delayed or Missing Shipments": {
+    "description": "This topic includes inquiries about orders that are late, stuck in transit, or marked as delivered but not received by the customer.",
+    "subtopics": {
+      "Shipment Stuck in Transit": "Inquiries regarding packages that have passed their expected delivery date and are currently delayed with the courier.",
+      "Incorrect Delivery Location": "Reports regarding packages marked as delivered but left at the wrong address or location by the courier.",
+      "Failed Delivery & Returns": "Inquiries regarding failed delivery attempts, packages returned to the sender, or items requiring re-shipment due to delivery issues.",
+      "Warehouse & Inventory Delays": "Inquiries about orders delayed due to internal processing issues, out-of-stock items, or third-party supplier stockouts.",
+      "Shipping Requests & Clarifications": "Customer requests for expedited shipping, inquiries about split shipments, or clarifications on shipping fees and tiers.",
+      "Damaged or Missing Returns": "Inquiries regarding damaged packaging upon arrival or delays in processing refunds/exchanges for returned items."
+    }
+  },
+  "Warranty Information and Claims": {
+    "description": "This topic covers requests for warranty details, clarification of coverage terms, and the process for filing claims for malfunctioning products.",
+    "subtopics": {
+      "Claim Submission Process": "Assisting customers with the end-to-end process of initiating, documenting, and tracking warranty claims, including cases with missing documentation.",
+      "Warranty Coverage Details": "Providing information on coverage scope, terms, start dates, policy updates, and potential voidance conditions.",
+      "Warranty Information & Registration": "Guiding customers on how to access, verify, and register products to view or activate warranty benefits.",
+      "Claim Disputes & Denials": "Handling customer inquiries and disputes regarding rejected warranty claims or policy limitations.",
+      "Extended Coverage & Sales": "Assisting customers with purchasing additional warranty plans or addressing discrepancies in warranty terms.",
+      "Product Support & Returns": "Providing technical troubleshooting, repair scheduling, and general return policy information."
+    }
+  },
+  "Defective Product Returns": {
+    "description": "This topic specifically addresses requests to return faulty or non-working items in exchange for a full refund.",
+    "subtopics": {
+      "Hardware and Quality Defects": "Includes reports of non-functional hardware, poor performance/quality, and disputes regarding whether damage was caused by misuse or manufacturing defects.",
+      "Shipping and Delivery Damage": "Covers items received broken or damaged during transit, as well as issues involving courier behavior or pre-shipment quality control flags.",
+      "Refund Processing and Logistics": "Includes inquiries regarding refund delays, specific payment methods like Cash on Delivery, shipping fee reimbursements, return pickup procedures, and shipping speed inquiries.",
+      "Return Policy and Fees": "Covers inquiries regarding restocking fees, inspection fees, out-of-window requests, and restrictions on returning used items.",
+      "Product Mismatch and Fit": "Includes returns due to incorrect items received, sizing/fit issues, compatibility problems, or discrepancies between the product and its online description.",
+      "Non-Defective and Special Returns": "Covers returns for change of mind, promotional items, product recalls, health concerns, and general requests where no specific defect is cited.",
+      "Technical and Administrative Issues": "Includes issues with the website return portal, return cancellations, out-of-stock order returns, and third-party seller redirections."
+    }
+  },
+  "Invoicing and Billing Errors": {
+    "description": "This topic involves requests for missing purchase invoices and corrections for overcharges or incorrect billing details.",
+    "subtopics": {
+      "Missing Invoice Requests": "Requests for copies of purchase invoices that are missing from the customer's account.",
+      "Overcharge and Fee Disputes": "Inquiries regarding incorrect billing totals, unexpected fees, restocking charges, or disputes over return shipping costs.",
+      "Refund Status and Methods": "Inquiries regarding the timeline, processing status, or specific payment methods for pending refunds."
+    }
+  },
+  "Order Status and Logistics": {
+    "description": "This topic covers general order confirmations, tracking updates, and requests to modify shipping addresses or locations.",
+    "subtopics": {
+      "Order Processing and Status": "Inquiries regarding the current stage of an order, including processing, packing, backorders, and restock information.",
+      "Shipping and Delivery Options": "Inquiries regarding delivery eligibility, fulfillment methods like store pickup, shipping costs, and specialized delivery services.",
+      "Shipping Address and Modifications": "Requests to update delivery destinations, modify pickup locations, or coordinate specific shipping requirements.",
+      "Tracking and Courier Support": "Inquiries regarding tracking numbers, courier contact information, and general delivery procedures or safety.",
+      "Returns and Replacements": "Requests for exchanging items, scheduling return pickups, and instructions for store drop-offs or return shipping speeds.",
+      "Order Management and Exceptions": "Requests for order cancellations, expedited shipping, resolving delivery errors, and handling missing items.",
+      "Purchase and Payment Assistance": "Requests for help with the website checkout process, payment method availability, and consolidated shipping.",
+      "Home Pickup Coordination": "Inquiries regarding the scheduling, tracking, and preparation requirements for a courier to collect an item from a customer's residence."
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+ "parsed": [
+  {
+   "label": "Shipping and Delivery",
+   "description": "Issues or inquiries related to the logistics, couriers, and delivery process of an order.",
+   "members": [
+    "Shipping and Delivery"
+   ]
+  },
+  {
+   "label": "Returns and Refunds",
+   "description": "Issues related to returning products, requesting refunds, or managing exchange processes.",
+   "members": [
+    "Returns and Refunds"
+   ]
+  },
+  {
+   "label": "Product Repairs and Warranty",
+   "description": "Issues regarding malfunctioning products, repair requests, and technical service inquiries.",
+   "members": [
+    "Product Repairs and Warranty"
+   ]
+  },
+  {
+   "label": "Account Access and Security",
+   "description": "Issues related to logging into a user account, including verification, password resets, and multi-factor authentication.",
+   "members": [
+    "Account Access and Security"
+   ]
+  },
+  {
+   "label": "Billing and Payments",
+   "description": "Issues related to incorrect charges, invoice discrepancies, and payment processing errors.",
+   "members": [
+    "Billing and Payments"
+   ]
+  },
+  {
+   "label": "Pricing and Discounts",
+   "description": "Issues or inquiries regarding product pricing, price discrepancies, and the application of promotional codes.",
+   "members": [
+    "Pricing and Discounts"
+   ]
+  },
+  {
+   "label": "Product Usage and Assembly",
+   "description": "Inquiries or issues regarding how to use, wear, or set up a purchased product.",
+   "members": [
+    "Product Usage and Assembly"
+   ]
+  },
+  {
+   "label": "Product Availability",
+   "description": "Inquiries regarding stock levels, restock dates, and the ability to pre-order or backorder items.",
+   "members": [
+    "Product Availability"
+   ]
+  },
+  {
+   "label": "Loyalty Program",
+   "description": "Inquiries regarding the accumulation, tracking, and redemption of customer loyalty points.",
+   "members": [
+    "Loyalty Program"
+   ]
+  }
+ ],
+ "attempts": 1,
+ "error": "",
+ "content": "{\"topics\": [\n  {\n    \"label\": \"Shipping and Delivery\",\n    \"description\": \"Issues or inquiries related to the logistics, couriers, and delivery process of an order.\",\n    \"members\": [\n      \"Shipping and Delivery\"\n    ]\n  },\n  {\n    \"label\": \"Returns and Refunds\",\n    \"description\": \"Issues related to returning products, requesting refunds, or managing exchange processes.\",\n    \"members\": [\n      \"Returns and Refunds\"\n    ]\n  },\n  {\n    \"label\": \"Product Repairs and Warranty\",\n    \"description\": \"Issues regarding malfunctioning products, repair requests, and technical service inquiries.\",\n    \"members\": [\n      \"Product Repairs and Warranty\"\n    ]\n  },\n  {\n    \"label\": \"Account Access and Security\",\n    \"description\": \"Issues related to logging into a user account, including verification, password resets, and multi-factor authentication.\",\n    \"members\": [\n      \"Account Access and Security\"\n    ]\n  },\n  {\n    \"label\": \"Billing and Payments\",\n    \"description\": \"Issues related to incorrect charges, invoice discrepancies, and payment processing errors.\",\n    \"members\": [\n      \"Billing and Payments\"\n    ]\n  },\n  {\n    \"label\": \"Pricing and Discounts\",\n    \"description\": \"Issues or inquiries regarding product pricing, price discrepancies, and the application of promotional codes.\",\n    \"members\": [\n      \"Pricing and Discounts\"\n    ]\n  },\n  {\n    \"label\": \"Product Usage and Assembly\",\n    \"description\": \"Inquiries or issues regarding how to use, wear, or set up a purchased product.\",\n    \"members\": [\n      \"Product Usage and Assembly\"\n    ]\n  },\n  {\n    \"label\": \"Product Availability\",\n    \"description\": \"Inquiries regarding stock levels, restock dates, and the ability to pre-order or backorder items.\",\n    \"members\": [\n      \"Product Availability\"\n    ]\n  },\n  {\n    \"label\": \"Loyalty Program\",\n    \"description\": \"Inquiries regarding the accumulation, tracking, and redemption of customer loyalty points.\",\n    \"members\": [\n      \"Loyalty Program\"\n    ]\n  }\n]}",
+ "prompt_tokens": 457,
+ "output_tokens": 505,
+ "total_s": 10.093606516
+}

@@ -1,0 +1,79 @@
+{
+  "Order Management": {
+    "description": "Issues related to modifying, tracking, or managing existing customer orders.",
+    "subtopics": {
+      "Shipment Tracking and Delays": "Inquiries regarding the current status, delivery progress, delays (including inventory issues), and tracking of packages.",
+      "Returns and Replacements": "Inquiries regarding the process of returning items, receiving replacements for defective goods, and managing return logistics.",
+      "Order Modifications and Cancellations": "Requests to change order details such as addresses, add items, cancel existing orders, or manage shipping preferences.",
+      "Billing and Order Documentation": "Inquiries regarding invoices, pricing discrepancies, refund requests for charges, and promotional discounts.",
+      "Fulfillment and Pickup Logistics": "Inquiries regarding courier coordination, store pickups (BOPIS), and split shipment details.",
+      "Technical Support and Account Guidance": "Troubleshooting for website functionality, order verification issues, and general guidance on purchasing or subscriptions."
+    }
+  },
+  "Account and Registration": {
+    "description": "Inquiries regarding user account requirements, registration processes, and guest checkout options.",
+    "subtopics": {
+      "Account Verification & Security": "Assistance with verifying mobile numbers, email addresses, and identity, including handling verification code errors and international registration requirements.",
+      "Password & Login Management": "Assistance with resetting forgotten passwords, resolving technical login errors, and linking various authentication methods to an account.",
+      "Profile & Contact Updates": "Assistance with updating account details such as email addresses, mobile numbers, and managing multiple delivery addresses.",
+      "Account Lifecycle & Status": "Assistance with the processes for creating new accounts, reactivating suspended accounts, or voluntarily deactivating existing ones.",
+      "Registration Requirements": "Assistance with understanding account creation requirements, guest checkout options, and restrictions on corporate email addresses."
+    }
+  },
+  "Billing and Payments": {
+    "description": "Issues regarding incorrect charges, payment processing, or refund requests.",
+    "subtopics": {
+      "Refund Status and Delays": "Inquiries regarding the status of delayed refunds, missing reimbursements, or specific requests for refunds on defective or non-returnable items.",
+      "Billing Discrepancies and Adjustments": "Issues involving incorrect charges, overcharges, missing invoices, or requests for price adjustments and fee waivers.",
+      "Shipping Fee Inquiries": "Questions regarding shipping costs, eligibility for free delivery, and reimbursements for return shipping fees.",
+      "Payment Methods and Processing": "Inquiries about available payment types, alternative options, and technical issues encountered during the payment process.",
+      "Return and Exchange Procedures": "General inquiries regarding the instructions, timelines, and processes for initiating returns or exchanges."
+    }
+  },
+  "Product Information": {
+    "description": "Questions regarding product availability, specifications, general information, and usage instructions.",
+    "subtopics": {
+      "Stock and Availability": "Inquiries regarding product out-of-stock status, restocking dates, and regional availability.",
+      "Shipping and Delivery": "Inquiries regarding shipping costs, delivery timelines, and restrictions on international or regional shipping.",
+      "Product Specifications and Components": "Inquiries regarding product features, included accessories, compatibility, and setup or assembly instructions.",
+      "Pricing and Promotions": "Inquiries regarding price differences between versions, active discounts, and promotional terms.",
+      "Orders and Returns": "Inquiries regarding the checkout process, return policies, warranty information, and exchange programs."
+    }
+  },
+  "Product Support and Repairs": {
+    "description": "Issues regarding malfunctioning products, maintenance requests, repairs, and installation assistance.",
+    "subtopics": {
+      "Exchanges and Refunds": "Assisting customers with returning defective items, arranging replacement shipments, and processing monetary refunds.",
+      "Warranty and Protection Plans": "Addressing inquiries regarding standard warranty coverage, eligibility, limitations, and the sale or enrollment of extended protection plans.",
+      "Assembly and Installation": "Providing step-by-step guidance for product setup, assembly instructions, and coordinating paid professional installation services.",
+      "Technical Support and Repairs": "Providing troubleshooting for product malfunctions, escalating complex issues to technical teams, and offering quotes for out-of-warranty repairs."
+    }
+  },
+  "Damaged Goods": {
+    "description": "Issues regarding products received in a damaged, broken, or unusable condition.",
+    "subtopics": {
+      "Packaging and Transit Damage": "Issues where products are damaged, wet, or torn due to insufficient protective materials or rough handling by couriers during transit.",
+      "Tampered Packages": "Issues where the external shipping container shows signs of unauthorized access or interference during transit.",
+      "Defective and Damaged Items": "Issues where products arrive with structural damage (dents, tears) or functional failures.",
+      "Refund and Fee Disputes": "Issues where customers request reimbursement for original delivery costs or return shipping fees due to receiving a faulty product.",
+      "Replacement and Return Logistics": "Issues regarding the coordination of replacements, return pickups, and specific shipping instructions for damaged goods.",
+      "Return Portal and Repair Issues": "Issues involving technical glitches with the online return portal or denials of repair services."
+    }
+  },
+  "Warranty and Guarantees": {
+    "description": "Inquiries regarding product warranties, coverage terms, and protection policies.",
+    "subtopics": {
+      "Registration and Coverage Details": "Inquiries regarding product registration, warranty duration, specific coverage items, and the impact of professional installation on warranty validity.",
+      "Warranty Documentation and Policies": "Inquiries regarding discrepancies in warranty documentation, policy updates, and how those changes affect previous purchases.",
+      "Claim and Return Procedures": "Inquiries regarding the logistics and steps for initiating warranty repairs, replacements, or standard product returns.",
+      "Extended Warranty Services": "Inquiries regarding the options, costs, and enrollment procedures for purchasing additional coverage beyond the standard warranty."
+    }
+  },
+  "Rewards and Loyalty": {
+    "description": "Issues regarding the redemption of loyalty points, rewards, or promotional credits.",
+    "subtopics": {
+      "Program Information and Education": "Includes inquiries regarding how to earn points, checking current balances, and general information on how the loyalty and promotional systems work.",
+      "Redemption Issues and Errors": "Includes technical glitches, inventory limitations, and issues with expired codes that prevent a customer from successfully using their rewards."
+    }
+  }
+}

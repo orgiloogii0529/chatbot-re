@@ -1,0 +1,35 @@
+{
+ "parsed": [
+  {
+   "label": "Missing Invoice Requests",
+   "description": "Requests for copies of purchase invoices that are missing from the customer's account.",
+   "members": [
+    "Missing Invoice Requests"
+   ]
+  },
+  {
+   "label": "Overcharge and Fee Disputes",
+   "description": "Inquiries regarding incorrect billing totals, unexpected fees, restocking charges, or disputes over return shipping costs.",
+   "members": [
+    "Overcharge Corrections",
+    "Clarification of Unexpected Charges",
+    "Restocking Fee Inquiries",
+    "Return Shipping Fee Disputes"
+   ]
+  },
+  {
+   "label": "Refund Status and Methods",
+   "description": "Inquiries regarding the timeline, processing status, or specific payment methods for pending refunds.",
+   "members": [
+    "Refund Status Inquiries",
+    "Refund Method Inquiries"
+   ]
+  }
+ ],
+ "attempts": 1,
+ "error": "",
+ "content": "{\"topics\": [\n  {\n    \"label\": \"Missing Invoice Requests\",\n    \"description\": \"Requests for copies of purchase invoices that are missing from the customer's account.\",\n    \"members\": [\n      \"Missing Invoice Requests\"\n    ]\n  },\n  {\n    \"label\": \"Overcharge and Fee Disputes\",\n    \"description\": \"Inquiries regarding incorrect billing totals, unexpected fees, restocking charges, or disputes over return shipping costs.\",\n    \"members\": [\n      \"Overcharge Corrections\",\n      \"Clarification of Unexpected Charges\",\n      \"Restocking Fee Inquiries\",\n      \"Return Shipping Fee Disputes\"\n    ]\n  },\n  {\n    \"label\": \"Refund Status and Methods\",\n    \"description\": \"Inquiries regarding the timeline, processing status, or specific payment methods for pending refunds.\",\n    \"members\": [\n      \"Refund Status Inquiries\",\n      \"Refund Method Inquiries\"\n    ]\n  }\n]}",
+ "prompt_tokens": 475,
+ "output_tokens": 213,
+ "total_s": 3.130065967
+}

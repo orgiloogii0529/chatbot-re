@@ -1,0 +1,80 @@
+{
+ "parsed": [
+  {
+   "label": "Order Processing and Status",
+   "description": "Inquiries regarding the current stage of an order, including processing, packing, backorders, and restock information.",
+   "members": [
+    "Order Processing Status",
+    "Backorder and Restock Inquiries"
+   ]
+  },
+  {
+   "label": "Shipping and Delivery Options",
+   "description": "Inquiries regarding delivery eligibility, fulfillment methods like store pickup, shipping costs, and specialized delivery services.",
+   "members": [
+    "Delivery Availability and Fulfillment Options",
+    "Shipping Cost Inquiries",
+    "Specialized Delivery Services"
+   ]
+  },
+  {
+   "label": "Shipping Address and Modifications",
+   "description": "Requests to update delivery destinations, modify pickup locations, or coordinate specific shipping requirements.",
+   "members": [
+    "Shipping Address and Pickup Modification",
+    "Customer-Initiated Shipping Requirements"
+   ]
+  },
+  {
+   "label": "Tracking and Courier Support",
+   "description": "Inquiries regarding tracking numbers, courier contact information, and general delivery procedures or safety.",
+   "members": [
+    "Tracking Information Issues",
+    "Courier Contact Information",
+    "Delivery Process and Safety Inquiries"
+   ]
+  },
+  {
+   "label": "Returns and Replacements",
+   "description": "Requests for exchanging items, scheduling return pickups, and instructions for store drop-offs or return shipping speeds.",
+   "members": [
+    "Order Replacement and Returns",
+    "Return Pickup Scheduling",
+    "Return Shipping Speed Inquiries",
+    "Store Drop-off Instructions"
+   ]
+  },
+  {
+   "label": "Order Management and Exceptions",
+   "description": "Requests for order cancellations, expedited shipping, resolving delivery errors, and handling missing items.",
+   "members": [
+    "Order Cancellation Requests",
+    "Shipping Expedite Requests",
+    "Delivery Error Resolution",
+    "Missing Item Fulfillment"
+   ]
+  },
+  {
+   "label": "Purchase and Payment Assistance",
+   "description": "Requests for help with the website checkout process, payment method availability, and consolidated shipping.",
+   "members": [
+    "Order Placement Assistance",
+    "Payment Method Availability",
+    "Combined Shipping Inquiries"
+   ]
+  },
+  {
+   "label": "Home Pickup Coordination",
+   "description": "Inquiries regarding the scheduling, tracking, and preparation requirements for a courier to collect an item from a customer's residence.",
+   "members": [
+    "Home Pickup Coordination"
+   ]
+  }
+ ],
+ "attempts": 2,
+ "error": "",
+ "content": "{\"topics\": [\n  {\n    \"label\": \"Order Processing and Status\",\n    \"description\": \"Inquiries regarding the current stage of an order, including processing, packing, backorders, and restock information.\",\n    \"members\": [\n      \"Order Processing Status\",\n      \"Backorder and Restock Inquiries\"\n    ]\n  },\n  {\n    \"label\": \"Shipping and Delivery Options\",\n    \"description\": \"Inquiries regarding delivery eligibility, fulfillment methods like store pickup, shipping costs, and specialized delivery services.\",\n    \"members\": [\n      \"Delivery Availability and Fulfillment Options\",\n      \"Shipping Cost Inquiries\",\n      \"Specialized Delivery Services\"\n    ]\n  },\n  {\n    \"label\": \"Shipping Address and Modifications\",\n    \"description\": \"Requests to update delivery destinations, modify pickup locations, or coordinate specific shipping requirements.\",\n    \"members\": [\n      \"Shipping Address and Pickup Modification\",\n      \"Customer-Initiated Shipping Requirements\"\n    ]\n  },\n  {\n    \"label\": \"Tracking and Courier Support\",\n    \"description\": \"Inquiries regarding tracking numbers, courier contact information, and general delivery procedures or safety.\",\n    \"members\": [\n      \"Tracking Information Issues\",\n      \"Courier Contact Information\",\n      \"Delivery Process and Safety Inquiries\"\n    ]\n  },\n  {\n    \"label\": \"Returns and Replacements\",\n    \"description\": \"Requests for exchanging items, scheduling return pickups, and instructions for store drop-offs or return shipping speeds.\",\n    \"members\": [\n      \"Order Replacement and Returns\",\n      \"Return Pickup Scheduling\",\n      \"Return Shipping Speed Inquiries\",\n      \"Store Drop-off Instructions\"\n    ]\n  },\n  {\n    \"label\": \"Order Management and Exceptions\",\n    \"description\": \"Requests for order cancellations, expedited shipping, resolving delivery errors, and handling missing items.\",\n    \"members\": [\n      \"Order Cancellation Requests\",\n      \"Shipping Expedite Requests\",\n      \"Delivery Error Resolution\",\n      \"Missing Item Fulfillment\"\n    ]\n  },\n  {\n    \"label\": \"Purchase and Payment Assistance\",\n    \"description\": \"Requests for help with the website checkout process, payment method availability, and consolidated shipping.\",\n    \"members\": [\n      \"Order Placement Assistance\",\n      \"Payment Method Availability\",\n      \"Combined Shipping Inquiries\"\n    ]\n  },\n  {\n    \"label\": \"Home Pickup Coordination\",\n    \"description\": \"Inquiries regarding the scheduling, tracking, and preparation requirements for a courier to collect an item from a customer's residence.\",\n    \"members\": [\n      \"Home Pickup Coordination\"\n    ]\n  }\n]}",
+ "prompt_tokens": 1508,
+ "output_tokens": 595,
+ "total_s": 16.10718752
+}

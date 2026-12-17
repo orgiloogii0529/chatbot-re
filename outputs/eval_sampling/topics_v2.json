@@ -1,0 +1,114 @@
+[
+  {
+    "cluster": 0,
+    "label": "Price Adjustments and Discounts",
+    "description": "This topic covers inquiries regarding price discrepancies, requests for retroactive discounts, and the application of promotional codes or exchange offers.",
+    "cluster_name": "Pricing, discounts & loyalty",
+    "prototypes": [
+      574,
+      216,
+      190,
+      901,
+      858,
+      825,
+      617,
+      710
+    ]
+  },
+  {
+    "cluster": 1,
+    "label": "Account Access and Verification",
+    "description": "This topic focuses on troubleshooting login issues, including password resets, account unlocking, and multi-factor authentication verification.",
+    "cluster_name": "Account access & verification",
+    "prototypes": [
+      62,
+      792,
+      615,
+      360,
+      384,
+      855,
+      612,
+      859
+    ]
+  },
+  {
+    "cluster": 2,
+    "label": "Delayed or Missing Shipments",
+    "description": "This topic includes inquiries about orders that are late, stuck in transit, or marked as delivered but not received by the customer.",
+    "cluster_name": "Delivery delays",
+    "prototypes": [
+      529,
+      714,
+      854,
+      971,
+      535,
+      89,
+      65,
+      120
+    ]
+  },
+  {
+    "cluster": 3,
+    "label": "Warranty Information and Claims",
+    "description": "This topic covers requests for warranty details, clarification of coverage terms, and the process for filing claims for malfunctioning products.",
+    "cluster_name": "Warranty",
+    "prototypes": [
+      313,
+      693,
+      974,
+      178,
+      970,
+      421,
+      325,
+      96
+    ]
+  },
+  {
+    "cluster": 4,
+    "label": "Defective Product Returns",
+    "description": "This topic specifically addresses requests to return faulty or non-working items in exchange for a full refund.",
+    "cluster_name": "Returns & refunds",
+    "prototypes": [
+      815,
+      826,
+      745,
+      414,
+      371,
+      747,
+      168,
+      817
+    ]
+  },
+  {
+    "cluster": 5,
+    "label": "Invoicing and Billing Errors",
+    "description": "This topic involves requests for missing purchase invoices and corrections for overcharges or incorrect billing details.",
+    "cluster_name": "Invoices & charges",
+    "prototypes": [
+      138,
+      947,
+      86,
+      793,
+      218,
+      566,
+      127,
+      683
+    ]
+  },
+  {
+    "cluster": 6,
+    "label": "Order Status and Logistics",
+    "description": "This topic covers general order confirmations, tracking updates, and requests to modify shipping addresses or locations.",
+    "cluster_name": "Order status & shipping",
+    "prototypes": [
+      455,
+      471,
+      481,
+      285,
+      806,
+      354,
+      137,
+      625
+    ]
+  }
+]

@@ -1,0 +1,51 @@
+{
+ "parsed": [
+  {
+   "label": "Stock and Availability",
+   "description": "Inquiries regarding product out-of-stock status, restocking dates, and regional availability.",
+   "members": [
+    "Stock Availability and Restocking"
+   ]
+  },
+  {
+   "label": "Shipping and Delivery",
+   "description": "Inquiries regarding shipping costs, delivery timelines, and restrictions on international or regional shipping.",
+   "members": [
+    "Shipping and Delivery Costs",
+    "International Shipping Restrictions",
+    "Regional Delivery Limitations"
+   ]
+  },
+  {
+   "label": "Product Specifications and Components",
+   "description": "Inquiries regarding product features, included accessories, compatibility, and setup or assembly instructions.",
+   "members": [
+    "Product Components and Accessories",
+    "Product Setup and Assembly"
+   ]
+  },
+  {
+   "label": "Pricing and Promotions",
+   "description": "Inquiries regarding price differences between versions, active discounts, and promotional terms.",
+   "members": [
+    "Pricing Discrepancies",
+    "Promotional Offers and Discounts"
+   ]
+  },
+  {
+   "label": "Orders and Returns",
+   "description": "Inquiries regarding the checkout process, return policies, warranty information, and exchange programs.",
+   "members": [
+    "Order Placement Process",
+    "Product Exchange Programs",
+    "Return and Warranty Policies"
+   ]
+  }
+ ],
+ "attempts": 1,
+ "error": "",
+ "content": "{\"topics\": [\n  {\n    \"label\": \"Stock and Availability\",\n    \"description\": \"Inquiries regarding product out-of-stock status, restocking dates, and regional availability.\",\n    \"members\": [\n      \"Stock Availability and Restocking\"\n    ]\n  },\n  {\n    \"label\": \"Shipping and Delivery\",\n    \"description\": \"Inquiries regarding shipping costs, delivery timelines, and restrictions on international or regional shipping.\",\n    \"members\": [\n      \"Shipping and Delivery Costs\",\n      \"International Shipping Restrictions\",\n      \"Regional Delivery Limitations\"\n    ]\n  },\n  {\n    \"label\": \"Product Specifications and Components\",\n    \"description\": \"Inquiries regarding product features, included accessories, compatibility, and setup or assembly instructions.\",\n    \"members\": [\n      \"Product Components and Accessories\",\n      \"Product Setup and Assembly\"\n    ]\n  },\n  {\n    \"label\": \"Pricing and Promotions\",\n    \"description\": \"Inquiries regarding price differences between versions, active discounts, and promotional terms.\",\n    \"members\": [\n      \"Pricing Discrepancies\",\n      \"Promotional Offers and Discounts\"\n    ]\n  },\n  {\n    \"label\": \"Orders and Returns\",\n    \"description\": \"Inquiries regarding the checkout process, return policies, warranty information, and exchange programs.\",\n    \"members\": [\n      \"Order Placement Process\",\n      \"Product Exchange Programs\",\n      \"Return and Warranty Policies\"\n    ]\n  }\n]}",
+ "prompt_tokens": 585,
+ "output_tokens": 334,
+ "total_s": 4.78345685
+}

@@ -1,0 +1,6 @@
+field,n,exact_pct,within1_pct,kappa_quadratic
+message_agent,102.0,100.0,100.0,
+message_customer,80.0,93.8,100.0,0.95
+customer_overall,10.0,90.0,100.0,0.951
+agent_overall,10.0,100.0,100.0,
+customer_trajectory,10.0,90.0,,
