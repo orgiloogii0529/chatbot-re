@@ -108,8 +108,12 @@ def _per_second(count, seconds):
     return count / seconds if seconds > 0 else 0.0
 
 
-def chat(tag, messages, schema=None, options=None, think=None, keep_alive=None):
+def chat(tag, messages, schema=None, options=None, think=None, keep_alive=None, top_logprobs=None):
     payload = {"model": tag, "messages": messages, "stream": False}
+    # top_logprobs: гаралтын токен бүрийн хамгийн магадлалтай k хувилбар (sampler-ийн penalty-аас өмнөх)
+    if top_logprobs:
+        payload["logprobs"] = True
+        payload["top_logprobs"] = top_logprobs
     if schema is not None:
         payload["format"] = schema
     if options is not None:
@@ -141,6 +145,7 @@ def chat(tag, messages, schema=None, options=None, think=None, keep_alive=None):
         "total_s": data.get("total_duration", 0) / 1e9,
         "prompt_tps": _per_second(prompt_tokens, prompt_s),
         "gen_tps": _per_second(output_tokens, gen_s),
+        "logprobs": data.get("logprobs"),
     }
 
 
