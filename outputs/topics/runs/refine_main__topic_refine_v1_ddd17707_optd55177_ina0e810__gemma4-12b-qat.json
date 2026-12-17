@@ -1,0 +1,75 @@
+{
+ "parsed": [
+  {
+   "label": "Order Management",
+   "description": "Issues related to modifying, tracking, or managing existing customer orders.",
+   "members": [
+    "Order Management"
+   ]
+  },
+  {
+   "label": "Account and Registration",
+   "description": "Inquiries regarding user account requirements, registration processes, and guest checkout options.",
+   "members": [
+    "Account and Registration"
+   ]
+  },
+  {
+   "label": "Billing and Payments",
+   "description": "Issues regarding incorrect charges, payment processing, or refund requests.",
+   "members": [
+    "Billing and Payments"
+   ]
+  },
+  {
+   "label": "Product Information",
+   "description": "Questions regarding product availability, specifications, general information, and usage instructions.",
+   "members": [
+    "Product Inquiries",
+    "Product Usage"
+   ]
+  },
+  {
+   "label": "Product Support and Repairs",
+   "description": "Issues regarding malfunctioning products, maintenance requests, repairs, and installation assistance.",
+   "members": [
+    "Product Repairs",
+    "Product Installation"
+   ]
+  },
+  {
+   "label": "Damaged Goods",
+   "description": "Issues regarding products received in a damaged, broken, or unusable condition.",
+   "members": [
+    "Damaged Goods"
+   ]
+  },
+  {
+   "label": "Warranty and Guarantees",
+   "description": "Inquiries regarding product warranties, coverage terms, and protection policies.",
+   "members": [
+    "Warranty and Guarantees"
+   ]
+  },
+  {
+   "label": "Rewards and Loyalty",
+   "description": "Issues regarding the redemption of loyalty points, rewards, or promotional credits.",
+   "members": [
+    "Rewards and Loyalty"
+   ]
+  },
+  {
+   "label": "Website Technical Issues",
+   "description": "Problems related to website functionality, navigation, or technical glitches on the online platform.",
+   "members": [
+    "Website Technical Issues"
+   ]
+  }
+ ],
+ "attempts": 1,
+ "error": "",
+ "content": "{\n  \"topics\": [\n    {\n      \"label\": \"Order Management\",\n      \"description\": \"Issues related to modifying, tracking, or managing existing customer orders.\",\n      \"members\": [\n        \"Order Management\"\n      ]\n    },\n    {\n      \"label\": \"Account and Registration\",\n      \"description\": \"Inquiries regarding user account requirements, registration processes, and guest checkout options.\",\n      \"members\": [\n        \"Account and Registration\"\n      ]\n    },\n    {\n      \"label\": \"Billing and Payments\",\n      \"description\": \"Issues regarding incorrect charges, payment processing, or refund requests.\",\n      \"members\": [\n        \"Billing and Payments\"\n      ]\n    },\n    {\n      \"label\": \"Product Information\",\n      \"description\": \"Questions regarding product availability, specifications, general information, and usage instructions.\",\n      \"members\": [\n        \"Product Inquiries\",\n        \"Product Usage\"\n      ]\n    },\n    {\n      \"label\": \"Product Support and Repairs\",\n      \"description\": \"Issues regarding malfunctioning products, maintenance requests, repairs, and installation assistance.\",\n      \"members\": [\n        \"Product Repairs\",\n        \"Product Installation\"\n      ]\n    },\n    {\n      \"label\": \"Damaged Goods\",\n      \"description\": \"Issues regarding products received in a damaged, broken, or unusable condition.\",\n      \"members\": [\n        \"Damaged Goods\"\n      ]\n    },\n    {\n      \"label\": \"Warranty and Guarantees\",\n      \"description\": \"Inquiries regarding product warranties, coverage terms, and protection policies.\",\n      \"members\": [\n        \"Warranty and Guarantees\"\n      ]\n    },\n    {\n      \"label\": \"Rewards and Loyalty\",\n      \"description\": \"Issues regarding the redemption of loyalty points, rewards, or promotional credits.\",\n      \"members\": [\n        \"Rewards and Loyalty\"\n      ]\n    },\n    {\n      \"label\": \"Website Technical Issues\",\n      \"description\": \"Problems related to website functionality, navigation, or technical glitches on the online platform.\",\n      \"members\": [\n        \"Website Technical Issues\"\n      ]\n    }\n  ]\n}",
+ "prompt_tokens": 470,
+ "output_tokens": 493,
+ "total_s": 9.903222978
+}

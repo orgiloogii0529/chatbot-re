@@ -1,0 +1,251 @@
+model,conversation_id,run,prompt_tokens,output_tokens,prompt_tps,gen_tps,total_s,content,error,json_ok,schema_ok,customer_sentiment,main_issue,issue_resolved
+qwen3.5-9b,837,1,564,42,3787.3191957990307,100.64050492779043,0.583918188,"{
+  ""customer_sentiment"": ""mixed"",
+  ""main_issue"": ""Customer could not receive OTP for verification and purchase completion."",
+  ""issue_resolved"": ""yes""
+}",,True,True,mixed,Customer could not receive OTP for verification and purchase completion.,yes
+qwen3.5-9b,975,1,503,45,4036.011169239657,99.73669512487035,0.594640641,"{
+  ""customer_sentiment"": ""mixed"",
+  ""main_issue"": ""Customer received a faulty air conditioner needing urgent replacement due to hot weather."",
+  ""issue_resolved"": ""yes""
+}",,True,True,mixed,Customer received a faulty air conditioner needing urgent replacement due to hot weather.,yes
+qwen3.5-9b,97,1,419,46,3842.7322835367813,100.63047178190314,0.584208566,"{
+  ""customer_sentiment"": ""positive"",
+  ""main_issue"": ""Customer asked if professional installation affects the watch warranty and how to schedule it."",
+  ""issue_resolved"": ""yes""
+}",,True,True,positive,Customer asked if professional installation affects the watch warranty and how to schedule it.,yes
+qwen3.5-9b,591,1,525,44,3951.6171522765076,100.32262845286546,0.589122664,"{
+  ""customer_sentiment"": ""mixed"",
+  ""main_issue"": ""Customer received a faulty electric kettle and requested a return and replacement."",
+  ""issue_resolved"": ""yes""
+}",,True,True,mixed,Customer received a faulty electric kettle and requested a return and replacement.,yes
+qwen3.5-9b,454,1,346,47,3422.7603672048117,100.44731111096863,0.587001611,"{
+  ""customer_sentiment"": ""positive"",
+  ""main_issue"": ""Customer asked if an account is required to purchase an inverter on the website."",
+  ""issue_resolved"": ""yes""
+}",,True,True,positive,Customer asked if an account is required to purchase an inverter on the website.,yes
+qwen3.5-9b,268,1,535,44,4018.356754970369,99.15135454270944,0.593784479,"{
+  ""customer_sentiment"": ""positive"",
+  ""main_issue"": ""Customer needs assistance with the order placement process for a washing machine."",
+  ""issue_resolved"": ""yes""
+}",,True,True,positive,Customer needs assistance with the order placement process for a washing machine.,yes
+qwen3.5-9b,292,1,836,43,4231.154659837434,99.7425251096008,0.648308756,"{
+  ""customer_sentiment"": ""mixed"",
+  ""main_issue"": ""Defective DSLR camera return shipping costs and exchange process."",
+  ""issue_resolved"": ""yes""
+}",,True,True,mixed,Defective DSLR camera return shipping costs and exchange process.,yes
+qwen3.5-9b,159,1,348,45,3667.8682097008787,99.9520230289461,0.564413285,"{
+  ""customer_sentiment"": ""positive"",
+  ""main_issue"": ""Customer requested an update on the shipping status of their hand blender order."",
+  ""issue_resolved"": ""yes""
+}",,True,True,positive,Customer requested an update on the shipping status of their hand blender order.,yes
+qwen3.5-9b,672,1,428,47,3892.607683352736,99.54189548948139,0.59916159,"{
+  ""customer_sentiment"": ""positive"",
+  ""main_issue"": ""Customer needed to sign up using an international phone number and wanted order tracking guidance."",
+  ""issue_resolved"": ""yes""
+}",,True,True,positive,Customer needed to sign up using an international phone number and wanted order tracking guidance.,yes
+qwen3.5-9b,576,1,498,46,4126.821021926844,100.11142837244934,0.597126683,"{
+  ""customer_sentiment"": ""positive"",
+  ""main_issue"": ""Customer needs guidance on how to schedule a pickup for their computer monitor order."",
+  ""issue_resolved"": ""yes""
+}",,True,True,positive,Customer needs guidance on how to schedule a pickup for their computer monitor order.,yes
+qwen3.5-9b,71,1,543,45,3713.2521387101406,100.60002324978315,0.611528654,"{
+  ""customer_sentiment"": ""mixed"",
+  ""main_issue"": ""Customer could not receive invoice emails for previous orders due to server issues."",
+  ""issue_resolved"": ""yes""
+}",,True,True,mixed,Customer could not receive invoice emails for previous orders due to server issues.,yes
+qwen3.5-9b,212,1,755,46,4274.375261840868,99.9137700723506,0.65609389,"{
+  ""customer_sentiment"": ""positive"",
+  ""main_issue"": ""Customer wanted to buy jeans that were out of stock and needed an alternative."",
+  ""issue_resolved"": ""yes""
+}",,True,True,positive,Customer wanted to buy jeans that were out of stock and needed an alternative.,yes
+qwen3.5-9b,77,1,912,44,4385.986005242023,100.17371032039651,0.668204958,"{
+  ""customer_sentiment"": ""mixed"",
+  ""main_issue"": ""Customer needed to change the pickup address for their computer monitor order."",
+  ""issue_resolved"": ""yes""
+}",,True,True,mixed,Customer needed to change the pickup address for their computer monitor order.,yes
+qwen3.5-9b,980,1,534,43,3984.539390231163,100.35005834305719,0.583454215,"{
+  ""customer_sentiment"": ""positive"",
+  ""main_issue"": ""Customer wants to return a defective toy and receive a refund."",
+  ""issue_resolved"": ""yes""
+}",,True,True,positive,Customer wants to return a defective toy and receive a refund.,yes
+qwen3.5-9b,217,1,458,44,3717.411772345054,100.44469606348105,0.57892764,"{
+  ""customer_sentiment"": ""positive"",
+  ""main_issue"": ""Customer needs information on redeeming loyalty points and their expiration policy."",
+  ""issue_resolved"": ""yes""
+}",,True,True,positive,Customer needs information on redeeming loyalty points and their expiration policy.,yes
+qwen3.5-9b,638,1,824,49,4255.934549511394,99.78515644887028,0.702478347,"{
+  ""customer_sentiment"": ""mixed"",
+  ""main_issue"": ""Customer wants to return a used backpack for a refund but is denied due to company policy."",
+  ""issue_resolved"": ""yes""
+}",,True,True,mixed,Customer wants to return a used backpack for a refund but is denied due to company policy.,yes
+qwen3.5-9b,483,1,522,43,3926.52434896421,100.1807913816562,0.581528586,"{
+  ""customer_sentiment"": ""mixed"",
+  ""main_issue"": ""Customer received a damaged speaker and requested a return and replacement."",
+  ""issue_resolved"": ""yes""
+}",,True,True,mixed,Customer received a damaged speaker and requested a return and replacement.,yes
+qwen3.5-9b,427,1,528,45,3968.7013777707625,100.63354406742896,0.598651533,"{
+  ""customer_sentiment"": ""mixed"",
+  ""main_issue"": ""Customer needed an invoice urgently for reimbursement but couldn't find it initially."",
+  ""issue_resolved"": ""yes""
+}",,True,True,mixed,Customer needed an invoice urgently for reimbursement but couldn't find it initially.,yes
+qwen3.5-9b,556,1,628,41,4125.74319219525,100.85257321650833,0.576788571,"{
+  ""customer_sentiment"": ""positive"",
+  ""main_issue"": ""Printer malfunction requiring return and refund after failed troubleshooting."",
+  ""issue_resolved"": ""yes""
+}",,True,True,positive,Printer malfunction requiring return and refund after failed troubleshooting.,yes
+qwen3.5-9b,413,1,1366,53,4565.599577531635,99.59354558659658,0.852230937,"{
+  ""customer_sentiment"": ""mixed"",
+  ""main_issue"": ""Customer wants an immediate refund for a defective tablet but was initially told it would take 5-7 days."",
+  ""issue_resolved"": ""yes""
+}",,True,True,mixed,Customer wants an immediate refund for a defective tablet but was initially told it would take 5-7 days.,yes
+qwen3.5-9b,837,2,564,42,19682.42889548072,100.66076602842948,0.478722192,"{
+  ""customer_sentiment"": ""mixed"",
+  ""main_issue"": ""Customer could not receive OTP for verification and purchase completion."",
+  ""issue_resolved"": ""yes""
+}",,True,True,mixed,Customer could not receive OTP for verification and purchase completion.,yes
+qwen3.5-9b,975,2,503,45,17843.20681092586,99.89322524146412,0.502688468,"{
+  ""customer_sentiment"": ""mixed"",
+  ""main_issue"": ""Customer received a faulty air conditioner needing urgent replacement due to hot weather."",
+  ""issue_resolved"": ""yes""
+}",,True,True,mixed,Customer received a faulty air conditioner needing urgent replacement due to hot weather.,yes
+qwen3.5-9b,97,2,419,46,14827.134718142894,100.77553345309556,0.510287593,"{
+  ""customer_sentiment"": ""positive"",
+  ""main_issue"": ""Customer asked if professional installation affects the watch warranty and how to schedule it."",
+  ""issue_resolved"": ""yes""
+}",,True,True,positive,Customer asked if professional installation affects the watch warranty and how to schedule it.,yes
+qwen3.5-9b,591,2,525,44,18476.156959352455,100.75474463251997,0.489934777,"{
+  ""customer_sentiment"": ""mixed"",
+  ""main_issue"": ""Customer received a faulty electric kettle and requested a return and replacement."",
+  ""issue_resolved"": ""yes""
+}",,True,True,mixed,Customer received a faulty electric kettle and requested a return and replacement.,yes
+qwen3.5-9b,454,2,346,47,12005.551700208189,100.65209709715069,0.52183323,"{
+  ""customer_sentiment"": ""positive"",
+  ""main_issue"": ""Customer asked if an account is required to purchase an inverter on the website."",
+  ""issue_resolved"": ""yes""
+}",,True,True,positive,Customer asked if an account is required to purchase an inverter on the website.,yes
+gemma4-12b-qat,837,1,570,44,2516.167479638908,76.86045983516925,0.837224199,"{
+  ""customer_sentiment"": ""mixed"",
+  ""main_issue"": ""Customer not receiving OTP or verification codes to complete a purchase."",
+  ""issue_resolved"": ""yes""
+}",,True,True,mixed,Customer not receiving OTP or verification codes to complete a purchase.,yes
+gemma4-12b-qat,975,1,514,43,2666.1963648435553,76.66195997889122,0.799150388,"{
+  ""customer_sentiment"": ""mixed"",
+  ""main_issue"": ""Received a faulty air conditioner and requested an urgent replacement."",
+  ""issue_resolved"": ""yes""
+}",,True,True,mixed,Received a faulty air conditioner and requested an urgent replacement.,yes
+gemma4-12b-qat,97,1,431,45,2662.466024215468,77.6394836456741,0.782775908,"{
+  ""customer_sentiment"": ""positive"",
+  ""main_issue"": ""Inquiry regarding warranty impact and installation process for a new wristwatch."",
+  ""issue_resolved"": ""yes""
+}",,True,True,positive,Inquiry regarding warranty impact and installation process for a new wristwatch.,yes
+gemma4-12b-qat,591,1,541,42,2745.5100000507487,76.64849002474651,0.782008688,"{
+  ""customer_sentiment"": ""mixed"",
+  ""main_issue"": ""Received a faulty electric kettle and requested a replacement."",
+  ""issue_resolved"": ""yes""
+}",,True,True,mixed,Received a faulty electric kettle and requested a replacement.,yes
+gemma4-12b-qat,454,1,354,46,2376.110025976118,77.93281513658573,0.781745054,"{
+  ""customer_sentiment"": ""positive"",
+  ""main_issue"": ""Customer needs to know if an account is required to purchase an inverter."",
+  ""issue_resolved"": ""yes""
+}",,True,True,positive,Customer needs to know if an account is required to purchase an inverter.,yes
+gemma4-12b-qat,268,1,555,45,2792.1999517024874,76.76429948312038,0.817640646,"{
+  ""customer_sentiment"": ""positive"",
+  ""main_issue"": ""Customer needed assistance with the order placement process for a washing machine."",
+  ""issue_resolved"": ""yes""
+}",,True,True,positive,Customer needed assistance with the order placement process for a washing machine.,yes
+gemma4-12b-qat,292,1,851,46,2553.7840116915895,76.03594847407422,0.984196625,"{
+  ""customer_sentiment"": ""mixed"",
+  ""main_issue"": ""Defective DSLR camera and dispute over return shipping costs for a replacement."",
+  ""issue_resolved"": ""yes""
+}",,True,True,mixed,Defective DSLR camera and dispute over return shipping costs for a replacement.,yes
+gemma4-12b-qat,159,1,355,45,2389.2048322509004,78.23460994831301,0.78690918,"{
+  ""customer_sentiment"": ""positive"",
+  ""main_issue"": ""Customer requested a shipping status update for a recent hand blender order."",
+  ""issue_resolved"": ""yes""
+}",,True,True,positive,Customer requested a shipping status update for a recent hand blender order.,yes
+gemma4-12b-qat,672,1,440,43,2553.107538050006,78.10868005413114,0.753632017,"{
+  ""customer_sentiment"": ""positive"",
+  ""main_issue"": ""Customer needed assistance signing up with an international phone number."",
+  ""issue_resolved"": ""yes""
+}",,True,True,positive,Customer needed assistance signing up with an international phone number.,yes
+gemma4-12b-qat,576,1,504,46,2665.721675384916,76.67867965981337,0.825288294,"{
+  ""customer_sentiment"": ""positive"",
+  ""main_issue"": ""Customer needs guidance on how to schedule a free pickup for a monitor."",
+  ""issue_resolved"": ""yes""
+}",,True,True,positive,Customer needs guidance on how to schedule a free pickup for a monitor.,yes
+gemma4-12b-qat,71,1,560,46,2547.8866190454523,76.41526045975408,0.863184151,"{
+  ""customer_sentiment"": ""mixed"",
+  ""main_issue"": ""Customer unable to receive invoices for previous orders due to email delivery issues."",
+  ""issue_resolved"": ""yes""
+}",,True,True,mixed,Customer unable to receive invoices for previous orders due to email delivery issues.,yes
+gemma4-12b-qat,212,1,782,48,2681.902985074627,75.62199087494643,0.971569508,"{
+  ""customer_sentiment"": ""positive"",
+  ""main_issue"": ""Customer wanted to purchase out-of-stock jeans and found a suitable alternative."",
+  ""issue_resolved"": ""yes""
+}",,True,True,positive,Customer wanted to purchase out-of-stock jeans and found a suitable alternative.,yes
+gemma4-12b-qat,77,1,924,47,2681.2063107007407,75.94891708155782,1.025713838,"{
+  ""customer_sentiment"": ""mixed"",
+  ""main_issue"": ""Customer needs to change the delivery address for an order already out for delivery."",
+  ""issue_resolved"": ""yes""
+}",,True,True,mixed,Customer needs to change the delivery address for an order already out for delivery.,yes
+gemma4-12b-qat,980,1,545,44,2760.555960774779,76.71131613953789,0.83858744,"{
+  ""customer_sentiment"": ""neutral"",
+  ""main_issue"": ""The customer wants to return a defective toy for a refund."",
+  ""issue_resolved"": ""yes""
+}",,True,True,neutral,The customer wants to return a defective toy for a refund.,yes
+gemma4-12b-qat,217,1,466,45,2614.6431236569097,78.13259622463295,0.797530257,"{
+  ""customer_sentiment"": ""positive"",
+  ""main_issue"": ""Inquiry regarding loyalty points redemption, expiration, and return policy."",
+  ""issue_resolved"": ""yes""
+}",,True,True,positive,"Inquiry regarding loyalty points redemption, expiration, and return policy.",yes
+gemma4-12b-qat,638,1,860,46,2608.5189375441705,75.90734023980119,0.974617987,"{
+  ""customer_sentiment"": ""mixed"",
+  ""main_issue"": ""Customer wants a refund for a used backpack that does not meet expectations."",
+  ""issue_resolved"": ""yes""
+}",,True,True,mixed,Customer wants a refund for a used backpack that does not meet expectations.,yes
+gemma4-12b-qat,483,1,534,42,2728.847598460807,76.81882280641108,0.806814872,"{
+  ""customer_sentiment"": ""neutral"",
+  ""main_issue"": ""Customer received a damaged speaker and wants a replacement."",
+  ""issue_resolved"": ""yes""
+}",,True,True,neutral,Customer received a damaged speaker and wants a replacement.,yes
+gemma4-12b-qat,427,1,542,42,2730.368549378363,76.68683652192331,0.79347392,"{
+  ""customer_sentiment"": ""mixed"",
+  ""main_issue"": ""Customer has not received the invoice for their order."",
+  ""issue_resolved"": ""yes""
+}",,True,True,mixed,Customer has not received the invoice for their order.,yes
+gemma4-12b-qat,556,1,646,50,2651.4420807663737,76.68958662779016,0.945038583,"{
+  ""customer_sentiment"": ""neutral"",
+  ""main_issue"": ""The customer's printer is not working and they want to return it for a refund."",
+  ""issue_resolved"": ""yes""
+}",,True,True,neutral,The customer's printer is not working and they want to return it for a refund.,yes
+gemma4-12b-qat,413,1,1375,42,2673.6252219108933,74.5778361773532,1.139467572,"{
+  ""customer_sentiment"": ""mixed"",
+  ""main_issue"": ""Customer wants an immediate refund for a defective tablet."",
+  ""issue_resolved"": ""yes""
+}",,True,True,mixed,Customer wants an immediate refund for a defective tablet.,yes
+gemma4-12b-qat,837,2,570,44,4334.271191044569,76.80142990298583,0.81023937,"{
+  ""customer_sentiment"": ""mixed"",
+  ""main_issue"": ""Customer not receiving OTP or verification codes to complete a purchase."",
+  ""issue_resolved"": ""yes""
+}",,True,True,mixed,Customer not receiving OTP or verification codes to complete a purchase.,yes
+gemma4-12b-qat,975,2,514,43,2693.14400985041,76.94744131862862,0.807865422,"{
+  ""customer_sentiment"": ""mixed"",
+  ""main_issue"": ""Received a faulty air conditioner and requested an urgent replacement."",
+  ""issue_resolved"": ""yes""
+}",,True,True,mixed,Received a faulty air conditioner and requested an urgent replacement.,yes
+gemma4-12b-qat,97,2,431,45,2708.4092651476117,78.05575262223965,0.794795586,"{
+  ""customer_sentiment"": ""positive"",
+  ""main_issue"": ""Inquiry regarding warranty impact and installation process for a new wristwatch."",
+  ""issue_resolved"": ""yes""
+}",,True,True,positive,Inquiry regarding warranty impact and installation process for a new wristwatch.,yes
+gemma4-12b-qat,591,2,541,42,2766.117363138546,77.06224060299368,0.776762306,"{
+  ""customer_sentiment"": ""mixed"",
+  ""main_issue"": ""Received a faulty electric kettle and requested a replacement."",
+  ""issue_resolved"": ""yes""
+}",,True,True,mixed,Received a faulty electric kettle and requested a replacement.,yes
+gemma4-12b-qat,454,2,354,46,2408.5073377829485,77.86843619866607,0.797608876,"{
+  ""customer_sentiment"": ""positive"",
+  ""main_issue"": ""Customer needs to know if an account is required to purchase an inverter."",
+  ""issue_resolved"": ""yes""
+}",,True,True,positive,Customer needs to know if an account is required to purchase an inverter.,yes

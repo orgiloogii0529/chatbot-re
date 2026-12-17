@@ -1,0 +1,68 @@
+{
+ "parsed": [
+  {
+   "label": "Account Registration and Creation",
+   "description": "Guidance on creating new accounts, including registration restrictions and international number setup.",
+   "members": [
+    "Account Registration Guidance",
+    "Account Creation Restrictions",
+    "International Number Registration"
+   ]
+  },
+  {
+   "label": "Identity Verification",
+   "description": "Procedures for verifying user identities via email, mobile numbers, or manual documentation.",
+   "members": [
+    "Identity Verification",
+    "Manual Identity Verification"
+   ]
+  },
+  {
+   "label": "Password and Access Recovery",
+   "description": "Assistance with resetting passwords, unlocking accounts from failed attempts, and managing verification attempt limits.",
+   "members": [
+    "Password Reset",
+    "Account Lockout Recovery",
+    "Verification Attempt Limits"
+   ]
+  },
+  {
+   "label": "OTP and Verification Troubleshooting",
+   "description": "Troubleshooting issues related to the delivery and receipt of one-time passwords or verification codes.",
+   "members": [
+    "OTP Delivery Issues"
+   ]
+  },
+  {
+   "label": "Profile Management",
+   "description": "Procedures for updating core account details, including mobile number registration and manual email updates.",
+   "members": [
+    "Profile Information Updates",
+    "Mobile Number Registration",
+    "Manual Email Update"
+   ]
+  },
+  {
+   "label": "Account Status Changes",
+   "description": "Procedures for deactivating, reactivating, or addressing account suspensions.",
+   "members": [
+    "Account Reactivation",
+    "Account Deactivation",
+    "Account Deactivation Due to Product Returns"
+   ]
+  },
+  {
+   "label": "Platform Technical Issues",
+   "description": "Troubleshooting login failures caused by technical glitches on specific platforms like the mobile app or website.",
+   "members": [
+    "Platform-Specific Login Issues"
+   ]
+  }
+ ],
+ "attempts": 1,
+ "error": "",
+ "content": "{\"topics\": [\n  {\n    \"label\": \"Account Registration and Creation\",\n    \"description\": \"Guidance on creating new accounts, including registration restrictions and international number setup.\",\n    \"members\": [\n      \"Account Registration Guidance\",\n      \"Account Creation Restrictions\",\n      \"International Number Registration\"\n    ]\n  },\n  {\n    \"label\": \"Identity Verification\",\n    \"description\": \"Procedures for verifying user identities via email, mobile numbers, or manual documentation.\",\n    \"members\": [\n      \"Identity Verification\",\n      \"Manual Identity Verification\"\n    ]\n  },\n  {\n    \"label\": \"Password and Access Recovery\",\n    \"description\": \"Assistance with resetting passwords, unlocking accounts from failed attempts, and managing verification attempt limits.\",\n    \"members\": [\n      \"Password Reset\",\n      \"Account Lockout Recovery\",\n      \"Verification Attempt Limits\"\n    ]\n  },\n  {\n    \"label\": \"OTP and Verification Troubleshooting\",\n    \"description\": \"Troubleshooting issues related to the delivery and receipt of one-time passwords or verification codes.\",\n    \"members\": [\n      \"OTP Delivery Issues\"\n    ]\n  },\n  {\n    \"label\": \"Profile Management\",\n    \"description\": \"Procedures for updating core account details, including mobile number registration and manual email updates.\",\n    \"members\": [\n      \"Profile Information Updates\",\n      \"Mobile Number Registration\",\n      \"Manual Email Update\"\n    ]\n  },\n  {\n    \"label\": \"Account Status Changes\",\n    \"description\": \"Procedures for deactivating, reactivating, or addressing account suspensions.\",\n    \"members\": [\n      \"Account Reactivation\",\n      \"Account Deactivation\",\n      \"Account Deactivation Due to Product Returns\"\n    ]\n  },\n  {\n    \"label\": \"Platform Technical Issues\",\n    \"description\": \"Troubleshooting login failures caused by technical glitches on specific platforms like the mobile app or website.\",\n    \"members\": [\n      \"Platform-Specific Login Issues\"\n    ]\n  }\n]}",
+ "prompt_tokens": 698,
+ "output_tokens": 458,
+ "total_s": 6.496266215
+}

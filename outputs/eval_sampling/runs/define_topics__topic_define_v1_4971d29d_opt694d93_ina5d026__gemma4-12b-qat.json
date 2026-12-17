@@ -1,0 +1,45 @@
+{
+ "parsed": [
+  {
+   "cluster": 0,
+   "label": "Price Adjustments and Discounts",
+   "description": "This topic covers inquiries regarding price discrepancies, requests for retroactive discounts, and the application of promotional codes or exchange offers."
+  },
+  {
+   "cluster": 1,
+   "label": "Account Access and Verification",
+   "description": "This topic focuses on troubleshooting login issues, including password resets, account unlocking, and multi-factor authentication verification."
+  },
+  {
+   "cluster": 2,
+   "label": "Delayed or Missing Shipments",
+   "description": "This topic includes inquiries about orders that are late, stuck in transit, or marked as delivered but not received by the customer."
+  },
+  {
+   "cluster": 3,
+   "label": "Warranty Information and Claims",
+   "description": "This topic covers requests for warranty details, clarification of coverage terms, and the process for filing claims for malfunctioning products."
+  },
+  {
+   "cluster": 4,
+   "label": "Defective Product Returns",
+   "description": "This topic specifically addresses requests to return faulty or non-working items in exchange for a full refund."
+  },
+  {
+   "cluster": 5,
+   "label": "Invoicing and Billing Errors",
+   "description": "This topic involves requests for missing purchase invoices and corrections for overcharges or incorrect billing details."
+  },
+  {
+   "cluster": 6,
+   "label": "Order Status and Logistics",
+   "description": "This topic covers general order confirmations, tracking updates, and requests to modify shipping addresses or locations."
+  }
+ ],
+ "attempts": 1,
+ "error": "",
+ "content": "{\n  \"topics\": [\n    {\n      \"cluster\": 0,\n      \"label\": \"Price Adjustments and Discounts\",\n      \"description\": \"This topic covers inquiries regarding price discrepancies, requests for retroactive discounts, and the application of promotional codes or exchange offers.\"\n    },\n    {\n      \"cluster\": 1,\n      \"label\": \"Account Access and Verification\",\n      \"description\": \"This topic focuses on troubleshooting login issues, including password resets, account unlocking, and multi-factor authentication verification.\"\n    },\n    {\n      \"cluster\": 2,\n      \"label\": \"Delayed or Missing Shipments\",\n      \"description\": \"This topic includes inquiries about orders that are late, stuck in transit, or marked as delivered but not received by the customer.\"\n    },\n    {\n      \"cluster\": 3,\n      \"label\": \"Warranty Information and Claims\",\n      \"description\": \"This topic covers requests for warranty details, clarification of coverage terms, and the process for filing claims for malfunctioning products.\"\n    },\n    {\n      \"cluster\": 4,\n      \"label\": \"Defective Product Returns\",\n      \"description\": \"This topic specifically addresses requests to return faulty or non-working items in exchange for a full refund.\"\n    },\n    {\n      \"cluster\": 5,\n      \"label\": \"Invoicing and Billing Errors\",\n      \"description\": \"This topic involves requests for missing purchase invoices and corrections for overcharges or incorrect billing details.\"\n    },\n    {\n      \"cluster\": 6,\n      \"label\": \"Order Status and Logistics\",\n      \"description\": \"This topic covers general order confirmations, tracking updates, and requests to modify shipping addresses or locations.\"\n    }\n  ]\n}",
+ "prompt_tokens": 1869,
+ "output_tokens": 384,
+ "total_s": 8.540763998
+}

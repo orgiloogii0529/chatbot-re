@@ -1,0 +1,60 @@
+{
+ "parsed": [
+  {
+   "label": "Price Discrepancies and Matching",
+   "description": "Inquiries regarding inconsistent pricing across the website, requests for price matching with competitors, and price guarantees on backordered items.",
+   "members": [
+    "Price Discrepancies",
+    "Price Matching Requests",
+    "Price Guarantee on Backordered Items"
+   ]
+  },
+  {
+   "label": "Promotional and Retroactive Discounts",
+   "description": "Inquiries regarding the application of promotional codes, requests for retroactive discounts on completed orders, and questions about expired or future offers.",
+   "members": [
+    "Promotional Price Inquiries",
+    "Retroactive Discount Requests",
+    "Additional Discount Requests"
+   ]
+  },
+  {
+   "label": "Loyalty and Cashback Rewards",
+   "description": "Inquiries regarding the accumulation, redemption, and eligibility of loyalty points and instant cashback promotions.",
+   "members": [
+    "Loyalty Program Rewards",
+    "Cashback Offer Inquiries"
+   ]
+  },
+  {
+   "label": "Shipping and Return Fees",
+   "description": "Inquiries regarding eligibility for shipping discounts and disputes or clarifications regarding fees deducted during the return process.",
+   "members": [
+    "Shipping and Delivery Fee Discounts",
+    "Return Fee Disputes"
+   ]
+  },
+  {
+   "label": "Exchange and Service Adjustments",
+   "description": "Inquiries regarding the terms of trade-in exchange discounts and requests for goodwill discounts due to service issues or price drops.",
+   "members": [
+    "Exchange Offer Clarifications",
+    "Service Recovery Discounts",
+    "Price Drop Adjustments"
+   ]
+  },
+  {
+   "label": "Refund Policy Exceptions",
+   "description": "Requests for full refunds that fall outside of standard policy windows, often requiring supervisor approval.",
+   "members": [
+    "Refund Policy Exceptions"
+   ]
+  }
+ ],
+ "attempts": 1,
+ "error": "",
+ "content": "{\"topics\": [\n  {\n    \"label\": \"Price Discrepancies and Matching\",\n    \"description\": \"Inquiries regarding inconsistent pricing across the website, requests for price matching with competitors, and price guarantees on backordered items.\",\n    \"members\": [\n      \"Price Discrepancies\",\n      \"Price Matching Requests\",\n      \"Price Guarantee on Backordered Items\"\n    ]\n  },\n  {\n    \"label\": \"Promotional and Retroactive Discounts\",\n    \"description\": \"Inquiries regarding the application of promotional codes, requests for retroactive discounts on completed orders, and questions about expired or future offers.\",\n    \"members\": [\n      \"Promotional Price Inquiries\",\n      \"Retroactive Discount Requests\",\n      \"Additional Discount Requests\"\n    ]\n  },\n  {\n    \"label\": \"Loyalty and Cashback Rewards\",\n    \"description\": \"Inquiries regarding the accumulation, redemption, and eligibility of loyalty points and instant cashback promotions.\",\n    \"members\": [\n      \"Loyalty Program Rewards\",\n      \"Cashback Offer Inquiries\"\n    ]\n  },\n  {\n    \"label\": \"Shipping and Return Fees\",\n    \"description\": \"Inquiries regarding eligibility for shipping discounts and disputes or clarifications regarding fees deducted during the return process.\",\n    \"members\": [\n      \"Shipping and Delivery Fee Discounts\",\n      \"Return Fee Disputes\"\n    ]\n  },\n  {\n    \"label\": \"Exchange and Service Adjustments\",\n    \"description\": \"Inquiries regarding the terms of trade-in exchange discounts and requests for goodwill discounts due to service issues or price drops.\",\n    \"members\": [\n      \"Exchange Offer Clarifications\",\n      \"Service Recovery Discounts\",\n      \"Price Drop Adjustments\"\n    ]\n  },\n  {\n    \"label\": \"Refund Policy Exceptions\",\n    \"description\": \"Requests for full refunds that fall outside of standard policy windows, often requiring supervisor approval.\",\n    \"members\": [\n      \"Refund Policy Exceptions\"\n    ]\n  }\n]}",
+ "prompt_tokens": 700,
+ "output_tokens": 446,
+ "total_s": 9.553854911
+}

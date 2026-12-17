@@ -1,0 +1,86 @@
+{
+ "parsed": [
+  {
+   "label": "Shipping and Delivery",
+   "description": "Issues or inquiries regarding order delivery speeds, tracking, shipping methods, and order consolidation.",
+   "members": [
+    "Shipping and Delivery",
+    "Order Consolidation"
+   ]
+  },
+  {
+   "label": "Warranty and Repairs",
+   "description": "Issues regarding product defects, warranty claims, and repair or replacement services.",
+   "members": [
+    "Warranty and Repairs"
+   ]
+  },
+  {
+   "label": "Account Access and Verification",
+   "description": "Issues related to logging in, verifying identity, or receiving security codes.",
+   "members": [
+    "Account Access and Verification"
+   ]
+  },
+  {
+   "label": "Refunds and Billing",
+   "description": "Issues regarding the processing of refunds, charges, invoices, payment processing, and transaction discrepancies.",
+   "members": [
+    "Refund Status",
+    "Billing and Payments"
+   ]
+  },
+  {
+   "label": "Pricing and Promotions",
+   "description": "Issues regarding product pricing, discounts, and promotional offers.",
+   "members": [
+    "Pricing and Promotions"
+   ]
+  },
+  {
+   "label": "Order Integrity and Damage",
+   "description": "Issues regarding items arriving damaged, tampered with, missing from a package, or in an unsatisfactory condition.",
+   "members": [
+    "Order Integrity and Damage",
+    "Missing Items"
+   ]
+  },
+  {
+   "label": "Product Support and Setup",
+   "description": "Issues related to the initial installation, assembly, setup, or general questions about product features and specifications.",
+   "members": [
+    "Product Setup and Assembly",
+    "Product Inquiries"
+   ]
+  },
+  {
+   "label": "Product Availability",
+   "description": "Inquiries regarding stock levels, restock dates, and backorder options for items.",
+   "members": [
+    "Product Availability"
+   ]
+  },
+  {
+   "label": "Loyalty and Trade-ins",
+   "description": "Inquiries regarding the accumulation and redemption of loyalty points or the process and valuation of trade-ins.",
+   "members": [
+    "Loyalty Program",
+    "Trade-ins and Exchanges"
+   ]
+  },
+  {
+   "label": "Order Management and Website",
+   "description": "Issues regarding order cancellations, website technical glitches, bugs, or navigation errors.",
+   "members": [
+    "Order Cancellations",
+    "Website Functionality"
+   ]
+  }
+ ],
+ "attempts": 1,
+ "error": "",
+ "content": "{\"topics\": [\n  {\n    \"label\": \"Shipping and Delivery\",\n    \"description\": \"Issues or inquiries regarding order delivery speeds, tracking, shipping methods, and order consolidation.\",\n    \"members\": [\n      \"Shipping and Delivery\",\n      \"Order Consolidation\"\n    ]\n  },\n  {\n    \"label\": \"Warranty and Repairs\",\n    \"description\": \"Issues regarding product defects, warranty claims, and repair or replacement services.\",\n    \"members\": [\n      \"Warranty and Repairs\"\n    ]\n  },\n  {\n    \"label\": \"Account Access and Verification\",\n    \"description\": \"Issues related to logging in, verifying identity, or receiving security codes.\",\n    \"members\": [\n      \"Account Access and Verification\"\n    ]\n  },\n  {\n    \"label\": \"Refunds and Billing\",\n    \"description\": \"Issues regarding the processing of refunds, charges, invoices, payment processing, and transaction discrepancies.\",\n    \"members\": [\n      \"Refund Status\",\n      \"Billing and Payments\"\n    ]\n  },\n  {\n    \"label\": \"Pricing and Promotions\",\n    \"description\": \"Issues regarding product pricing, discounts, and promotional offers.\",\n    \"members\": [\n      \"Pricing and Promotions\"\n    ]\n  },\n  {\n    \"label\": \"Order Integrity and Damage\",\n    \"description\": \"Issues regarding items arriving damaged, tampered with, missing from a package, or in an unsatisfactory condition.\",\n    \"members\": [\n      \"Order Integrity and Damage\",\n      \"Missing Items\"\n    ]\n  },\n  {\n    \"label\": \"Product Support and Setup\",\n    \"description\": \"Issues related to the initial installation, assembly, setup, or general questions about product features and specifications.\",\n    \"members\": [\n      \"Product Setup and Assembly\",\n      \"Product Inquiries\"\n    ]\n  },\n  {\n    \"label\": \"Product Availability\",\n    \"description\": \"Inquiries regarding stock levels, restock dates, and backorder options for items.\",\n    \"members\": [\n      \"Product Availability\"\n    ]\n  },\n  {\n    \"label\": \"Loyalty and Trade-ins\",\n    \"description\": \"Inquiries regarding the accumulation and redemption of loyalty points or the process and valuation of trade-ins.\",\n    \"members\": [\n      \"Loyalty Program\",\n      \"Trade-ins and Exchanges\"\n    ]\n  },\n  {\n    \"label\": \"Order Management and Website\",\n    \"description\": \"Issues regarding order cancellations, website technical glitches, bugs, or navigation errors.\",\n    \"members\": [\n      \"Order Cancellations\",\n      \"Website Functionality\"\n    ]\n  }\n]}",
+ "prompt_tokens": 592,
+ "output_tokens": 605,
+ "total_s": 11.554357373
+}

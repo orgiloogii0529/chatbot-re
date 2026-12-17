@@ -1,0 +1,998 @@
+conversation_id,issue,intent,other_issues
+1,The customer is unable to log into their account to make a purchase because they are having trouble with the mobile number or email verification process.,Verify account credentials,
+2,The customer wants to know why they received a request to return a recently purchased computer monitor.,Explain the return reason,Request instructions for the return process.
+3,The customer is unable to click the 'Cancel' button for a recently purchased product on the website.,Request a product replacement,
+4,The customer is unable to log into their account because they received an error message regarding exceeding the number of verification code attempts.,Gain access to account,
+5,The customer received a blood pressure monitor but the delivery was not attempted again and they are unable to track the order.,Resolve delivery and tracking issues,The customer wants to update their delivery address.
+6,The customer is unable to log into their account to purchase an item because it was deactivated due to inactivity.,Reactivate the account,
+7,The customer received a water purifier that is not working correctly and wants to return it for a refund.,Return a product for a refund,Requesting an expedited refund | Inquiring about the refund status
+8,The customer wants to purchase a specific pair of shoes that is currently out of stock.,Find and order alternative shoes,Inquire about the restock date for the original item.
+9,The customer is unable to see on-screen instructions and has a blank screen when trying to install their new camera.,Get help with installation,
+10,The customer is unable to receive the OTP or verification codes required to verify their contact information and place an order.,Receive verification codes,
+11,The customer wants to cancel an order for a smartwatch they recently placed on the website.,Cancel a recent order,
+12,The customer wants to file a warranty claim for a refrigerator but does not have the physical warranty card.,File a warranty claim,
+13,The customer's air conditioner was not delivered on the scheduled date despite them being home.,Reschedule the delivery,
+14,The customer received a food processor that is not chopping vegetables properly.,Exchange the faulty item,
+15,The customer received a defective oven toaster grill that does not heat up.,Replace the defective product,Inquire about the delivery timeline for the replacement.
+16,The customer's refrigerator was not delivered by the promised date and is currently delayed in transit.,Track a delayed delivery,Confirm the specific delivery date and time.
+17,The customer is seeking clarification on the start date of the warranty for a purchased wet grinder.,Verify warranty start date,
+18,The customer was charged an incorrect amount for a product they purchased.,Request a refund for overcharge,
+19,The customer wants to cancel an order for a sandwich maker and receive a full refund because they found a better deal elsewhere.,Cancel an order for a refund,The customer wants to speak to a supervisor.
+20,The customer is unsure about the specific start date of the warranty for an inverter purchased from the website.,Determine the warranty start date,
+21,The customer has not received their package despite it being past the estimated delivery date and has not received shipping updates.,Track a delayed package,Request a refund for express shipping costs.
+22,The customer wants to know if an account is required to purchase a refrigerator and what information is needed for the purchase.,Clarify purchase requirements,Inquire about the return policy for a refrigerator.
+23,The customer is unable to log into their account because they are not receiving the verification code for a recent purchase.,Receive a verification code,
+24,The customer wants to know the estimated delivery time for their coffee maker and is requesting to have the shipping expedited.,Expedite the shipping of an order,Request to speak with a manager.
+25,The customer received a table fan instead of the ceiling fan they ordered.,Exchange a wrong item,Requesting the fastest possible delivery for the correct item.
+26,The customer wants to know how to access the warranty details for a recently purchased camera.,Locate warranty information,
+27,The customer wants to update the email address associated with their account for a coffee maker.,Update account email address,
+28,The customer's order for an air conditioner has not been delivered and is currently delayed.,Track a delayed order,
+29,The customer is unable to have baby food delivered to their rural location in a timely manner.,Request faster delivery options,Request to find local stores with the product. | Request to place an order for store pickup.
+30,The customer wants to change the pick-up address for a stroller they ordered.,Change the pick-up address,
+31,The customer is unable to find tracking information for a shipped order and was later informed the package was returned to the warehouse.,Track an order,Request to expedite the shipping. | Request for a discount or compensation for the delay.
+32,The customer is unable to complete the mobile number and email verification process because they are not receiving the verification codes.,Verify account contact information,
+33,The customer is unable to reactivate their account to purchase a television.,Reactivate the account,
+34,"The customer's return request for a sandwich maker was denied because the service center claimed the product was damaged, but the customer asserts it was functional upon arrival and stopped working after a few uses.",Request a repair or replacement,Inquire about the details of the replacement process.
+35,The customer wants to know if there have been any changes to the warranty terms for a microwave oven they purchased.,Verify warranty terms,
+36,The customer's sunglasses frame broke and the service center denied a repair request because the damage was claimed to be from misuse rather than a manufacturing defect.,Request a warranty repair,
+37,The customer is inquiring about the status of a vacuum cleaner order that has not arrived within the promised timeframe.,Track a delayed shipment,Request compensation for the delivery delay. | Request a discount on a future purchase.
+38,The customer purchased a diaper that is the wrong size and wants to exchange it for a larger one.,Exchange an item for a different size,
+39,The customer received a toy that arrived damaged with chipped paint and malfunctioning wheels.,Exchange a damaged item,Requesting a discount on the exchange. | Requesting a discount coupon for a future purchase.
+40,The customer is unable to complete the website sign-up process because they do not have a US phone number to receive a verification code.,Request assistance with account registration,
+41,The customer is concerned that the estimated delivery time for their backpack order is too long for their upcoming trip.,Expedite the delivery,Inquire about the refund processing time.
+42,The customer received a defective product and wants a refund for their payment and reimbursement of the return shipping costs.,Request a refund and reimbursement,Request to speak with a more experienced agent.
+43,The customer is unable to have a specific product shipped to their location and wants to know if there are any alternatives.,Request shipping to a location,
+44,The customer's dishwasher was marked as out for delivery yesterday but has not yet been received.,Track a missing delivery,The customer wants to receive the package as soon as possible due to paying for express shipping.
+45,The customer wants to know the status of a refund for a returned product.,Check refund status,Inquire about the timeframe for the refund to appear in the account.
+46,The customer has not received a pendrive they ordered a week ago and wants to know the delivery status.,Check delivery status,Request to expedite the delivery for a project deadline. | Request for delivery by the following day.
+47,The customer wants to return a pair of shorts because they do not fit well.,Return an item,
+48,The customer is unable to locate invoices for previous orders on the company website.,Request an order invoice,Suggest making invoices easier to find on the website.
+49,The customer wants to know if having the company install their headphones will affect the product warranty.,Clarify warranty terms,Request assistance with the installation process.
+50,The customer is having trouble installing a recently purchased tablet and wants to know if the company can perform the installation.,Request installation assistance,Inquire about warranty implications of third-party installation.
+51,The customer noticed inconsistent pricing for the same book title on the website.,Investigate pricing discrepancies,The customer noted different prices for the same paperback edition.
+52,The customer received a defective induction cooktop that is not heating up properly.,Return and replace the product,Inquire about the delivery timeline for the replacement. | Ask if there is a cost for return shipping.
+53,The customer received a delivery notification for a washing machine but cannot find the package.,Locate the missing delivery,
+54,"The customer's vacuum cleaner stopped working after two months of use, and their request for a replacement was denied by the service center.",Request a replacement for a faulty product,
+55,The customer's dishwasher stopped working shortly after use and they want to exchange it for a new one.,Request a product replacement,Inquire about the return fee. | Request a waiver of the return fee due to a defective product.
+56,The customer is inquiring about the status of a refund for a returned watch paid for via Cash on Delivery.,Check refund status,Inquire about reimbursement for courier charges. | Confirm the total refund amount.
+57,The customer wants to verify the confirmation status of an order for an electric cooker.,Confirm order status,
+58,The customer received a delivery notification for an oven toaster grill but cannot find the package.,Locate a missing package,Request to expedite the investigation process. | Request to receive status updates on the investigation.
+59,The customer wants to exchange a defective juicer/mixer/grinder for a new one.,Exchange a defective product,The customer requested to speak with a supervisor.
+60,The customer wants to return a defective smart band that does not track steps accurately and has a non-functional heart rate monitor.,Return a defective product,Request a refund for the purchase.
+61,The customer wants to know the current status of an order for a pram/stroller.,Check order status,
+62,The customer is unable to log into their account because they received an error message regarding exceeding verification code attempts.,Reset account password,
+63,The customer wants to know how to schedule a pickup for a recently ordered item but is unable to find the option on their account.,Schedule a package pickup,Inquire about preparation requirements for the pickup.
+64,The customer received a water geyser that is not heating the water and wants to return it.,Return a defective product,Request information on the replacement process.
+65,The customer is inquiring about why their order for an electric kettle has not yet been out for delivery despite reaching the local hub.,Check order delivery status,Inquire about the reason for the shipping delay.
+66,The customer is unable to find the return policy for a specific seller on the website.,Find the seller's return policy,
+67,The customer is unable to complete a purchase because the preferred payment method is unavailable and other payment methods are not working correctly.,Complete a purchase,The customer wants to know how to use different payment modes. | The customer is experiencing technical issues entering card details.
+68,The customer wants to know the start date of the warranty for a recently purchased juicer/mixer/grinder.,Confirm warranty start date,
+69,The customer is unsure how to properly install a printer they recently purchased from the website.,Guide the customer through installation,
+70,The customer received a damaged speaker and wants to return it for a refund.,Return a damaged product,Requesting reimbursement for courier charges.
+71,The customer is unable to receive invoices for previous orders despite multiple attempts to contact support.,Receive missing order invoices,
+72,The customer is unable to log in to their account using their mobile number on the mobile app.,Log in to account,Troubleshoot an issue with the account password.
+73,The customer wants to return an electric cooker that is not heating up properly and is not cooking food evenly.,Return a defective product,The customer requested to speak with a manager.
+74,The customer wants to change the pick-up address for an order that has already been shipped.,Redirect a package,
+75,The customer is unable to complete the sign-up process on the website using a corporate email address.,Complete the account sign-up,
+76,The customer is unsure how to redeem their loyalty points or what they can be used for.,Explain loyalty point redemption,
+77,The customer needs to update the delivery address for a computer monitor because the current address is incorrect.,Update the delivery address,
+78,The customer wants to know if there are faster delivery options for their recent tablet order.,Request faster delivery options,Cancel the order. | Request a refund.
+79,The customer wants to know when a specific out-of-stock vacuum cleaner will be available for purchase.,Check product availability,Inquire about placing an order for an out-of-stock item. | Ask about the typical timeframe for restocking items.
+80,The customer is unable to log in to their account because they are being prompted to verify their mobile number or email address.,Verify account contact details,Inquire about email verification requirements.
+81,The customer was charged more for a computer monitor than the advertised price.,Request a refund for overcharge,Confirm no additional fees will be charged for the refund.
+82,The customer has not received the invoice for a recently placed order.,Locate the missing invoice,
+83,The customer is unable to locate the invoice for a mobile device they purchased from the company.,Locate and receive an invoice,The customer needs the invoice urgently for company submission.
+84,The customer wants to know if a wall mount is included with their smart watch purchase and if a specific mount is compatible with their device.,Verify product compatibility,Inquire about purchasing a wall mount.
+85,The customer received the wrong coffee maker model in their order.,Exchange the incorrect item,Inquire about the delivery timeline for the replacement.
+86,The customer is unable to locate the invoice for a recent order.,Locate a missing invoice,The customer was charged twice for the same item. | The customer wants a refund for the duplicate charge.
+87,The customer noticed that multiple books on the website are listed with different prices for the same title.,Report pricing discrepancies,The customer wants to know the timeline for the resolution of these issues.
+88,The customer is unable to redeem reward points for a specific air conditioner model because it is currently out of stock.,Redeem reward points for a product,Inquire about the restocking date of the item.
+89,The customer's laptop order was not delivered on the expected date and they need it urgently for a presentation.,Expedite the delivery,
+90,The customer is looking for the warranty details of a printer they purchased from the company.,Retrieve warranty information,Request contact details for the manufacturer's support team.
+91,The customer noticed that the amount charged on their bank statement was higher than the price listed on the website.,Clarify unexpected charges,
+92,The customer wants to know how recent changes to the warranty terms will affect their purchased ceiling fan.,Clarify warranty term changes,Inquire about specific details of the new warranty changes.
+93,The customer wants to update the email address associated with their account.,Update account email address,
+94,The customer was charged an extra shipping fee for an item that was shipped separately without prior notification.,Request a refund for a charge,Inquire why an item was shipped separately. | Request an explanation for a charge on the order.
+95,The customer is unable to log into their account on the mobile app using their mobile number.,Resolve login issues,
+96,The customer's recently purchased ceiling fan is making noise and the blades are not rotating correctly.,Claim a product warranty,
+97,The customer wants to know if having the company install their newly purchased watch will affect the product's warranty.,Clarify warranty and installation,Inquire about the installation process. | Request information on scheduling an installation appointment.
+98,The customer is inquiring about a return check and a fee for a pair of shoes they returned.,Request a return fee waiver,
+99,The customer has not received a toy that was scheduled for delivery the previous day.,Track a delayed delivery,Request a refund for the order. | Request an expedited delivery of a replacement item.
+100,The customer noticed that the same book title is being listed at different prices on the website.,Resolve pricing discrepancies,The customer requested help finding the ISBN or ASIN for a specific book.
+101,The customer wants to know how to register a recently purchased pendrive for warranty benefits.,Register a product warranty,
+102,The customer is unable to log into their account because they exceeded the maximum number of attempts to enter the verification code for their product.,Reset the verification code,
+103,The customer is not receiving the promised discount on an exchange for a T-shirt.,Apply the correct discount,Request a coupon code for a future purchase.
+104,The customer wants to know if expedited delivery is available for a mobile phone purchase and how to select it.,Inquire about expedited delivery options,Request help choosing the best delivery option.
+105,The customer has not received a shirt that was ordered a week ago.,Track and expedite delivery,
+106,The customer wants to know the procedure for picking up their tablet from a store.,Explain the pickup process,Inquire about required identification for pickup. | Request the store location and operating hours.
+107,The customer wants to change the password for their online account.,Change account password,
+108,The customer is unable to log into their account because they are being prompted to verify their mobile number and email address.,Verify account credentials,
+109,The customer has not received their order even though it was marked as out for delivery two days ago.,Track a delayed delivery,Request to expedite the delivery. | Request for a partial refund.
+110,The customer received baby wipes instead of the pack of diapers they ordered.,Exchange a wrong item,Inquire about the delivery timeline for the replacement item.
+111,The customer wants to know the delivery charges and shipping time for a specific water geyser model before making a purchase.,Inquire about delivery costs,Request for delivery timeframe. | Request for total cost confirmation.
+112,The customer wants to deactivate their account because they are dissatisfied with the quality and performance of a recently purchased food processor.,Deactivate the user account,The customer already returned the product.
+113,The customer received a damaged T-shirt with holes and smudged printing due to poor packaging.,Return a damaged item,Inquire about the refund timeline.
+114,The customer is unable to locate an invoice for a previous order of baby food.,Request a copy of an invoice,
+115,The customer wants to register their recently purchased vacuum cleaner for warranty benefits.,Register a product warranty,Inquire about the specific warranty benefits. | Inquire about the length of the warranty period.
+116,The customer is unable to get their newly purchased monitor to display anything after connecting it to their computer.,Get help with installation,Clarify if the brand or the customer is responsible for installation.
+117,The customer wants to change the password for their online account.,Change account password,The customer wants to know how to update their account address.
+118,The customer noticed different prices for the same book title on the website and wants to know why there is a discrepancy.,Explain the pricing discrepancy,
+119,The customer was charged for expedited shipping despite selecting standard shipping.,Explain and refund extra charges,
+120,The customer is unable to find delivery details for a tablet that has already been shipped.,Track an order,The customer wants to know the specific delivery date and time. | The customer wants to expedite the delivery.
+121,The customer's order has not arrived despite being expected a week ago.,Track a delayed shipment,
+122,The customer wants to return a pair of shorts even though they missed the deadline specified in the return policy.,Request a return exception,Request to speak to a supervisor.
+123,The customer is unable to have a specific item shipped to their location despite needing it urgently.,Request faster delivery options,The customer wants to receive the item on time as they paid for express shipping.
+124,The customer wants to return a shirt that does not fit and receive a refund.,Return an item for a refund,
+125,The customer wants to register their recently purchased smartwatch for warranty benefits.,Register a product warranty,
+126,The customer wants to know if they need to create an account to purchase an item from the website.,Clarify account requirements,Inquire about required account information. | Ask if guest checkout is available.
+127,The customer was overcharged for a vacuum cleaner purchase and received an invoice with an incorrect billing address.,Request a refund and correction,The customer is concerned that their personal information may have been compromised.
+128,The customer is unable to log into their account to track an order because they are receiving an error message regarding exceeded verification code attempts.,Gain access to account,
+129,The customer wants to cancel an order for an inverter but is unable to use the cancellation button on the website.,Cancel an existing order,
+130,The customer wants to close their account and stop their subscription because they no longer need the blood pressure monitor.,Deactivate account and cancel subscription,Return the blood pressure monitor.
+131,The customer wants to know if their dishwasher is still covered under warranty and what the specific coverage details are.,Verify warranty coverage details,Inquire about the process for making a warranty claim.
+132,The customer is unable to complete a purchase because they are not receiving the required OTP or verification code.,Receive a verification code,
+133,The customer wants to register a recently purchased air cooler with the brand to receive warranty benefits.,Register a product for warranty,
+134,The customer is inquiring about the status of a laptop order that has not yet arrived.,Track a delayed shipment,Request to expedite the delivery. | Inquire about additional charges for expedited shipping.
+135,The customer wants to understand how changes to warranty terms would affect their mobile phone's coverage after a purchase.,Clarify warranty terms,
+136,The customer received a pair of shoes in a tampered package that appeared to be worn out.,Request a replacement for the shoes,The customer wants to know if a discount code can be reapplied to the replacement order.
+137,The customer wants to update the delivery address for a recently ordered computer monitor.,Add a new delivery address,Change the delivery date for the order. | Obtain the tracking details for the shipment.
+138,The customer is unable to find the invoices for a previous purchase on the website.,Obtain missing order invoices,The customer was charged twice for the same item. | The customer wants an explanation for the duplicate charge.
+139,The customer received a sweatshirt that is too small and wants to return it for a refund.,Return an item for a refund,The customer wants to exchange the item for a different product.
+140,The customer wants to know the delivery charges and shipping speeds for an induction cooktop.,Inquire about shipping details,
+141,The customer received a food processor with a non-functional 'Cancel' button.,Return and replace the product,
+142,The customer noticed a discrepancy between the warranty terms listed on the website and the physical warranty card provided with their microwave.,Clarify warranty terms,The customer lost the physical warranty card.
+143,The customer wants to understand the high delivery charges for an external hard disk they are considering purchasing.,Explain shipping costs,Inquire about faster shipping options and their costs.
+144,The customer wants to know if there are faster shipping options available for returning a purchased camera.,Inquire about faster return shipping,Request to expedite the refund process. | Confirm pickup and delivery dates for standard shipping.
+145,The customer wants to learn more about and purchase an oven toaster grill with an instant cashback offer.,Purchase a product with a discount,
+146,The customer purchased a vacuum cleaner that is not working correctly and wants to return it.,Return a defective product,
+147,The customer wants to know how to use an exchange offer to purchase a new backpack.,Explain the exchange offer process,Determine the discount amount for a worn backpack. | Confirm if a purchase can be made without the exchange offer.
+148,The customer wants to purchase a superhero toy for a nephew's birthday.,Purchase a specific toy,
+149,The customer noticed that the warranty terms on the physical card provided with their speaker do not match the terms listed on the company website.,Clarify the correct warranty terms,The customer lost the physical warranty card and wants to know how to proceed.
+150,The customer wants to know the current status of their shoe order.,Check order status,Explain the meaning of different order statuses.
+151,The customer received a delivery notification for an item they did not actually receive.,Locate missing order,
+152,The customer wants to find the warranty information for an induction cooktop they purchased from the website.,Retrieve warranty details,The customer needs to reset their account password.
+153,The customer wants to know if the company can install a recently purchased power bank and if doing so will affect the warranty.,Schedule a product installation,Inquire about the installation process. | Ask about the cost of the installation service.
+154,The customer received a faulty induction cooktop and wants to return it for a refund.,Return a product for a refund,The customer wants a reimbursement for courier charges. | The customer requested to speak with a supervisor.
+155,The customer noticed an unexpected additional charge on their credit card statement for a product they purchased.,Clarify an unexpected charge,
+156,The customer's refrigerator is not cooling and their repair request was denied because the warranty has expired.,Request a repair for a refrigerator,Inquire about extended warranty options. | Purchase an extended warranty plan.
+157,The customer received a pair of earrings instead of the sunglasses they ordered.,Return and exchange an item,Confirm that return shipping is free.
+158,The customer is unable to log in to their account because they are not receiving the verification code on their mobile number.,Gain access to account,Update the registered mobile number in the system.
+159,The customer wants to know the shipping status of a recently ordered hand blender.,Check order shipping status,Request tracking information
+160,"The customer did not receive their package despite being home, and they were not notified by the courier.",Locate and deliver the package,Request a refund for the product and shipping costs.
+161,The customer wants to know why they were asked to verify their contact information and how to complete the verification process.,Verify account contact information,
+162,The customer received an email requesting they return an air conditioner and wants to know why.,Clarify return requirements,Inquire about the preparation steps for the shipment. | Ask about the timeframe for repair or replacement.
+163,The customer is unable to select a faster delivery option for their recent purchase and needs the item urgently.,Request faster delivery options,
+164,The customer was mistakenly charged for return shipping on a pair of jeans they sent back.,Request a shipping refund,
+165,The customer wants to know if they can purchase a wall mount separately because the dishwasher they bought did not include one.,Purchase a wall mount,
+166,The customer wants to know how recent changes to the warranty terms will affect the warranty for their induction cooktop.,Explain warranty term changes,Explain the specific details of the updated warranty terms.
+167,The customer is confused by multiple different statuses appearing for the same order on the website.,Clarify order statuses,Inquire about the estimated delivery date.
+168,The customer returned a pair of defective headphones but has not yet received the expected refund.,Request a refund,
+169,The customer wants to know if there are faster delivery options for an induction cooktop.,Inquire about faster delivery,Request to find a nearby store for item pickup.
+170,The customer is unsure whether the brand or the e-commerce company is responsible for installing a recently purchased juicer/mixer/grinder.,Clarify installation responsibility,Request guidance on the installation process.
+171,The customer wants to return a coffee maker that is not brewing coffee properly.,Return a defective product,Requesting troubleshooting assistance for the coffee maker.
+172,The customer received a water geyser that was missing the wall mount for televisions mentioned on the product page.,Request the missing item,
+173,The customer wants to return a hand blender because it is not working properly.,Return a defective item,Check the status of a refund.
+174,The customer is unable to receive a verification code via mobile number or email for their smart watch.,Receive a verification code,
+175,The customer's electric kettle is not heating water quickly enough and is not performing as efficiently as expected.,Request a replacement product,
+176,The customer received a faulty coffee maker that will not turn on and wants to know the timeline for a replacement.,Request a replacement product,
+177,The customer is unable to receive the OTP or verification code for a pendrive purchased from the website.,Receive a verification code,
+178,The customer's sandwich maker is no longer working and they need to file a warranty claim but have lost their warranty card and receipt.,File a warranty claim,
+179,The customer wants to deactivate their account because they no longer need it after making a single purchase.,Deactivate the user account,
+180,The customer received a food processor with blades that are not slicing or dicing correctly.,Request a product replacement,Inquire about the return process for a freebie.
+181,The customer wants to know the status of their order because they have not received any updates and the website shows an incorrect status.,Check order status,Report a discrepancy between the website status and the actual shipping status.
+182,"The customer received a hand blender in a package that was open and tampered with, and the product has scratches.",Request a replacement product,Report a tampered delivery package.
+183,"The customer's juicer/mixer/grinder stopped working after a month of use, and they are seeking a repair or replacement since the return period has expired.",Get the product repaired,
+184,The customer has not received a refund for a returned item despite it being processed by the company.,Track a missing refund,Request a discount code.
+185,The customer wants to know the current status of an order for a pair of sunglasses.,Confirm order status,
+186,The customer was overcharged on their invoice for a recently purchased oven toaster grill.,Request a refund for overcharge,The heating element of the oven toaster grill is not functioning correctly. | The customer wants a replacement for the faulty appliance.
+187,The customer is unable to remember the warranty details for a pendrive purchased from the website.,Retrieve warranty information,
+188,The customer is looking for the return policy of a specific seller for a recently purchased item.,Find the seller's return policy,Inquire about the specific steps to initiate a return.
+189,The customer has not yet received a refund in their bank account for a returned air cooler.,Track the missing refund,
+190,The customer is unable to apply a specific discount code for a dishwasher purchase.,Apply a discount code,Request a coupon code for a future purchase.
+191,The customer is inquiring about the shipping status of an order for a blood pressure monitor that has not yet been received.,Check order status,Inquire about international shipping options. | Request express delivery for the product.
+192,The customer is unable to access their account because they lost their phone and forgot their password.,Regain account access,
+193,The customer wants to exchange a pair of sunglasses because they do not fit properly.,Exchange a product for a different size,Request a return label.
+194,The customer is unable to redeem their loyalty reward points for a specific speaker because the website indicates the item is out of stock.,Redeem reward points for a speaker,
+195,The customer wants to cancel an order for a mobile phone because they no longer need it.,Cancel an order,
+196,The customer was overcharged for an external hard disk purchase.,Request a refund for overcharge,The hard disk is not being detected by the computer. | The customer is unable to access the data on the device.
+198,The customer wants to know if there are faster delivery options available for a recently purchased smart watch.,Upgrade the shipping method,
+199,The customer received a printer in a package that was already open and tampered with upon delivery.,Exchange the item for a new one,The customer requested to expedite the shipping process.
+200,The customer wants to return a ceiling fan and receive a refund because the courier who delivered it was rude and unprofessional.,Return product and get refund,Report unprofessional courier behavior.
+201,The customer wants to cancel an order for an oven toaster grill because they no longer need it.,Cancel an order,Inquire about the refund timeline.
+202,The customer is unable to find an option to use an international phone number while trying to create a new account on the website.,Get guidance on account registration,
+203,The customer received a replacement oven toaster grill that is not heating up correctly.,Claim a product warranty,
+204,The customer's recently purchased washing machine is making a loud noise and not cleaning clothes properly.,Exchange the washing machine,
+205,The customer wants to return an electric kettle they recently received and receive a refund.,Return an item for refund,
+206,The customer wants to know when a specific hand blender will be back in stock because it is currently unavailable on the website.,Check product availability,Request an email notification for restock
+207,The customer wants to know when a specific mobile phone that is currently out of stock will be available for purchase.,Check product availability,Inquire about placing an order for an out-of-stock item. | Request instructions on how to sign up for email notifications.
+208,The customer is unable to log in to their account because it has been marked as inactive.,Reactivate the account,Request to be notified before future account deactivations. | Express concern about the lack of warning regarding account deactivation.
+209,The customer was charged a delivery fee and wants to know why their order did not qualify for free delivery.,Clarify delivery fee charges,Inquire about how to qualify for free delivery. | Ask for the specific amount needed to reach the free delivery threshold.
+210,The customer noticed that the price of a sweatshirt differed between the product page and the checkout page.,Explain the price discrepancy,
+211,The customer is unable to complete the verification process for their mobile number and email address during a purchase.,Verify account contact information,
+212,The customer wants to purchase a pair of jeans that is currently listed as out of stock.,Purchase an out-of-stock item,The customer requested information about a similar product. | The customer asked for clarification on a 'temporarily unavailable' status.
+213,The customer's air cooler is not cooling the room effectively and they have lost the physical warranty card.,Request a warranty claim,Inquire about shipping costs for the return.
+214,The customer wants to know the discount amount and the process for using an appliance exchange offer to purchase a new vacuum cleaner.,Inquire about exchange offers,
+215,The customer noticed a price discrepancy for a mobile phone between the company's website and mobile app.,Explain the price difference,Request instructions for downloading and using the mobile app.
+216,The customer wants to know if they can apply an exchange offer discount to an order that has already been placed.,Apply an exchange discount,
+217,The customer is seeking information on how to redeem loyalty points and whether they have an expiration date.,Explain loyalty point redemption,Inquire about the impact of a return on loyalty points.
+218,The customer did not receive an invoice for a recent shoe purchase.,Request a missing invoice,The customer was charged twice for the same purchase.
+219,The customer wants to add a new email address to their account.,Add a new email address,The customer wants to know how to use the new email address to log in.
+220,The customer received a microwave oven instead of the dishwasher they ordered.,Receive the correct item,
+221,The customer is unable to log in to their account on the mobile app using their mobile number.,Help log into account,
+222,The customer wants to return a pendrive because it is not compatible with their device.,Return a purchased item,
+223,The customer noticed unexpected extra charges on their bill for a recently purchased backpack.,Request a refund for charges,
+224,The customer wants to know the status of a refund for a returned external hard disk that has not yet appeared in their account.,Check refund status,
+225,"The customer received two separate deliveries instead of a combined one, and one of the items is missing.",Track a missing delivery,Request a refund for the missing item. | Place a new order for the missing item with a request for combined shipping.
+226,The customer received a computer monitor that has incorrect colors and a blurry image.,Return the item for a replacement,
+227,The customer wants information regarding the delivery process for a recently ordered wristwatch.,Provide delivery information,Confirm the specific delivery method used. | Confirm the steps of the delivery process.
+228,The customer received the wrong model of a mobile phone and wants to exchange it for the correct one.,Exchange a mobile phone,Inquire about additional charges for the exchange.
+229,The customer is unable to track their order and is concerned about a delivery delay for a stroller.,Track an order and expedite delivery,Requesting a refund for the order. | Requesting a gift card for the inconvenience.
+230,The customer is unable to log in to their account because their mobile number and email address require verification.,Verify account contact information,
+231,The customer has not yet received a reimbursement for courier charges following a return of a T-shirt.,Request a refund for shipping fees,
+232,The customer received a faulty smartwatch and wants to return it for a refund.,Return an item for a refund,Requesting instructions on how to reset the device.
+233,The customer is requesting a copy of an invoice for a hand blender purchased a few months ago.,Request a copy of an invoice,
+234,The customer has not received their delivery of an electric kettle despite it being dispatched.,Reschedule the delivery,
+235,The customer is unable to purchase a specific hand blender because the website states it is not available for shipping to their location.,Request an exception to shipping restrictions,
+236,The customer wants to purchase a water purifier but finds the current price too high and is seeking a discount.,Request a discount,
+237,The customer is inquiring about the current status of their coffee maker order.,Check order status,Explain the different order statuses. | Provide information about the product warranty.
+238,The customer wants to return a wristwatch because it does not fit properly and receive a refund.,Request a refund for a return,Inquire about the timeline for receiving a refund. | Inquire about the timeline for receiving an exchange.
+239,The customer has not received a printer that was scheduled to arrive the previous day.,Track a delayed delivery,
+240,The customer received a defective air cooler and wants to exchange it for a working one.,Request a replacement product,The customer is unable to click the cancel button on their account page.
+241,The customer has not received their kitchen chimney order which was scheduled for delivery the previous day.,Track a missing delivery,
+242,The customer wants to know if there are expedited delivery options for a refrigerator they intend to purchase.,Inquire about expedited delivery,Request an estimated delivery date. | Request assistance with placing an order.
+243,The customer wants to know the start date of the warranty for a computer monitor they purchased.,Determine warranty start date,
+244,The customer received a top-loading washing machine instead of the front-loading model they ordered.,Return the incorrect item,
+245,"The customer received a notification that a delivery was attempted, but no one arrived and no further attempt was made.",Schedule a new delivery,
+246,The customer wants to return a baby food product because their child is allergic to it.,Arrange a product return,Inquire about the return fee.
+247,The customer wants to cancel an order for a pair of shoes because they found a lower price elsewhere.,Cancel an order,
+248,The customer wants to purchase an extended warranty for a smart band they previously bought from the website.,Sign up for an extended warranty,
+249,The customer's dishwasher is not cleaning the dishes properly and they have lost their warranty card.,Request a warranty repair,Inquire about obtaining warranty without a card.
+250,The customer's order for a microwave oven has been delayed for two weeks and is currently out of stock.,Get a delivery date,Request to speak with a supervisor. | Request for a resolution to the delay.
+251,The customer contacted support to inquire why a television wall mount was included in their electric kettle order.,Clarify an incorrect item,Inquire about available accessories for the electric kettle. | Ask if a wall mount for the electric kettle is available for purchase.
+252,The customer received a coffee maker that is not brewing correctly and is not working as expected.,Return the product for a refund,
+253,The customer has not yet received a refund in their bank account for a returned electric kettle.,Track a missing refund,Request for a refund reference number.
+254,The customer received a non-functional printer via Cash on Delivery and wants to return it for a refund.,Return an item and get a refund,Requesting reimbursement for courier charges.
+255,The customer wants to return a kitchen appliance that is not working correctly.,Return a defective product,
+256,The customer wants to update the email address associated with their account for a recent order.,Update account email address,
+257,The customer is unable to find the return policy for a sweatshirt purchased from a third-party seller on the website.,Find the seller's return policy,
+258,The customer's repair request for a microwave oven was denied by the service center because they claimed the warranty did not cover the problem.,Request a repair for a microwave,
+259,The customer purchased a juicer/mixer/grinder that is not working properly and wants to exchange it.,Request a product replacement,Inquire about faster delivery options. | Ask about return shipping costs.
+260,The customer's pendrive is not being detected by their computer and they have lost the original warranty card.,Request a warranty replacement,
+261,The customer wants to know how recent changes to the warranty terms affect their coffee maker.,Clarify warranty coverage,Request information about the extended warranty plan. | Request a transfer to the sales team to purchase the extended warranty.
+262,The customer wants to return a backpack because it is too small.,Return an item,Request a refund. | Speak to a supervisor.
+263,The customer received a wristwatch that arrived damaged with poor packaging.,Request a replacement product,The customer complained about the poor quality of the packaging.
+264,The customer received a damaged pram/stroller because the packaging was insufficient during transit.,Request a return and refund,
+265,The customer received an email asking them to ship back a water purifier they recently purchased and wants to know why.,Clarify shipping request,Request a new shipping label.
+266,The customer received a damaged item during shipping and wants to exchange it.,Request a replacement for a damaged item,
+267,The customer's order for a wet grinder has been approved but has not yet been shipped.,Check order status,
+268,The customer wants assistance with the process of placing an order for a washing machine.,Guide the customer through ordering,Inquire about the estimated delivery date.
+269,The customer wants to know the current status of their order for a smart band.,Check order status,Request tracking information for the shipment.
+270,The customer is seeking clarification regarding unexpected charges on their bill for a recently purchased appliance.,Explain and waive charges,Request assistance with the installation process.
+271,The customer is unable to log in to their account because they are not receiving the required verification code via phone or email.,Gain access to account,
+272,The customer wants to understand how the instant cashback offer on their recent wristwatch purchase works.,Explain cashback offer details,Confirm if the offer applies to all wristwatch models.
+273,The customer's water purifier order has not been delivered despite being expected two days ago.,Track a delayed order,The customer wants to expedite the shipping of the order. | The customer wants to speak with a manager.
+274,The customer wants to change the pickup address for a microwave oven order scheduled for the next day.,Change the pickup address,Cancel the current pickup. | Reschedule the pickup for a later date.
+275,The customer is unable to log into their account on a tablet because they do not know how to complete the verification process.,Log into account,
+276,The customer wants to return a wet grinder because it is not working properly.,Return a defective item,The customer wants to know the refund processing time. | The customer is concerned about the return window deadline.
+277,The customer is unable to sign up for an account using their corporate email address because it is being flagged as invalid.,Create a new account,
+278,The customer wants to know if they can pick up their order from a physical store because they will not be available to receive the delivery.,Request information on pickup process,Inquire about the estimated time for the order to arrive at the warehouse.
+279,The customer wants to return an electric kettle because it does not heat water properly and the lid does not fit correctly.,Return a defective product,
+280,The customer wants to know if a specific external hard disk is available for international shipping.,Check product availability,
+281,The customer is unable to log into their account because they exceeded the verification code attempts for a recent purchase.,Reset the verification code,
+282,The customer's order for a pendrive has not arrived by the estimated delivery date.,Expedite the delivery of the order,
+283,The customer wants to know why they are being asked to ship an item they ordered.,Explain shipping requirements,Inquire about the shipping process. | Ask about the estimated delivery time.
+284,The customer has not received their order for a computer monitor despite placing it two weeks ago.,Track the order status,Cancel the order and receive a refund. | Expedite the delivery of the item.
+285,The customer wants to check the confirmation and status of a recently placed order for a power bank.,Check order status,Inquire about the expected shipping timeframe.
+286,The customer received a shirt with the wrong design and wants to exchange it for the correct item.,Exchange a wrong item,
+287,The customer received a backpack that was smaller than the dimensions listed on the website and was of poor quality.,Return the item and get a replacement,
+288,The customer has not yet received a refund for a defective inverter that was returned to the warehouse.,Request a refund,
+289,The customer needs to receive a blood pressure monitor urgently and wants to know if there are faster delivery options available.,Expedite the delivery,Request to speak with a supervisor. | Request to escalate the issue to a senior team member.
+290,The customer wants to return a toy they purchased because it was not what they expected.,Return an item for a refund,Inquire about the return fee. | Ask about the refund processing time.
+291,The customer wants to schedule a pickup for a recently purchased air conditioner.,Schedule a product pickup,Request the address of the nearest store. | Inquire about the requirements for dropping off the item.
+292,The customer received a defective camera and wants to return it for an exchange.,Arrange a return and exchange,Requesting a refund for return shipping charges. | Inquiring about the timeline for the exchange process.
+293,The customer's external hard drive is not working and they need to file a warranty claim but have lost the warranty card.,Claim a product warranty,Inquire about the replacement timeframe.
+294,The customer received an air cooler with broken fan blades and a non-functional motor.,Return a damaged product,Inquire about return shipping costs.
+295,The customer's water geyser is not working and they want to know how to claim the warranty without a warranty card.,Claim a product warranty,
+296,The customer is unable to log in to their account because the verification code they received is not working.,Verify account for purchase,
+298,The customer is inquiring about the return check fee and the status of their refund for a returned blood pressure monitor.,Inquire about return fees,Request to waive the return fee. | Ask for the expected refund timeframe.
+299,The customer has not received a refund for a returned vacuum cleaner.,Track a missing refund,
+300,The customer is confused because the warranty terms for their air conditioner on the company's website do not match the brand's website.,Clarify warranty terms,Request to update the website's warranty information.
+301,The customer is unable to purchase a specific water purifier at their location and wants to know when it will be available.,Cancel order and get refund,The customer is unable to order several other types of appliances and furniture at their location.
+302,The customer wants to change the password for their online account.,Change account password,
+303,The customer wants to verify the confirmation and status of an order placed on the website.,Check order status,Request the tracking number for the shipment.
+304,The customer is looking for information regarding an exchange offer for an air conditioner because they could not find the details on the website.,Get details about an exchange offer,Inquire about the evaluation timeline.
+305,The customer received a backpack that was the wrong color and smaller than expected.,Return the item for a refund,Request a pickup from the customer's location.
+306,The customer received a laptop but has not yet received the invoice required for reimbursement.,Request a copy of the invoice,Confirm the payment method used for the order.
+307,The customer is not receiving the OTP or verification code for a recently purchased computer monitor.,Receive a verification code,
+308,The customer wants to cancel a laptop order because they found a better deal elsewhere.,Cancel an order,
+309,The customer is unable to log into their account because they are unsure how to complete the required mobile number or email verification.,Verify account information,
+310,The customer's order has been stuck at a delivery hub for three days and they need to know the status.,Expedite the delivery,Request for an estimated delivery date. | Request to add a note to the account.
+311,The customer is unable to redeem loyalty reward points for a smart band due to a system error message stating they have insufficient points.,Redeem loyalty reward points,Inquire about the cause of the technical error.
+312,The customer received a defective pair of headphones that have distorted sound and do not provide the advertised noise cancellation.,Return a defective product,The customer wants to avoid paying a return fee for a faulty item.
+313,The customer noticed a discrepancy between the warranty duration listed on the website and the physical warranty card provided with their dishwasher.,Clarify warranty terms,The customer lost the physical warranty card.
+314,The customer received an email requesting they return a recently purchased water geyser and wants to know why.,Clarify return request and get replacement,Requesting instructions on how to return the product. | Inquiring about the timeframe for receiving a replacement.
+315,The customer is looking for faster delivery options for a kitchen chimney to a specific location because the standard delivery time is too slow.,Request faster delivery options,
+316,The customer received a damaged package and experienced unprofessional behavior from the delivery executive.,Request a refund,Report a rude delivery executive. | Request a pickup for the damaged item.
+317,The customer wants to know how many loyalty points they earned from a recent purchase.,Inquire about loyalty points,Learn how to redeem loyalty points. | Find out how to track points balance.
+318,The customer wants to know when a specific pair of shorts will be back in stock because they are currently unavailable.,Check product availability,Request a restock notification.
+319,The customer is unable to select the 'Cash on Delivery' payment option while trying to purchase a shirt on the website.,Enable Cash on Delivery option,
+320,The customer wants to know if a recently purchased speaker includes a wall mount for televisions.,Verify product features,Add a compatible wall mount to the existing order.
+321,The customer received a mixer grinder instead of the wet grinder they ordered.,Exchange the incorrect item,
+322,The customer is unable to access their account to track an order because they are receiving an error message regarding verification code attempts.,Gain access to account,Requesting guidance on how to reset the account password.
+323,The customer is unable to receive the OTP or verification code for their order.,Verify mobile number,
+324,The customer is unable to purchase a specific treadmill because it is shown as unavailable for shipping to their location.,Find an alternative product,Place an order for a different treadmill model.
+325,The customer's sandwich maker is not working correctly and they need to find the warranty information.,Verify warranty status,Request guidance on navigating the website to find warranty details.
+326,The customer noticed that the price they paid for a book was different from the price advertised on the website.,Request a price correction,
+327,The customer was charged more than the listed price for a pair of sunglasses purchased from the website.,Resolve a billing discrepancy,Ensure the billing error does not happen again in the future.
+328,The customer wants to know how to redeem loyalty points and what benefits the program offers.,Explain loyalty program benefits,Inquire about the specific discount value of the earned points.
+329,The customer has not yet received a promised reimbursement for courier charges following a television return.,Track a missing reimbursement,
+330,The customer wants to purchase a specific external hard drive that is currently listed as out of stock.,Find an alternative product,The customer wants to know if the item can be delivered by the weekend. | The customer wants to know about shipping options.
+331,The customer received a package that was open and tampered with upon delivery.,Exchange a damaged product,
+332,The customer is unable to receive a discount on an exchange for a wristwatch because the exchange offer is not applying correctly due to a technical error.,Apply the exchange discount,The customer wants to exchange a malfunctioning wristwatch for a different model.
+333,The customer is unable to log into their account to access an order because they are having trouble with the verification process.,Log into account,
+334,The customer is looking for the return policy for an external hard disk on the website.,Find the return policy,Inquire about the product warranty.
+335,The customer entered the wrong address for their order and needs to update the pickup location.,Update the pickup address,
+336,The customer's sandwich maker is not heating up properly and they want to use the warranty to get a replacement.,Request a product replacement,Inquire about the delivery timeframe for the replacement. | Ask if there is a cost for return shipping.
+337,The customer wants to return a T-Shirt because the size they ordered is too small.,Return an item for a refund,Requesting an explanation of the return fee. | Inquiring about the processing time for the refund.
+338,The customer has not received a refund for a toy they returned several weeks ago.,Request a refund,
+339,The customer is unhappy because their order is taking longer to arrive than the promised next-day delivery.,Expedite the order delivery,
+340,The customer is unable to log in to their account because they are being prompted to verify their mobile number or email address and have not received the verification link.,Request a verification link,
+341,The customer has not received their order for a power bank and wants to know the expected delivery date.,Track an order delivery,Request to apply a discount to the account.
+342,The customer's repair request for a juicer/mixer/grinder was denied by the service center.,Resolve a denied repair request,
+343,The customer is confused because the warranty terms for a blood pressure monitor on the company's website do not match the brand's website.,Clarify warranty terms,The customer wants to know the specific duration of the warranty.
+344,The customer received the wrong product and wants to return it for a refund.,Return an item and get a refund,
+345,The customer wants to know if there is a faster delivery option for an urgent order of a sandwich maker.,Request faster delivery options,Inquire about finding the nearest store. | Request contact details for partner stores.
+346,"The customer wants to return a speaker that stopped working shortly after purchase, despite being outside the standard return window.",Return a defective product,Request an exception to the return policy. | Get guidance on the return process.
+347,The customer received a pair of headphones that were delivered to the wrong address.,Request a redelivery of the item,Request to expedite the delivery.
+348,The customer has not received their order despite being notified that it was out for delivery two days ago.,Track a delayed delivery,Request to expedite the delivery. | Request a refund on shipping charges.
+349,The customer wants to return a sandwich maker purchased via Cash on Delivery and receive a refund because it did not meet their expectations.,Return an item for a refund,
+350,"The customer noticed a discrepancy between the warranty terms on the website and the physical warranty card, and the warranty card appears to be missing.",Resolve warranty information mismatch,The customer is missing the physical warranty card.
+351,The customer wants to update the pick-up address for an order because the website is not functioning correctly.,Update the pick-up address,The customer wants to know the status of their delayed order. | The customer wants to expedite the shipping of their order.
+352,The customer wants to return a smartwatch because it is not syncing with their phone and has poor battery life.,Return a product for a refund,The customer wants to expedite the refund process. | The customer wants to waive the restocking fee.
+353,The customer has not yet received a refund for a returned water purifier.,Request a refund,The customer wants to know the status of the item pickup.
+354,The customer has not received their ordered sandwich maker and wants to know its status.,Check order status,Request to expedite the shipping of the order.
+355,The customer has not received their order even though it was marked as delivered.,Locate and receive missing order,
+356,The customer received a cooktop that is not heating up properly and wants to return it.,Return a defective product,Confirm the refund amount.
+357,The customer is unable to access their account because they lost their phone and forgot their password.,Reset account password,The customer received an 'Invalid credentials' error message. | The customer's account was locked due to multiple failed login attempts.
+358,The customer wants to add a new delivery address to their account and update the shipping destination for a recent order.,Add a delivery address,Change the delivery address for an existing order.
+359,The customer is unable to complete the sign-up process for a new product because the system is not recognizing their corporate email address.,Register a personal email address,
+360,The customer is unable to log into their account because they cannot access the registered mobile number or the verification email required for authentication.,Verify account credentials,
+361,"The customer wants to return a mobile phone with battery issues for a refund, but the request falls outside the standard return window.",Request a refund for a return,Request a replacement for the defective phone. | Request to speak with a supervisor.
+362,The customer is unable to access faster delivery options for their location and needs the item urgently.,Request faster delivery options,The customer inquired about the possibility of canceling their order. | The customer requested a discount on their order.
+363,The customer received a defective juicer/mixer/grinder and wants to return it for a refund.,Return a defective product,Requesting reimbursement for return shipping charges.
+364,The customer is unable to cancel an order online and received the wrong product.,Cancel an order,Requesting guidance on the return process. | Inquiring about return shipping costs.
+365,The customer wants to return a defective Smart Band that is not tracking steps accurately and has poor battery life.,Return a defective product,Requesting instructions on how to reset the device. | Requesting the manufacturer's contact information.
+366,The customer received a blue backpack instead of the black one they ordered.,Exchange an incorrect item,
+367,The customer received a wristwatch that is not working and wants to return it for a refund.,Request a refund,Request to speak to a supervisor.
+368,The customer has not received a confirmation email for an order they placed recently.,Confirm order status,Inquire about the estimated shipping time. | Request clarification on order status definitions.
+369,"The customer is trying to exchange an old phone for a new one, but the expected discount is not being applied to the order.",Apply the exchange discount,
+370,The customer is unable to log in to their account after changing their email address.,Update account email address,
+371,The customer received a dishwasher that is not working correctly and wants to return it for a refund.,Return an item for a refund,
+372,The customer's power bank is not charging their phone correctly and they want to return it.,Return a defective product,
+373,The customer wants to know how to access the warranty details for a microwave oven purchased from the website.,Provide warranty information,Requesting instructions on how to create a website account.
+374,The customer received a vacuum cleaner that is not functioning correctly.,Request a replacement product,Request to expedite the replacement process.
+375,The customer entered the wrong address for a food processor order and needs to change the pickup location.,Change the delivery address,
+376,The customer wants to cancel a recently placed order for a sweatshirt.,Cancel an order,Inquire about the cancellation processing time.
+377,The customer's refrigerator is not cooling properly and is making a strange noise.,Start a warranty claim,
+378,The customer is unable to update the email address associated with their online account.,Update account email address,
+379,The customer was charged an additional delivery fee that they were not informed about during the checkout process.,Waive the extra charge,
+380,The customer is unhappy because faster delivery options are unavailable for their location despite their need for urgent delivery.,Expedite the delivery,Request for the estimated delivery date.
+381,The customer noticed that the television they purchased did not include a wall mount.,Add a wall mount to the order,
+382,The customer is unable to select the Cash on Delivery payment option for a specific product they wish to purchase.,Enable Cash on Delivery payment,Inquire about the security of the payment gateway.
+383,The customer is unable to click the 'Cancel' button for a recently purchased smart watch.,Cancel a purchase,The customer wants to know if they have to pay for shipping.
+384,The customer is unable to log into their account because they forgot their password and their account is locked.,Unlock account and reset password,
+385,The customer has not received their sunglasses and the tracking information has not been updated for several days.,Obtain courier contact information,
+386,The customer's order for a hand blender has not been delivered as expected.,Cancel order and get refund,Request to speak with a more experienced agent.
+387,The customer wants to return a printer because it is not compatible with their computer.,Return an item and get a refund,Inquire about the refund timeline. | Request instructions on how to return the item.
+388,The customer wants to arrange a pickup for a coffee maker that arrived damaged.,Arrange a return pickup,The customer wants to ensure the replacement item is properly packaged and handled during shipping.
+389,The customer wants to exchange a pair of jeans for a different size because the original pair does not fit well.,Exchange an item,The customer is unable to print a return shipping label. | The customer does not have a printer at home.
+390,The customer is unable to get their new computer monitor to display an image on their laptop despite following the instructions.,Get help installing the monitor,
+391,The customer wants to cancel an order for an inverter because they found a better deal elsewhere.,Cancel an order,
+392,The customer wants to deactivate their account because they are dissatisfied with the quality of the shorts they purchased.,Deactivate account and request refund,The shorts do not fit properly. | The color of the shorts is fading after washing.
+393,The customer is unsatisfied with a purchased camera due to lens issues and poor photo quality.,Return the item for a replacement,
+394,The customer is having difficulty assembling a vacuum cleaner because the provided instructions are unclear.,Get help with assembly,
+395,"The customer's order for a power bank is marked as delivered, but they are unable to locate the package.",Request a replacement item,
+396,The customer received a pair of shorts that do not fit correctly and wants to exchange them.,Request a return and replacement,
+397,The customer is unable to log into their account because the password is being rejected and the account is locked.,Reset the account password,Inquire about the requirement for an account to shop on the website. | Ask for instructions on how to create a new account.
+398,The customer wants to purchase an extended warranty for a coffee maker they bought from the website.,Purchase an extended warranty,Inquire about the duration of the extended warranty. | Ask if additional information is required after purchase.
+399,The customer wants to add a new delivery address to their account for a recent purchase.,Add a delivery address,Change the delivery date for an order.
+400,The customer is unable to log into their account because they are unsure how to complete the required mobile number or email verification.,Help log into account,The customer wants to know how to link their mobile number to their account.
+401,The customer has not yet received a refund for a returned ceiling fan paid for via Cash on Delivery.,Request a refund status update,Request to expedite the refund process.
+402,The customer has not received a refund for a returned item paid for via Cash on Delivery.,Request a refund and reimbursement,The customer was not reimbursed for courier charges. | The customer wants an explanation for the processing delay.
+403,The customer is unhappy because their order has not arrived within the expected timeframe and they believe the shipping fees are too high.,Resolve delivery delay and shipping costs,Requesting a refund or reduction of delivery charges.
+404,The customer's repair request for a damaged DSLR camera was denied because the damage was not covered under warranty.,Understand the denial and arrange repairs,Inquire about the repair duration.
+405,The customer is unable to log into the mobile app using their registered mobile number.,Fix a login error,
+406,"The customer's oven toaster grill stopped working after a month of use, and their repair request was denied by the service center due to alleged physical damage.",Resolve a denied repair request,
+407,The customer has not received their order of an electric kettle which was scheduled for delivery the previous day.,Request a replacement item,
+408,The customer wants to update the email address associated with their order.,Change the account email,
+409,The customer has not received their order even though the status indicates it was out for delivery.,Track and expedite delivery,
+410,The customer wants to know why their order for a camera does not qualify for free delivery.,Explain delivery eligibility,Request free delivery for the product.
+411,The customer needs to update the delivery address for a power bank because they moved and forgot to update their information before placing the order.,Change the delivery address,Request the address of the courier's office for item pick-up.
+412,The customer is unable to track their order for an external hard disk.,Track an order,Request for courier contact details. | Request to apply a discount to the account.
+413,The customer received a tablet that is not working correctly and wants to return it for a refund.,Request a refund,The customer wants the refund to be processed immediately. | The customer wants to speak with a supervisor or manager.
+414,The customer received a defective air cooler and wants to return it for a refund.,Return a defective product,Inquire about reimbursement for courier charges.
+415,The customer has not received a refund for a returned coffee maker despite the return being made two weeks ago.,Request a refund status update,
+416,The customer wants to know how to receive an instant cashback offer on a sandwich maker they are planning to purchase.,Explain how to redeem cashback,
+417,The customer received a kitchen chimney that arrived damaged and wants to know the replacement process.,Request a product replacement,Inquire about the delivery timeline for the replacement. | Ask if any documentation is required for the return.
+418,"The customer received a notification that their order was delivered, but it was sent to the wrong address.",Redeliver the order to the correct address,
+419,The customer received the wrong baby food jar and wants to exchange it for the correct item.,Exchange a received item,Request to expedite the shipping of the replacement item.
+420,The customer wants to update the email address associated with their online account because they changed email providers.,Update account email address,
+421,The customer is looking for information regarding the warranty details and coverage for a food processor they purchased.,Provide warranty information,Requesting the process for making a warranty claim. | Requesting contact details for the customer support team.
+422,The customer needs assistance with the installation of a remote-controlled toy they purchased.,Schedule a product installation,Inquire about warranty impacts of professional installation. | Request information on installation costs.
+423,The customer received a faulty blood pressure monitor that is not working correctly.,Request a replacement or refund,Troubleshoot the faulty device.
+424,The customer received a microwave oven that is not heating food and wants to exchange it.,Request a product replacement,The customer is unable to click the cancel button on the return page.
+425,The customer received a vacuum cleaner that is not working correctly and wants to return it for a refund.,Return an item and get a refund,Inquire about the refund method.
+426,The customer wants to know if having the company install their purchased jeans would affect the product's warranty.,Inquire about warranty terms,
+427,The customer has not received the invoice for a recently ordered item which is needed for a reimbursement process.,Request the missing invoice,
+428,The customer wants to check the confirmation and status of a recently ordered printer.,Check order status,
+429,The customer was charged for delivery even though they expected it to be free.,Explain delivery charges,Inquire about the minimum order value for free delivery. | Ask how to qualify for free delivery.
+430,The customer wants to know the current status of their recent purchase.,Confirm order status,Request an estimated delivery date.
+431,The customer noticed that the same pair of shoes are listed at different prices on different pages of the website.,Explain the pricing discrepancy,Request to have the sale price reflected on the search results page.
+432,The customer is unable to see updated tracking information for a laptop purchase and wants to know the current status of the delivery.,Track an order,Requesting a specific delivery date.
+433,The customer received a package that was already open and tampered with upon delivery.,Exchange the item for a new one,The customer wants to expedite the shipping process.
+434,The customer was charged a delivery fee for a dishwasher and wanted to know why it did not qualify for free delivery.,Explain delivery charges,Inquire about free delivery criteria. | Request options to save on delivery costs.
+435,The customer is unable to log in to their account and needs to reactivate it to use their purchased induction cooktop.,Reactivate the user account,
+436,The customer wants to arrange a pickup for a speaker they no longer need.,Initiate a product pickup,The customer wants to receive a refund as soon as possible.
+437,The customer is unable to sign up for a product because the system is rejecting their corporate email address as invalid.,Fix account registration error,
+438,The customer wants to return a pair of shorts that do not fit.,Return an item for a refund,The customer wants to waive the return fee. | The customer wants to speak to a supervisor.
+439,The customer wants to update the email address associated with their account.,Update account email address,
+440,The customer has not received an invoice for a water purifier purchased from the website.,Request a missing invoice,
+441,The customer wants to return a shirt because it does not fit correctly.,Return an item,Inquire about returning freebies.
+442,The customer's repair request for a malfunctioning baby food maker was denied because the company claimed the damage was caused by misuse.,Request a repair or replacement,
+443,The customer is having difficulty installing the lenses and camera body of a recently purchased DSLR camera.,Get help with camera installation,Inquire about who is responsible for the installation.
+444,The customer wants to know if they can exchange a recently purchased food processor for another model.,Inquire about exchange offers,Request a better deal on the original product. | Request to speak with a manager.
+445,The customer received a kitchen chimney that was damaged during shipping and wants to return it for a refund.,Return a damaged product,
+446,The customer wants to know the available refund options for a recently canceled order.,Inquire about refund methods,Request a refund in cash. | Confirm the total refund amount.
+447,The customer is unsure how to place an order for a camera on the company's website.,Help place an order,
+448,The customer is unable to log into the mobile app using their mobile number to place an order.,Log into the mobile app,
+449,The customer received a water purifier that was not filtering water correctly and had a negative experience with the delivery person.,Report a delivery issue and troubleshoot a faulty product,The customer wants to report the courier's rude and unprofessional behavior. | The customer wants to report that the water tastes bad.
+450,The customer's microwave oven is not heating food properly and the timer is not working.,Claim a warranty,The oven timer is not working.
+451,The customer wants to deactivate their account because a recently purchased wristwatch is not working correctly.,Deactivate the user account,The customer requested a return for a faulty wristwatch.
+452,The customer wants to know the warranty details for their blood pressure monitor but does not have their order number.,Check warranty information,
+453,The customer wants to know how recent changes to the warranty terms will affect their previously purchased air conditioner.,Clarify warranty terms,Inquire about the process for making a future warranty claim.
+454,The customer wants to know if they are required to create an account to purchase an item from the website.,Clarify account requirements,Inquire about the information needed to create an account.
+455,The customer is inquiring about the current status of an order placed on the website.,Check order status,
+456,The customer's order was delivered to the wrong address and they have been unable to reach support.,Arrange for correct delivery,The customer wants the item delivered by a specific time for their business.
+457,The customer is unable to receive a verification code for their vacuum cleaner purchase despite multiple attempts.,Receive a verification code,
+458,The customer is concerned about a lack of updates regarding the delivery status of their recent order.,Get an order status update,
+459,The customer's recently purchased external hard disk is not working correctly.,Request a refund,Request a partial refund as compensation.
+460,The customer wants to know if there are faster delivery options available for a recently ordered backpack.,Upgrade to expedited delivery,
+461,The customer wants to know if the warranty for their water geyser starts from the date of purchase or the date of installation.,Clarify warranty start date,Request information on extending the warranty. | Inquire about the process for purchasing an extended warranty.
+462,The customer received a microwave oven with damaged packaging that does not function.,Return the item and get a refund,
+463,The customer is inquiring about the delivery status and process of a recently purchased air conditioner.,Check order delivery status,Inquire about the lack of a shipping confirmation email.
+464,The customer noticed unexpected shipping and handling charges on their recent purchase that were not disclosed during the checkout process.,Request a refund for hidden charges,
+465,The customer is looking for information regarding international shipping for a specific vacuum cleaner.,Inquire about international shipping,Requesting alternative vacuum cleaner models that meet specific requirements. | Seeking product links via email.
+466,The customer did not receive the invoice for an inverter they purchased from the company.,Request a missing invoice,
+467,The customer is not receiving the verification code via mobile number or email for their camera order.,Receive a verification code,Cancel the current order. | Place a new order.
+468,The customer wants to find the warranty details for a laptop they recently purchased from the website.,Retrieve warranty information,The customer needs help navigating the website to find the orders section.
+469,The customer noticed a discrepancy between the warranty terms listed on the website and the physical warranty card provided with their purchase.,Resolve warranty term mismatch,The customer misplaced the physical warranty card.
+470,The customer received a damaged and torn diaper from a recent order.,Return a damaged item,Report a rude courier executive. | Inquire about the refund processing time.
+471,The customer wants to confirm the status of a recently placed order for a backpack.,Confirm order status,Request product dimensions.
+472,The customer wants to arrange a pickup for a television they ordered.,Schedule a product pickup,
+473,The customer wants to add a new delivery address to their account for a recent purchase.,Add a delivery address,
+474,The customer wants to know why they were charged a delivery fee when they believed they qualified for free shipping.,Explain delivery charges,
+475,The customer wants to claim an instant cashback offer on a recently placed order for a kitchen chimney.,Claim a cashback offer,Inquire about the cashback amount. | Ask about the terms and conditions of the offer.
+476,The customer is unsure whether the baby food they purchased requires installation or comes ready to use.,Clarify product assembly requirements,Inquire about who is responsible for installation if it were required.
+477,The customer wants to know how a recent change to the website's warranty terms affects the product they recently purchased.,Clarify warranty coverage,
+478,The customer noticed a discrepancy between the warranty duration listed on the website and the physical warranty card received for a ceiling fan.,Correct the warranty duration,
+479,The customer has not received their order in time for a deadline and wants to receive it sooner.,Expedite the shipping,Check product availability in another country. | Request a refund.
+480,The customer wants to know the current status of their order for a hand blender.,Check order status,Explain the meaning of different order statuses. | Inquire about shipment tracking options.
+481,The customer has not received a confirmation email for a recently placed order.,Confirm order status,Request an estimated delivery date.
+482,The customer's blood pressure monitor is malfunctioning because it provides inaccurate readings and sometimes fails to turn on.,Exchange the faulty product,
+483,The customer received a damaged speaker and wants to return it for a replacement.,Request a replacement product,Request to expedite the replacement process.
+484,The customer wants to understand the procedure for returning a recently purchased water geyser.,Explain the return pickup process,
+485,The customer's smartwatch order has not been shipped despite paying for expedited shipping and expecting delivery today.,Track order status,Request a refund for the shipping fee.
+486,The customer received a defective printer that produces smudged and blurry prints.,Return the product for a refund,Request reimbursement for courier charges.
+487,The customer's power bank has reached the local hub but has not been sent out for delivery as expected.,Track and expedite delivery,Request a refund for the delivery delay.
+488,The customer wants to know how many loyalty points they earned from a recent tablet purchase and how to redeem them.,Inquire about loyalty points,Determine if points can be used for any product on the website.
+489,The customer noticed unexpected charges on their order and wants to know why they were applied.,Explain charges and request refund,Request a refund for the shipping and handling fee.
+490,The customer is unable to sign up for a product on the website because their international phone number is being flagged as invalid.,Resolve sign-up registration error,
+491,The customer is unable to log into their account because they received an error message stating they exceeded the number of attempts to enter a verification code.,Reset the verification code,
+492,The customer is unable to log into the mobile app using their mobile number.,Resolve login issues,Requesting instructions on how to log in using an email address.
+493,The customer lost the warranty card for a television purchased from the website and wants to know if they can still claim the warranty.,Obtain a warranty replacement,Request to be transferred to the customer support center.
+494,The customer noticed different prices for the same book title on the website and wants to know why there is a discrepancy.,Explain the pricing difference,
+495,The customer wants to return a sweatshirt because it does not fit properly.,Process a product return,The customer reported a rude and unprofessional experience with a courier executive.
+496,The customer wants to add a new delivery address to their account for a purchase.,Add a new delivery address,The customer wants to know how to change the default delivery address. | The customer wants to know how to delete an existing delivery address.
+497,The customer is inquiring about the delivery status and process for a recently placed order.,Check order delivery status,Inquire about package tracking options.
+498,The customer received a diaper in the wrong size and wants to return it for a refund.,Request a refund,
+499,The customer is inquiring about the status of a refund for a returned item.,Check refund status,
+500,The customer is unable to combine orders from different sellers into a single delivery to save on shipping costs.,Combine multiple orders for delivery,Cancel the placed orders. | Inquire about the refund timeline.
+501,The customer wants to know why they were asked to return a pair of shorts they purchased from the website.,Explain the return request,Inquire about the specific manufacturing defect. | Request instructions on how to return the item.
+502,The customer has not received a refund for an inverter that was supposed to be processed a week ago.,Request a refund status update,
+503,The customer received a wet grinder that is malfunctioning because it makes a strange noise and the blades do not rotate.,Return and replace a product,
+504,The customer noticed that the same T-shirt is listed at different prices on different pages of the website.,Explain price discrepancies,Explain how discount coupons work. | Inquire if multiple coupons can be used on one product.
+505,The customer wants to know the purpose and process of verifying their mobile number and email address after receiving a request from the company.,Explain verification requirements,Inquire about the consequences of not verifying account information.
+506,The customer is unable to log in to their account using their mobile number on the mobile app.,Fix login issues,
+507,"The customer received a refrigerator that was delivered in an open, tampered, and damaged package.",Exchange the damaged item,
+508,The customer is unable to log in to their account because they received an error message stating they exceeded the number of attempts to enter a verification code.,Unlock the account,Inquire about steps to take if the login issue recurs.
+509,The customer's recently purchased speaker has poor sound quality and frequently disconnects from their phone.,Verify warranty coverage,Requesting guidance on the product registration process. | Inquiring about the duration of the warranty period.
+510,The customer's order for baby food has not been delivered after two weeks.,Track a delayed order,Cancel the order and receive a refund. | Get an estimated delivery time.
+511,The customer wants to register a recently purchased blood pressure monitor for warranty benefits.,Register a product warranty,
+512,The customer received a vacuum cleaner that is not picking up dust and debris correctly.,Exchange a defective product,
+513,The customer is unable to log into the mobile app using their registered mobile number despite attempting to reset their password.,Resolve login issues,
+514,The customer is confused by two different prices listed for the same product on the website.,Clarify product pricing,
+515,The customer received a water geyser that was damaged and poorly packaged.,Request a refund,The customer wants to know the processing time for the refund.
+516,The customer wants to return a defective hand blender and receive a refund.,Return an item for refund,
+517,The customer is unable to update the pickup address for an item on their order through the website.,Change the pickup address,Request to speak with a supervisor. | Request for expedited delivery of the new order.
+518,The customer is unable to log into the mobile app using their mobile number to make a purchase.,Fix login issues,
+519,The customer wants to purchase an extended warranty for their inverter.,Purchase an extended warranty,
+520,The customer is unsure whether they are responsible for installing their new tablet or if the brand is responsible.,Guide through the installation process,
+521,The customer's order has been sitting at the nearest hub for two days and has not been sent out for delivery.,Expedite the delivery of the order,
+522,The customer wants to find the contact information for the courier service provider associated with a purchased item.,Obtain courier contact details,
+523,The customer's pendrive is not working and they do not have their warranty card to file a claim.,Claim a product warranty,The pendrive does not show up when plugged into a computer.
+524,The customer wants to know more information about the delivery process for a recent order of sunglasses.,Inquire about delivery process,Ensure the item arrives in good condition.
+525,The customer wants to confirm their order for a sweatshirt and receive tracking information.,Confirm order and track shipment,Inquire about the expected delivery date.
+526,The customer is having difficulty installing a vacuum cleaner they purchased from the website.,Get help with installation,Inquire about who is responsible for the product installation.
+527,The customer wants to return a T-Shirt that does not fit correctly and receive a refund.,Return an item for a refund,
+528,The customer is unable to receive verification codes for their mobile number and email address while trying to place an order.,Receive verification codes,
+529,The customer's order for a hand blender has not arrived and is delayed in transit.,Expedite the delivery of the order,
+530,The customer noticed inconsistent pricing for the same water purifier model across different pages on the website.,Explain the price discrepancies,
+531,The customer is unable to reactivate their account and cannot log in even after resetting their password.,Reactivate the account,The customer wants to send a password reset link to a different email address.
+532,The customer wants to return a computer monitor because it is displaying incorrect colors and the resolution is not as advertised.,Return a defective product,
+533,The customer wants to know the start date and duration of the warranty for a recently purchased water purifier.,Inquire about warranty details,
+534,The customer wants to return a kitchen chimney because it is defective and not as described.,Return a purchased product,Request to waive the return fee.
+535,The customer has not received a sweatshirt that was marked as out for delivery yesterday.,Track a missing package,
+536,The customer is having trouble with the mobile number and email verification for their new computer monitor.,Verify account contact information,
+537,The customer's order for a backpack has not been shipped despite being approved a week ago.,Check order status,Inquire about the cause of the shipping delay.
+538,The customer is unable to log into their account on the mobile app using their mobile number.,Log into the account,
+539,The customer is unable to have a specific smart band shipped to their location with fast delivery.,Expedite the product delivery,
+540,The customer received an air cooler in a package that was open and tampered with upon delivery.,Request a replacement product,
+541,The customer is unable to update the email address associated with their account because the new email is already linked to another account.,Update account email address,The customer forgot the login details for an old account.
+542,The customer wants to know the requirements and process for creating an account to purchase a water purifier.,Explain account creation process,Inquire about delivery timeframes. | Ask about available discounts or promotions.
+543,The customer wants to know if they can get expedited delivery for a pair of headphones they intend to purchase.,Request expedited delivery options,
+544,The customer wants to know the availability and status of a food processor they ordered for international shipping.,Check order status,Request to expedite the shipping process. | Request to cancel the order and receive a refund.
+545,The customer received a water geyser that is not working and wants to return it for a replacement.,Return a faulty product,Inquire about faster delivery options for the replacement.
+546,"The customer received a notification that a delivery was attempted while they were away, but the package was not redelivered as expected.",Arrange a redelivery attempt,
+547,The customer is seeking clarification on why they were asked to verify their mobile number and email address after purchasing a television.,Explain the verification process,
+548,The customer received a faulty laptop that is not functioning correctly and wants to return it.,Request a refund,Request reimbursement for courier charges.
+549,The customer wants to change the pickup address for a backpack they recently ordered.,Update the delivery location,
+550,The customer wants to return a faulty inverter that is not working correctly.,Return a faulty product,Requesting a waiver of the return fee. | Asking for confirmation on the refund timeline.
+551,The customer is unable to log into their account because they received an error message regarding exceeding the number of verification code attempts.,Unblock the account,
+552,The customer's order for a pendrive has not been delivered by the expected date.,Track and expedite a delivery,Request compensation for the shipping delay.
+553,The customer wants to return a kitchen chimney because it is not compatible with their kitchen setup.,Initiate a product return,Inquire about the refund amount.
+554,The customer wants to return a pair of shoes because they are too tight and exchange them for a larger size.,Exchange shoes for a larger size,Inquire about the next steps in the return process. | Request the agent to initiate the return process.
+555,The customer has not yet received a refund for a pair of jeans that were returned due to being the wrong size.,Request a refund status update,
+556,The customer received a printer that is not working correctly and wants to return it for a refund.,Return a product for a refund,
+557,The customer wants to return a coffee maker they recently purchased and is looking for expedited shipping for the return.,Return a purchased item,Inquire about faster delivery options for returns.
+558,The customer is looking for the warranty details of a water geyser purchased from the website.,Retrieve warranty information,Inquire about warranty coverage. | Ask about the warranty claim process.
+559,The customer is inquiring about loyalty points earned from a recent diaper purchase.,Inquire about loyalty points,Explain how to redeem points.
+560,The customer wants to know the status and delivery date of a recently placed order for a sandwich maker.,Confirm order status and delivery,
+561,The customer is unable to reactivate their account despite attempting to reset the password.,Reactivate the account,
+562,The customer is unable to reactivate their account for their tablet.,Reactivate the account,
+563,The customer wants to know if they are required to create an account to purchase an item from the website.,Clarify account requirements,
+564,The customer's recently purchased computer monitor stopped working and the service center denied a repair request due to alleged physical damage.,Request a return and refund,Inquire about the refund processing time.
+565,The customer received an email requesting they return a recently purchased vacuum cleaner and wants to know the reason for this request.,Explain the return reason,Request instructions on how to proceed with the return process.
+566,The customer was charged an extra amount for a food processor that was not included in the original price.,Request a refund for overcharge,Confirm the timeline for the refund.
+567,The customer is unable to find faster delivery options for a washing machine purchase in their location.,Request faster delivery options,Request a discount for the inconvenience.
+568,The customer wants to return a defective electric cooker that is not heating properly and has a faulty temperature control.,Initiate a product return,Inquire about the refund timeline.
+569,The customer received a faulty inverter and wants to return it for a replacement.,Request a product replacement,Inquire about faster delivery options for the replacement. | Confirm the timeline for receiving the replacement inverter.
+570,The customer received a sandwich maker that is not heating up correctly and is not toasting the bread.,Return the item for a refund,
+571,The customer wants to cancel an order for a dishwasher that was placed recently.,Cancel an order,
+572,The customer wants to add a new delivery address to their account for a recent order.,Add a new delivery address,
+573,The customer's air conditioner stopped working properly and is not cooling correctly.,Troubleshoot the malfunctioning appliance,The customer wants to return or exchange the item.
+574,The customer wants a price adjustment or discount because the price of an item they recently purchased has decreased.,Request a purchase discount,Request to apply store credit to the account.
+575,The customer wants to return a mobile phone because it was delivered in the wrong color.,Return a product,Inquire about faster return shipping options. | Request guidance on the return process.
+576,The customer wants to know how to schedule a pickup for a recently purchased computer monitor.,Explain the pickup scheduling process,Inquire about the timeframe for scheduling a pickup.
+577,The customer wants to return a sweatshirt that does not fit and receive a refund.,Process a return and refund,Requesting an explanation of the return check fee. | Inquiring about the timeframe for the refund processing.
+578,The customer wants to know how to use their accumulated loyalty points to purchase an air cooler.,Redeem loyalty points for a purchase,Inquire about the discount amount for points. | Ask how to earn more loyalty points.
+579,The customer received a toaster instead of the water geyser they ordered.,Exchange the incorrect item,Inquire about the delivery timeline for the replacement product.
+580,The customer wants to check the status of their order because they have not received any updates since the confirmation email.,Check order status,Request tracking details.
+581,The customer is having difficulty figuring out how to correctly put on a sweatshirt they recently purchased.,Get help with installation,
+582,The customer wants to know the process for having a stroller picked up from their home.,Inquire about pickup process,Request information on tracking the pickup status.
+583,The customer wants to change the pickup address for an order that is already in transit.,Update the delivery address,
+584,The customer wants to confirm the status of a recently placed order for a wet grinder.,Confirm order status,Inquire about the estimated delivery date.
+585,The customer is confused as to why they received an email asking them to ship their baby food order.,Clarify shipping requirements,Inquire about the expected delivery date.
+586,The customer has not received their order of shorts which was scheduled for delivery the previous day.,Track a missing order,Inquire about the refund amount. | Ask about the refund processing time.
+587,The customer is unable to create a new account on the website using a corporate email address.,Create a new account,Inquire about using a personal email for registration.
+588,The customer's order for a kitchen chimney did not arrive on the scheduled delivery date despite the customer being home.,Arrange for faster delivery,
+589,The customer noticed that the same wristwatch is listed at different prices on the website and wants to know why.,Explain price discrepancies,Inquire about product quality differences. | Request a discount on a specific item.
+590,The customer is unable to log into their account to track an order after changing their email address.,Update account email address,Track an order | Reset a locked account password
+591,The customer received a faulty electric kettle that does not heat up properly.,Request a replacement product,
+592,The customer received a computer monitor that is not working correctly because the display is blurry and the colors are incorrect.,Exchange the monitor for a replacement,The customer wants to know about faster delivery options. | The customer wants to know the charges for expedited shipping.
+593,The customer received a faulty induction cooktop and wants to exchange it for a new one.,Request a product replacement,Inquire about the return process. | Ask about the delivery timeline for the replacement.
+594,The customer is unable to receive a verification code or OTP while trying to purchase a product on the website.,Receive a verification code,Inquire about the warranty period for a hand blender. | Inquire about what the warranty covers.
+595,The customer wants to know when a specific out-of-stock washing machine will be available for purchase.,Inquire about product availability,Request to place a backorder for an unavailable item. | Inquire if the price of the item will change when it returns to stock.
+596,The customer is having difficulty installing a stroller they purchased from the website because the provided instructions are unclear.,Get help with installation,The customer is specifically struggling to attach the wheels to the frame.
+597,The customer is unable to log into their account because they exceeded the number of attempts to enter the correct verification code.,Gain access to account,
+598,The customer is unable to see an instant cashback discount being applied to their order for a pendrive.,Apply the cashback discount,
+599,The customer is unable to purchase a specific wristwatch because it is out of stock at their location and online.,Obtain the specific wristwatch,Request to speak with a supervisor. | Request for a discount on a different product.
+600,The customer is unable to complete a purchase because they are having trouble with the account verification process and the payment is not going through.,Complete a purchase,The customer is unsure how to use the verification code. | The payment is failing to process.
+601,The customer needs to update the pick-up address for an order because they will be out of town.,Change the delivery address,
+602,The customer purchased a pendrive that is not being detected by their laptop despite trying multiple devices and troubleshooting steps.,Exchange the defective product,
+603,The customer noticed an unexpected additional charge on their credit card statement for a water purifier purchase.,Request a refund for charges,Request a discount code.
+604,The customer is unsure how to log in to the mobile app using their mobile number.,Explain the login process,
+605,The customer wants to know if there have been any changes to the warranty terms for an air cooler they recently purchased.,Inquire about warranty terms,
+606,The customer wants to know the status of a refund for a returned wristwatch.,Check refund status,
+607,The customer wants to know why their refrigerator order did not qualify for free delivery.,Explain delivery eligibility,Request information about white glove delivery. | Inquire how to add white glove delivery to an existing order.
+608,The customer has not received their water purifier despite paying for expedited shipping.,Track a delayed shipment,Requesting a refund for extra delivery charges.
+609,The customer's headphones are no longer working and they want to initiate a warranty claim.,Claim a product warranty,
+610,The customer is unable to find a fast delivery option for an external hard disk to their remote location.,Find faster delivery options,Inquire about checking nearby store stock.
+611,The customer is having difficulty installing a recently purchased food processor and is concerned about damaging the product or voiding the warranty.,Get help with installation,
+612,The customer is unable to log in to their account because they are being prompted to verify their mobile number and email address.,Guide through the verification process,
+613,The customer has not yet received a refund for a returned item paid for via Cash on Delivery.,Request a refund status update,Request to expedite the refund process. | Request confirmation that the refund was initiated.
+614,The customer's order for a kitchen appliance was not delivered on the expected date.,Expedite the delivery,
+615,The customer is unable to log in to their account because they are being prompted to verify their mobile number and email address.,Verify account contact information,
+616,The customer is unable to have a specific shirt shipped to their location.,Ship a specific item,Request faster delivery options.
+617,The customer noticed that the price of a headphone they recently purchased has changed and wants to know why.,Explain the price change,Request a discount or offer to compensate for the price difference.
+618,The customer wants to return a washing machine and the included freebies because they changed their mind.,Initiate a return process,The customer wants to keep the freebies.
+619,The customer noticed a price discrepancy between the current listing for an inverter and the price a friend previously paid.,Explain the price difference,Inquire about obtaining the discounted price. | Ask about current ongoing promotions.
+620,The customer wants to purchase an extended warranty for an oven toaster grill they recently bought online.,Sign up for a warranty,
+621,The customer received a damaged toy and wants to return it for a refund.,Return a damaged item,
+622,The customer is unable to log into their account because it has been deactivated.,Reactivate the account,
+623,The customer wants to know how to determine the start date of the warranty for a pair of headphones purchased from the website.,Determine warranty start date,Inquire about what the warranty covers.
+624,The customer wants to know if an account is required to purchase a food processor and needs help creating one.,Create a new account,
+625,The customer is unable to order a specific refrigerator because it is listed as unavailable for shipping to their location.,Request a shipping exception,Request a notification when the item becomes available. | Inquire about the timeframe for availability.
+626,The customer is unable to click the 'Cancel' button on the return page for a pair of shorts.,Fix a website technical issue,
+627,The customer's refrigerator is not cooling sufficiently and they want to return it for a refund.,Return the product for a refund,
+628,The customer wants to know why their recent order did not qualify for free delivery.,Explain free delivery eligibility,Inquire about the diaper subscription service. | Request instructions on how to sign up for the subscription.
+629,The customer wants to check the status of a kitchen chimney they purchased from the website.,Confirm order status,Confirm courier details. | Confirm the expected delivery date.
+630,The customer's order has not shipped despite being approved a week ago.,Expedite the shipping of the order,The customer wants an explanation for the initial shipping delay.
+631,The customer's order was not successfully delivered because the delivery agent missed it.,Request a redelivery of the order,Request for a specific delivery timeframe. | Request to ensure the delivery issue does not recur.
+632,The customer is unable to cancel a return and replacement process for a washing machine because the cancel button on the website is not working.,Cancel a return and replacement,
+633,The customer noticed a discrepancy between the warranty period listed on the retailer's website and the brand's official website.,Clarify warranty terms,Request for compensation or a discount. | Request for confirmation of the specific warranty period.
+634,The customer is unable to log in to their account because they do not have access to the mobile number required for verification.,Update the mobile number,
+635,The customer is unable to have a specific air conditioner model shipped to their remote location.,Request faster delivery options,
+636,The customer has not received their order despite paying for express delivery and wants to know the status.,Track a delayed order,Request a refund for delivery charges. | Request regular delivery status updates.
+637,"The customer wants to exchange a recently purchased smart band for a different, more advanced model.",Exchange a product for a different model,Inquire about the restocking date of a specific product. | Request a partial refund for the original purchase.
+638,The customer wants to return a backpack because it is not as spacious as expected and does not meet their needs.,Return an item for a refund,The customer wants to speak to a supervisor.
+639,The customer received a dishwasher that is not cleaning the dishes correctly and wants to exchange it.,Return and replace a product,Inquire about additional fees for the return and replacement.
+640,The customer is confused about the different order statuses displayed on the website.,Explain order status meanings,Clarify the meaning of the pending status.
+641,The customer wants to confirm the delivery status of an oven toaster grill they ordered from the website.,Confirm order status,
+642,The customer wants to cancel an order for a ceiling fan that has already been processed.,Cancel an order,
+643,The customer wants to receive their order of a wet grinder faster than the standard delivery time for an upcoming event.,Expedite the delivery of an order,Cancel the order and issue a refund.
+644,The customer's smartwatch delivery has been delayed for over a week.,Track and expedite delivery,
+645,The customer has not received a refund for a returned item purchased via Cash on Delivery.,Request a refund status update,
+646,The customer is having difficulty installing a sandwich maker they recently purchased.,Get help with installation,
+647,The customer noticed a discrepancy between the warranty terms listed on the website and the physical warranty card provided with their purchase.,Clarify warranty terms,The customer lost the physical warranty card.
+648,The customer is unable to change their account password because the system is not recognizing their current password.,Reset the account password,
+649,The customer's microwave oven was not delivered on the scheduled date due to a delivery partner error.,Arrange a redelivery,Escalate the issue to a supervisor.
+650,The customer's laptop is freezing and has a very short battery life.,Return the laptop for a replacement,
+651,The customer noticed that different prices are being displayed for the same book title on the website.,Report a pricing discrepancy,
+652,The customer wants to update the pickup address for an inverter that is already scheduled for delivery.,Change the pickup address,Request a refund.
+653,The customer is not receiving the one-time password (OTP) required to confirm their order.,Receive a verification code,
+654,The customer is unable to log into their account because they lost their phone and forgot their password.,Reset account password,
+655,"The customer is inquiring about the shipping costs, delivery speeds, and potential extra charges for an oven toaster grill.",Get shipping and pricing information,Inquire about ongoing discounts or offers. | Ask about additional taxes.
+656,The customer received a pack of diapers that were damaged and wet due to poor packaging during shipping.,Request a refund,
+657,The customer's order was not delivered as expected after a failed delivery attempt.,Request a redelivery of the order,Request to expedite the delivery.
+658,The customer received a return check for a laptop and is seeking clarification on the deducted return fees.,Explain and waive return fees,Request to escalate the case to a supervisor.
+659,The customer wants assistance with the process of placing an order for a microwave oven on the website.,Place an online order,
+660,The customer is unable to change the email address associated with their account for a speaker.,Update account email address,
+661,The customer received shoes that do not fit and wants to return them for a refund.,Return items and get a refund,The customer requested to speak with a manager.
+662,The customer wants to cancel an order for a pair of shorts because they found a better deal elsewhere.,Cancel an order,Inquire about the refund timeline.
+663,The customer received a request to return an item they ordered because it is out of stock and wants to know why they cannot keep it.,Clarify return requirements and request instructions,Requesting guidance on how to schedule a return pickup.
+664,The customer's order for a ceiling fan has not been shipped despite being approved a week ago.,Expedite the shipping process,
+665,The customer is unable to verify their mobile number and email address for a recent purchase.,Verify account contact information,
+666,The customer wants to return a blood pressure monitor because it is not providing accurate readings.,Return a faulty product,Inquire about the refund timeline. | Request instructions for the return process.
+667,The customer is unable to log into the mobile app using their mobile number.,Log into the mobile app,The customer needs to create a new account. | The customer needs to reset a forgotten password.
+668,The customer wants to know why their order did not qualify for free delivery.,Explain delivery eligibility,Request to reduce delivery charges. | Inquire about the delivery cost.
+669,The customer has not received a confirmation email for an order they placed on the website.,Confirm order status,Request tracking information for the order.
+670,The customer received a pair of shoes that were damaged and had their initial repair request denied.,Request a refund,
+671,The customer wants to return a laptop and is looking for the fastest possible shipping options.,Return a purchased item,Inquire about same-day or next-day return shipping. | Request instructions on how to initiate the return process.
+672,The customer wants to know if they can use an international phone number to sign up for an account on the website.,Sign up for an account,Learn how to track an order.
+673,The customer received a defective and used inverter that was supposed to be new.,Request a return and refund,Request a replacement product.
+674,The customer is inquiring about a delayed shipment for an order placed two weeks ago.,Track order status,Cancel the order. | Request a full refund.
+675,The customer's order has not arrived in time for an upcoming event and the tracking information has not been updated.,Cancel the order and refund,The customer wants to speak to a supervisor. | The customer wants to know the status of the shipment.
+676,The customer has not yet received a refund for a returned tablet despite it being over ten days since the return.,Track a missing refund,Confirm the refund includes shipping charges. | Inquire about the reason for the delay.
+677,The customer has not received their sweatshirt even though the delivery date has passed.,Request a replacement for a missing order,
+678,The customer noticed that different prices were listed for books with the same title on the website.,Clarify pricing discrepancies,Add a specific book edition to the cart.
+679,The customer is unable to purchase a specific backpack because the website states it is not available for shipping to their country.,Request international shipping for a product,Request links to similar products available for international shipping.
+680,The customer is inquiring about a delay in receiving a refund for a returned electric kettle.,Request a refund status update,
+681,The customer is unable to order an air cooler because it is not available for shipping to their location.,Request a shipping exception,Locate a physical store with the item in stock.
+682,The customer wants to know the delivery charges for an inverter they intend to purchase from the website.,Inquire about shipping costs,Inquire about additional taxes or fees. | Ask about faster shipping options.
+683,The customer did not receive an invoice for a recent purchase of a camera.,Request a missing invoice,
+684,The customer wants to return a sandwich maker because it did not meet their expectations.,Process a return for a refund,Inquire about the refund processing time.
+685,The customer received a dishwasher in a package that was open and tampered with upon delivery.,Request a product replacement,
+686,The customer lost the warranty card for a recently purchased sandwich maker and wants to know if they can still obtain warranty coverage.,Obtain warranty without card,
+687,The customer's electric cooker is not heating up and the light is not turning on.,Claim a warranty repair,The customer lost their warranty card.
+688,The customer noticed that the same product is being sold at different prices on the website.,Explain the price discrepancy,
+689,The customer wants to purchase a specific television model that is currently out of stock.,Request a backorder notification,Inquire about the differences between two television models.
+690,The customer noticed a price difference between two identical laptop models sold by the same retailer and wanted to know the reason.,Explain price discrepancy,Request a discount on a specific laptop model.
+691,The customer is unable to receive a verification code via mobile number or email while trying to purchase an item.,Receive a verification code,
+692,The customer has not received a sweatshirt from an order they placed.,Reschedule the delivery,
+693,The customer is looking for the warranty information for an oven toaster grill they purchased.,Retrieve warranty details,Request a copy of the product manual via email.
+694,The customer received a damaged kitchen chimney that does not work as expected and is having trouble completing the return process.,Return the product for refund or exchange,The return pickup agent failed to show up multiple times. | A local store refused to accept the return drop-off.
+695,The customer is unable to find an international shipping option for a specific sweatshirt on the website.,Find international shipping options,Inquire about the timeline for international shipping expansion.
+696,The customer wants to update the email address associated with their account because they no longer have access to the old one.,Update account email address,
+697,The customer wants to know how many loyalty points they earned from a recent purchase and how the loyalty program works.,Inquire about loyalty points,Explain how to redeem points. | Determine the discount value of specific points.
+698,The customer wants to know about expedited delivery options for a toy they intend to purchase.,Inquire about shipping options,Request information on how to track a package.
+699,The customer wants to know why they are not eligible for free delivery on an induction cooktop.,Explain delivery eligibility,Inquire about a delivery fee discount. | Request information on joining the loyalty program.
+700,The customer is unsure how to complete the purchase of a specific T-Shirt on the website.,Guide through order placement,
+701,The customer is inquiring about the status of a refund for a returned item that has not yet appeared in their account.,Check refund status,Request to expedite the refund process. | Request to speak with a supervisor.
+702,The customer's pendrive is not working and they believe it has a manufacturing defect.,Claim a warranty replacement,
+703,The customer has not received their order despite it being shipped over a week ago.,Track order delivery status,Requesting a refund for shipping costs due to the delay.
+704,The customer needs assistance verifying their mobile number and email address to receive a verification code for an order.,Verify account contact information,
+705,The customer is not receiving the OTP or verification code for their order.,Receive a verification code,
+706,The customer is unable to log in to their account on the mobile app because they received an error message regarding the number of verification code attempts.,Unlock account login access,
+707,The customer is unable to log in to their account because the system is requesting verification of a mobile number or email address that is not on file.,Gain access to account,
+708,The customer received a replacement coffee maker that is not brewing coffee properly.,Claim the warranty,Inquire about the next steps in the process. | Ask about the timeline for receiving a replacement.
+709,The customer has not received their order for a kitchen appliance despite it being over a week since the purchase.,Check order delivery status,
+710,The customer wants to purchase a hand blender but is looking for a discount through an exchange offer.,Inquire about exchange offers,
+711,The customer wants to know the shipping costs and delivery timeframe for a specific ceiling fan.,Inquire about shipping details,
+712,The customer wants to register a recently purchased computer monitor for warranty benefits.,Register a product warranty,Requesting guidance through the registration process due to lack of technical expertise.
+713,The customer is inquiring about the refund timeline for a returned item paid for via Cash on Delivery.,Request refund status information,Request to speed up the refund process.
+714,The customer's order for a power bank has not been delivered by the expected date.,Track a delayed shipment,Request for the reason for the delay. | Request for a tracking number.
+715,The customer wants to know the specific start date of the warranty for a recently purchased speaker.,Confirm warranty start date,
+716,The customer received the wrong model of a hand blender and wants to exchange it for the correct one.,Exchange an incorrect item,
+717,The customer wants to exchange a sweatshirt for a different size because the original item does not fit well.,Exchange an item for a different size,
+718,The customer is unable to log in to their account because it was locked after too many failed verification code attempts.,Unlock the account,
+719,The customer's external hard disk is not working and their repair request was denied due to an alleged claim of mishandling.,Request a replacement device,Dispute the service center's denial of the repair request.
+720,The customer is seeking information on how the loyalty program works and how to redeem earned points.,Explain loyalty point redemption,Inquire about product restrictions for point redemption. | Inquire about the expiration period of loyalty points.
+721,The customer's microwave oven is not heating up and they do not have the warranty card to file a claim.,File a warranty claim,Requesting guidance on the warranty claim process.
+722,The customer is inquiring about the status of an order that has not yet been delivered.,Track an order delivery,Inquire about the shipping charges. | Understand the reasons for the shipping delay.
+723,The customer wants to return an induction cooktop but is unhappy about the associated return fee.,Waive the return fee,
+724,The customer is unhappy because their order was delivered later than the estimated date despite paying for a specific shipping speed.,Complain about delivery delay,Inquire about extra shipping charges.
+725,The customer wants to change their account password and update their shipping address.,Update account information,The customer needs to update their shipping address.
+726,The customer received a damaged stroller and wants to return it for a replacement.,Request a replacement item,Request to expedite the replacement process.
+727,The customer's account was deactivated and they are unable to access it to make a purchase.,Reactivate the customer's account,The customer needs help locating a specific microwave oven. | The customer wants the item added to their shopping cart.
+728,The customer wants to return a blood pressure monitor that arrived damaged and is not functioning correctly.,Return a damaged product,Requesting information on the seller's return policy.
+729,The customer wants to know the delivery charges and shipping options for a specific product they are planning to purchase.,Inquire about shipping costs,The customer wants to know if there is an option for expedited shipping. | The customer wants to know if delivery charges change for a bulk purchase.
+730,The customer wants to return a television because it is the wrong size for their living room.,Exchange a television,
+731,The customer received a vacuum cleaner that has poor suction and is not picking up dirt.,Return the item for a replacement,The customer is unable to click the cancel button on the website.
+732,The customer wants to know the status of their order for an air conditioner.,Check order status,Inquire about the estimated delivery date. | Request the dimensions and weight of the package.
+733,The customer received a smartwatch that is not functioning correctly.,Exchange the defective product,
+734,The customer is unable to access their account because it has been deactivated due to inactivity.,Reactivate the account,The customer wants to reset their password. | The customer noticed that their previous orders and account information are missing.
+735,The customer is unable to purchase a specific refrigerator because the website states it is not available for shipping to their location.,Request a shipping exception,
+736,The customer's replacement dishwasher is not cleaning dishes properly and is making strange noises.,Claim the product warranty,
+737,The customer wants to return a defective electric cooker and receive a refund for a purchase made via Cash on Delivery.,Request a product refund,
+738,The customer wants to return a coffee maker that is not functioning properly.,Return a faulty product,Request to waive the return fee.
+739,The customer's DSLR camera is not focusing properly and is producing blurry images.,Request a replacement or refund,The customer wants to speak to a supervisor. | The customer wants to escalate the issue to the technical team for repair or troubleshooting.
+740,The customer wants to purchase a pendrive but is unsure if they need to create an account to do so.,Create a new account,Check product compatibility with a laptop.
+741,"The customer wants to claim a warranty for a vacuum cleaner that is not picking up dirt as well as it used to, but they have lost their warranty card.",Initiate a warranty claim,Inquire about the duration of the repair or replacement process. | Ask if there are any costs associated with the warranty claim.
+742,The customer wants assistance with the process of placing an order for a television on the website.,Help place an order,Inquire about the delivery timeline.
+743,The customer is unable to receive a one-time password (OTP) for mobile verification despite multiple attempts.,Receive a verification code,The customer is unsure of the email address used for registration.
+744,The customer has not received their order of shoes within the expected timeframe.,Track and expedite an order,
+745,The customer's electric kettle is not working properly and they want to return it for a refund.,Return a product for a refund,Inquire about the refund processing time. | Inquire about the seller's returns policy.
+746,The customer is having difficulty installing a ceiling fan because the instructions are unclear.,Get help with installation,
+747,The customer's food processor is malfunctioning and they want to return it for a refund.,Return an item for a refund,Request to waive a return check fee.
+748,The customer's order of jeans has not been delivered as expected.,Track a delayed delivery,
+749,The customer wants to know how many loyalty points they earned from a recent purchase and how the loyalty program works.,Inquire about loyalty points,Explain how to redeem loyalty points. | Clarify if points can be used on any product.
+750,The customer is unable to log in to their account and needs to reset their password.,Reset the account password,
+751,The customer is unable to locate the invoices for their previous orders on the website and needs them resent because the original emails were lost.,Request to resend invoices,
+752,The customer is unable to track their order for a water purifier and has not received any status updates.,Track an order,
+753,The customer wants to know the details of an exchange offer for a DSLR camera and the specific trade-in value for their old camera.,Inquire about exchange offer,Request an estimate for the trade-in value of an old camera.
+754,The customer's order of headphones is marked as delivered but cannot be found.,Request a replacement for a missing order,
+755,The customer's air cooler has stopped working and they do not have the warranty card to file a claim.,Claim a product warranty,
+756,"The customer is unable to log in to their account because it is still linked to an old, inactive email address.",Update account email address,
+757,The customer is inquiring about the status of a watch order that has been delayed at a delivery hub.,Check order status,
+758,The customer is unable to log into their account because they lost their phone and forgot their password.,Reset account password,
+759,The customer wants to return a faulty kitchen appliance and receive a reimbursement for the courier charges incurred during the return process.,Request a return and reimbursement,The product is not functioning correctly. | The customer wants to receive a refund while keeping the product.
+760,The customer is unable to cancel an order for a mobile phone because the cancel button on the website is not functioning.,Cancel an order,Requesting instructions on how to return a shipped item.
+761,The customer wants to upgrade their order to expedited delivery to receive their sunglasses sooner.,Upgrade delivery speed,Inquire about the express delivery fee. | Confirm the delivery guarantee for express shipping.
+762,The customer has not received their order for an external hard disk which was returned to the warehouse.,Request a re-shipment of the order,The customer was not notified about the missed delivery.
+763,The customer is inquiring about the pricing and available discounts for a specific smart band model.,Inquire about product discounts,The customer wants to know how to redeem the cashback offer. | The customer wants to know if there is a limit on the number of items eligible for the discount.
+764,The customer wants to know if there are faster delivery options available for their order of baby food.,Upgrade to expedited delivery,
+765,The customer wants to know if there are faster delivery options for a computer monitor they intend to purchase.,Inquire about expedited shipping,Request to check the cost of expedited shipping. | Request to place an order with free standard shipping.
+766,The customer is unsure whether they or the brand are responsible for installing a pair of shoes they recently received.,Clarify installation responsibilities,
+767,The customer is inquiring about the status of an order that is stuck in transit and delayed.,Track an order,Requesting an expedited delivery due to urgency.
+768,The customer wants to know how many loyalty points they earned from a recent purchase of a ceiling fan.,Check loyalty points earned,Inquire about how to redeem loyalty points. | Ask about the expiration policy for loyalty points.
+769,The customer is unable to log into their account because they are receiving an error message stating they have exceeded the number of verification code attempts.,Fix account login error,
+770,The customer wants to confirm the status of a recently placed order for a vacuum cleaner.,Confirm order status,Request an estimated delivery date.
+771,The customer wants to understand the details and procedures for picking up an order from the website.,Explain the pickup process,Inquire about what to do if unavailable for pickup. | Ask about the procedure for damaged items during pickup.
+773,The customer has not received their order which was scheduled for delivery the previous day.,Expedite the delivery,
+774,The customer wants to update the email address associated with their account but cannot log in because they no longer have access to the old email.,Update account email address,
+775,The customer has not received a refund for an air conditioner that was returned two weeks ago.,Request a refund,
+776,The customer received a ceiling fan with damaged packaging and bent blades that does not work.,Request a refund,
+777,The customer's printer is not printing clearly because the ink is smudging and the text is illegible.,Claim the product warranty,
+778,The customer wants to deactivate their account and remove a specific product from their order history.,Deactivate account and remove product,
+779,The customer wants to purchase an electric kettle that is currently listed as out of stock.,Purchase an alternative product,Inquire about the price and shipping time of a different model. | Ask about the restocking date of the original item.
+780,"The customer's order shows as delivered, but they are unable to locate the package.",Request a replacement for a missing item,
+781,The customer noticed different prices for the same book on the website and wants to know why.,Explain price discrepancies,
+782,The customer is unable to see the Cash on Delivery payment option for a product they want to purchase.,Request a payment exception,Request guidance on making a credit card payment.
+783,The customer wants to return a television that is not working properly.,Return an item,Request a replacement for the television.
+784,The customer is unable to find faster delivery options for a washing machine and is experiencing shipping restrictions to their location.,Request faster delivery options,Inquire about shipping restrictions to their location.
+785,The customer is unable to select the Cash on Delivery payment option while trying to purchase a computer monitor.,Enable Cash on Delivery payment,
+786,The customer is looking for the warranty information for a smart watch they purchased from the website.,Retrieve warranty details,The customer forgot their login credentials.
+787,The customer has not received their order despite it being marked as delivered.,Request a reshipment of the order,The customer did not receive any delivery notifications or updates.
+788,The customer wants to confirm the status of a recently placed order.,Confirm order status,
+789,The customer is unable to track their shipped order and has not received a tracking number via email.,Track the order,Inquire about what to do if the order does not arrive on time.
+790,The customer wants to know the cost of standard shipping for a pair of shoes they intend to purchase.,Inquire about shipping costs,The customer asked if there is a way to receive free shipping.
+791,The customer is unable to complete a purchase on the website because they are being prompted to create an account and provide additional information.,Create an account and complete a purchase,Requesting guidance on how to create an account. | Seeking clarification on required account details.
+792,The customer is unable to log into their account because they lost their phone and forgot their password.,Gain access to account,
+793,The customer was incorrectly charged for a water purifier installation that was advertised as free.,Request a refund for overcharges,Ensure the billing mistake does not happen again.
+794,The customer noticed a discrepancy between the warranty terms listed on the company's website and the brand's website for a microwave oven.,Clarify and correct warranty terms,
+795,The customer is having difficulty assembling a refrigerator that was delivered in separate parts from different sellers.,Get help assembling the refrigerator,
+796,The customer is having difficulty installing a dishwasher because the manual is unclear and they do not know how to connect the water supply line.,Request assistance with installation,The customer wants to confirm if installation was included in their original purchase.
+797,"The customer received a notification that their water geyser was out for delivery, but it has not arrived after two days.",Investigate the delivery delay,
+798,The customer received the wrong model of a tablet they purchased from the website.,Exchange the incorrect item,
+799,The customer received a defective laptop that will not turn on and is experiencing a technical problem with the website's return process.,Request a replacement for a defective item,The customer is unable to click the cancel button on the website. | The customer wants to know the return policy for defective items.
+800,The customer has not yet received a refund for a returned smartwatch.,Track and receive a refund,Inquire about the reason for the failed refund.
+801,The customer wants to add a new delivery address to their account for baby food.,Add a delivery address,Change the default delivery address to the new one.
+802,The customer wants to add a new delivery address to their account for a recent order.,Add a new delivery address,Set the new address as the default for a specific order.
+803,The customer received a computer monitor that will not turn on despite troubleshooting efforts.,Exchange the defective monitor,
+804,The customer received a baby food packet with torn packaging and spilled contents.,Request a refund for a damaged item,
+805,The customer received a damaged product and has not received a refund for their return and exchange request after two weeks.,Get a refund update,
+806,The customer is unable to have a specific washing machine shipped to their location.,Find and order an alternative product,
+807,The customer wants to return a defective electric cooker because it is not heating up correctly and the online system will not allow them to schedule a pickup.,Return a defective item,Request a refund for the product.
+808,The customer is unable to create a new account on the website using a corporate email address.,Create an account using corporate email,
+809,The customer is having difficulty installing a pair of shorts and wants to know if the installation will affect the warranty.,Get installation guidance,The customer is unable to fit the shorts properly because they are too tight.
+810,The customer wants to know the details regarding the delivery process for a recently placed order.,Inquire about delivery procedures,Request information on shipping notifications. | Ask how to track the package.
+811,The customer is unable to reactivate their account for a wristwatch purchased from the website.,Reactivate the customer account,
+812,The customer noticed a discrepancy between the warranty terms listed on the website and those on the physical warranty card provided with their printer.,Clarify the correct warranty terms,The customer lost the physical warranty card.
+813,The customer has not received their order and is unable to track its status.,Track an order,The customer wants to know the exact delivery date.
+814,The customer wants to check the confirmation and status of an order for a pendrive purchased from the website.,Check order status,Inquire about the shipping date.
+815,The customer wants to return a coffee maker that is not working correctly and receive a refund.,Return an item for a refund,Inquire about return shipping costs.
+816,The customer is unsure how to redeem the loyalty points they earned from a recent purchase.,Explain how to redeem points,Inquire about the discount value of the points.
+817,The customer received a faulty water purifier and wants to return it for a refund.,Return a faulty product,Request a reimbursement for courier charges. | Speak with a supervisor.
+818,The customer received a package that was delivered to the wrong address.,Retrieve and redeliver the package,Request to expedite the delivery process.
+819,The customer wants to purchase an extended warranty for a hand blender they recently bought online.,Purchase an extended warranty,Inquire about warranty coverage and duration. | Ask about the cost of the warranty.
+820,The customer wants to know how to purchase an extended warranty for a mobile phone they recently bought online.,Sign up for an extended warranty,Inquire about the cost of the extended warranty.
+821,The customer received a blood pressure monitor in a tampered package and the device is not working.,Request a product replacement,Inquire about return instructions.
+822,The customer wants to return a vacuum cleaner that is not performing correctly.,Return a purchased product,The vacuum cleaner has weak suction power. | The vacuum cleaner is not picking up dirt properly.
+823,The customer wants to purchase a pair of shorts from the website.,Place an order over the phone,
+824,The customer wants to know how to register a recently purchased hand blender for warranty benefits.,Register a product warranty,Inquire about the warranty period. | Ask what the warranty covers.
+825,The customer noticed that the same pair of shorts are listed at different prices on different pages of the website.,Explain price discrepancies,Request a discount code for a specific page.
+826,The customer wants to return a refrigerator they purchased from the website and receive a refund.,Return a product for a refund,
+827,The customer is unable to click the cancel button on their account to initiate a return for an incompatible product.,Return a product for a refund,The product is not compatible with the customer's laptop.
+828,The customer wants to upgrade to a faster delivery option for a recent purchase because the standard shipping time is too slow.,Upgrade to expedited shipping,
+829,The customer's washing machine was not delivered on the scheduled date.,Reschedule the delivery,
+830,The customer is unable to redeem reward points for a specific product on the website due to an error message.,Redeem reward points for a product,
+831,The customer received a refund check for a returned tablet that was less than the original purchase price.,Explain the refund discrepancy,Explain what a restocking fee is. | Inquire how to avoid restocking fees in the future.
+832,The customer's electric cooker is not heating up correctly and they want to exchange it for a new one.,Get a replacement product,Inquire about the timeframe for processing a return and refund.
+833,"The customer's dishwasher is not cleaning dishes properly and is not draining correctly, and their repair request was denied by the service center.",Troubleshoot the dishwasher issue,
+834,The customer was charged for shipping on an order they believed qualified for free delivery.,Explain shipping charges,Inquire about qualifying for free delivery
+835,The customer received a speaker that does not produce any sound despite being turned on and connected to a device.,Return a defective product,Inquire about the duration of the return process.
+836,The customer is unable to change their account password despite following the provided instructions.,Change account password,
+837,The customer is unable to receive a verification code via email or mobile to complete a purchase.,Receive a verification code,Place an order manually.
+838,The customer is inquiring about the status of a return and exchange order and the delay in receiving a refund.,Check return and refund status,
+839,The customer received a package but noticed that the invoice was missing.,Request a copy of the invoice,
+840,The customer is unable to reactivate their account to make a purchase.,Reactivate the account,The customer did not receive the reactivation email. | The customer forgot their old password.
+841,The customer wants to know the status of a refund for a returned electric cooker that has not yet appeared in their account.,Check refund status,
+842,The customer is unable to log into their account using their new email address to make a purchase.,Update account email address,
+843,The customer received an air conditioner that is not cooling the room properly and wants to return it.,Return a product for a refund,Requesting an explanation of the return check fee.
+844,The customer wants to return a malfunctioning laptop but is experiencing difficulties with the return shipping process.,Return a product for a refund,Request a package pickup.
+845,The customer wants to know the return policy for an electric kettle purchased from the website.,Inquire about return policy,
+846,The customer received a kitchen chimney in a package that was open and tampered with upon delivery.,Return the product for a refund,Ensure the replacement product is delivered in good condition.
+847,The customer wants to purchase an extended warranty for a juicer/mixer/grinder they recently bought from the website.,Sign up for an extended warranty,Inquire about the cost of the warranty. | Ask about the coverage details of the warranty.
+848,The customer received an email requesting they return a washing machine they purchased and wants to know the reason for this request.,Request clarification on return request,Request a replacement for the faulty item. | Inquire about packaging instructions for the return.
+849,The customer received only one of two packages from different sellers that were supposed to be delivered together.,Expedite the delivery of the missing package,The customer was given incorrect information regarding the delivery process during the initial order placement.
+850,The customer did not receive a television that was marked as delivered.,Request a replacement for a missing order,
+851,The customer wants to return a kitchen appliance because it is not functioning correctly and the quality is unsatisfactory.,Initiate a refund process,
+852,The customer has not received the invoice for their recent purchase.,Request the missing invoice,The customer needs the invoice urgently for tax purposes.
+853,The customer wants clarification regarding a return check and a fee associated with a returned vacuum cleaner.,Explain return fees,Inquire about the specific amount of the fee.
+854,The customer's package is marked as delivered but they have not received it.,Locate the missing package,Request a refund for the product and shipping costs.
+855,The customer is unable to log into their account to track an order because the account was temporarily suspended.,Reset the verification code,
+856,The customer's blood pressure monitor is not providing accurate readings despite troubleshooting.,Request a return and replacement,Inquire about return shipping fees.
+857,The customer received a television with a cracked screen and wants to return it.,Return a damaged product,The customer wants the return fee to be waived. | The customer requested a discount code.
+858,The customer wants to know if there are any exchange offers available for an oven toaster grill they recently purchased.,Inquire about exchange offers,The customer wants to know about other ongoing offers.
+859,The customer is unable to log into their account because they are being prompted to verify their mobile number or email address.,Explain how to verify account details,
+860,The customer's recently purchased dishwasher is not cleaning dishes properly and is not draining water correctly.,Process a warranty claim,Schedule a service appointment. | Confirm required documentation for the warranty claim.
+861,The customer's order was delivered to the wrong address.,Request a replacement package,
+862,The customer is unable to complete the sign-up process for an inverter using their corporate email address on the website.,Complete the account registration,
+863,The customer is not receiving the promised discount for an exchange offer on a blood pressure monitor.,Apply the promised discount,
+864,The customer wants to return a smartwatch they purchased and receive a refund.,Return a product for a refund,The customer wants to expedite the refund timeline. | The customer requested to speak with a supervisor.
+865,The customer was charged a delivery fee and wants to know why their order did not qualify for free delivery.,Request a delivery fee waiver,Confirm the delivery date for the current order.
+866,The customer noticed a discrepancy between the warranty terms listed on the website and those on the physical warranty card for a power bank.,Clarify accurate warranty terms,Inquire about what to do with the incorrect physical warranty card.
+867,The customer wants to use the Cash on Delivery payment method for a high-value camera but found it unavailable on the website.,Request a payment method exception,Request guidance on the payment process.
+868,The customer's ceiling fan has stopped working and they want to have it replaced.,Replace a defective product,
+869,The customer wants to purchase a stroller but needs it delivered faster than the standard shipping time.,Request expedited delivery options,Locate a nearby physical store with the item in stock. | Be transferred to a physical store to complete the purchase.
+870,The customer noticed a discrepancy between the warranty duration listed on the website and the physical warranty card provided with their purchase.,Clarify warranty terms,Request a replacement for a lost warranty card.
+871,"The customer's package is marked as delivered, but they are unable to locate it.",Locate a missing package,
+872,The customer received a T-shirt that does not fit correctly and wants to exchange it.,Request a return and replacement,Inquire about the delivery timeline for the replacement.
+873,The customer's replacement air conditioner is not working and they need to file a warranty claim.,File a warranty claim,
+874,The customer received a product without a warranty card and noticed a discrepancy between the warranty terms on the website and the physical card provided.,Obtain a valid warranty card,Clarify the correct duration of the product warranty.
+875,The customer is unable to purchase a specific smartwatch because it is unavailable for shipping to their location.,Purchase a specific smartwatch,Check for local store availability. | Request to order the product from another location.
+876,The customer is unable to find the invoices for their previous pendrive orders on their account and has not received them via email.,Request invoices for past orders,Locate missing order numbers.
+877,The customer received a tablet that is not working correctly and wants to return it for a replacement.,Request a product replacement,Inquire about the delivery timeframe for the replacement.
+878,The customer wants to combine two separate orders from different sellers into a single delivery.,Combine orders for delivery,
+879,The customer wants to register a recently purchased electric kettle for warranty benefits.,Register a product warranty,
+880,The customer's DSLR camera is not functioning correctly because the pictures are blurry and the lens is stuck.,Claim a product warranty,Inquire about the resolution timeframe.
+881,The customer's new mobile phone will not turn on even after being charged and following the manual's instructions.,Request a product replacement,
+882,The customer is unable to cancel their order because the cancel button on the website is not functioning.,Cancel an order,The customer wants to process a replacement or return because they ordered the wrong product.
+883,The customer has not received a refund for a returned power bank despite it being over a week since the return.,Request a refund,
+884,The customer noticed that the terms on the physical warranty card they received for their headphones differ from the terms listed on the company's website.,Request a digital warranty copy,
+885,The customer's recently purchased laptop is not turning on and they want to return it for a replacement.,Return the laptop for replacement,Request for manufacturer contact information.
+886,The customer wants to know when a specific out-of-stock speaker will be available for purchase.,Check product availability,Inquire about international shipping availability. | Request an estimate for shipping fees and delivery times.
+887,The customer is unable to purchase a specific ceiling fan because it is listed as unavailable for shipping to their location.,Find a suitable alternative product,
+888,The customer received a DSLR camera that will not turn on even after the battery has been charged.,Request a replacement product,
+889,The customer's sandwich maker is not heating up properly and is not toasting the bread.,Return the item for a refund,Request to identify the third-party seller. | Request for the seller's contact information.
+890,The customer is unable to reactivate their account for a kitchen chimney that was deactivated by the company.,Reactivate the account,
+891,The customer wants to return a tablet and is inquiring about fast return shipping options.,Request faster return shipping,
+892,The customer is inquiring about a refund for a returned refrigerator that has not yet been received.,Check refund status,
+893,The customer received a tablet instead of the laptop they ordered.,Replace the incorrect item,Inquire about the refund timeline.
+894,The customer received the wrong pair of shoes and wants to exchange them for the correct item.,Exchange an incorrect item,
+895,The customer received a defective computer monitor that is flickering and has distorted colors.,Return or exchange a product,
+896,The customer's replacement water purifier is not filtering water correctly and has an unusual taste.,Claim warranty on a product,The customer wants to know the delivery timeframe for the replacement.
+897,The customer received a defective external hard disk that is not functioning despite troubleshooting efforts.,Request a return or exchange,
+898,The customer wants to know how to contact the courier service provider to track their package.,Obtain courier contact information,Request the website link for the courier service.
+899,The customer has not yet received a refund for a returned induction cooktop.,Request a refund status update,Request to expedite the refund process.
+900,The customer wants to know the purpose of and the steps to verify their mobile number and email address for their account.,Verify account contact information,
+901,The customer noticed a significant price difference for a product they recently purchased compared to the current price on the website.,Explain the price difference,Request a discount code.
+902,The customer's vacuum cleaner has not been delivered as expected despite reaching the local hub.,Expedite the delivery,
+903,The customer is inquiring about the status of a refund for a returned air conditioner.,Check refund status,
+904,The customer wants to return a smartwatch they purchased from the company.,Initiate a product return,Inquire about the return fee. | Ask about the refund processing time.
+905,The customer wants to return a pair of shorts because they do not fit well.,Return a purchased item,
+906,The customer noticed a discrepancy between the warranty terms listed on the website and the physical warranty card provided with their purchase.,Clarify warranty terms,Inquire if the warranty is still valid without the physical card.
+907,The customer wants to check the confirmation and status of their vacuum cleaner order.,Check order status,Inquire about the reason for the shipping delay. | Request the estimated delivery date.
+908,The customer is unable to receive the one-time password (OTP) required to verify their mobile number and email address during a purchase.,Verify account credentials,
+909,The customer has not received their ordered printer and is unable to track the shipment.,Track an order,Request a delivery estimate. | Request compensation for the delay and tracking issues.
+910,The customer received a shirt in the wrong size and wants to exchange it for the correct size.,Return item and get replacement,The customer wants the replacement shipped as quickly as possible for an upcoming event.
+911,"The customer's laptop is not starting up and has a blank screen, so they want to claim a warranty replacement.",Claim a warranty replacement,
+912,The customer's electric cooker stopped working after the return period and they are seeking a replacement.,Request a replacement,Request help with troubleshooting the appliance.
+913,The customer wants to know the return policy and process for a recently purchased ceiling fan.,Inquire about return procedures,The customer wants to know more about the product tags on the website.
+914,The customer's order for an induction cooktop was delivered to the wrong address.,Locate and deliver the order,Requesting an exact delivery timeframe.
+915,The customer wants to confirm the status of a wristwatch order they placed a few days ago.,Confirm order status,
+916,The customer is unable to purchase a specific electric cooker because it is unavailable for their location.,Purchase a specific product,The customer wants to know the reason for the product's unavailability. | The customer wants to know how long it will take for the product to become available.
+917,The customer is unable to log in to their account because they are being prompted to verify their mobile number or email address.,Verify account credentials,
+918,The customer wants to return a blood pressure monitor because it is providing incorrect readings.,Request a refund,Request to speak to a manager. | Request to escalate the concern to a senior team.
+919,The customer received a microwave oven that is not heating food properly.,Return product for replacement,
+920,The customer noticed a discrepancy between the warranty terms listed on the website and the physical warranty card provided with their purchase.,Clarify warranty terms,Request to correct the error on the website. | Request for a replacement warranty card.
+921,The customer received a microwave oven that shuts down after running for a few seconds.,Request a product replacement,
+922,The customer wants to receive their ordered speaker faster than the original estimated delivery time.,Expedite the shipping delivery,Request an update on the delivery status from the courier.
+923,The customer is unable to change their account password because the system is not accepting their current password.,Reset account password,
+924,The customer wants to know how to contact the courier service providers associated with the seller of a recently purchased product.,Obtain courier contact information,
+925,The customer was overcharged on their invoice for a recent purchase and wants the discrepancy corrected.,Rectify a billing error,The customer wants to know what steps will be taken to prevent future billing errors. | The customer requested to speak with a supervisor.
+926,The customer is unable to sign up for a laptop because the website is not accepting their corporate email address.,Resolve a sign-up error,
+927,The customer wants to return a shirt because it does not fit and exchange it for a different size.,Exchange a purchased item,Inquire about the return shipping cost. | Inquire about the processing time for the exchange.
+928,The customer is unable to set up and get their newly purchased blood pressure monitor to work.,Get help with installation,Inquire about who is responsible for product installation.
+929,The customer received a delivery notification for a computer monitor but has not actually received the package.,Request a replacement package,
+930,The customer's dishwasher order was not delivered on the scheduled date and they have not received any status updates.,Track a delayed delivery,
+931,The customer is unable to log in to their account because they are being prompted to verify their mobile number or email address.,Verify account information,Requesting the country code for a mobile number.
+932,The customer wants to return a power bank because it is not working.,Return a defective product,Schedule a pickup for the return.
+933,The customer has not yet received a refund for a returned product.,Track a missing refund,
+934,The customer is unable to sign up for a product because the website is not accepting their international phone number.,Create an account to purchase a product,The customer cannot find a specific air conditioner on the website. | The desired air conditioner is out of stock.
+935,The customer is unable to update the email address associated with their account due to an error message.,Update account email address,
+936,The customer wants to know how to contact the courier service provider to track their order.,Obtain courier contact information,
+937,The customer wants to cancel a television order but is unable to use the cancellation button on the website.,Cancel an order,Requesting information on the return process. | Inquiring about shipping charges for returns.
+938,The customer received a shirt that was damaged during shipping due to poor packaging.,Request a replacement for a damaged item,
+939,The customer is unable to log into their account because the email and mobile verification links are not working.,Verify account credentials,The customer is having trouble verifying their mobile number.
+940,The customer received a T-shirt in the wrong size and wants to exchange it.,Request a replacement item,
+941,The customer has not received their shoe order and wants to know the current status of the delivery.,Check order status,Request to expedite the shipping process.
+942,The customer is seeking assistance with the installation process of a recently purchased washing machine.,Request installation assistance,Inquire about professional installation services.
+943,The customer wants to confirm the processing status of an order for a smart watch.,Confirm order status,
+944,The customer wants to return a television that arrived damaged due to a courier mishandling the package.,Return an item and get a refund,Report the unprofessional behavior of the courier. | Request that the specific courier executive not be assigned to future deliveries.
+945,The customer is unable to log into their account because they are receiving an error message stating they have exceeded the maximum number of verification code attempts.,Resolve account login error,
+946,The customer wants to know more details about an instant cashback offer on an external hard disk.,Inquire about a promotion,Ask how to avail of the offer. | Ask if a promo code is required.
+947,The customer was overcharged on an invoice for a ceiling fan purchased from the website.,Request a refund for overcharge,
+948,The customer's water purifier is not working correctly and they want to initiate a warranty claim.,Start a warranty claim,
+949,The customer is unable to log in to their account to track an order because they are being prompted for mobile or email verification.,Guide through verification process,
+950,The customer is inquiring about the status of a refund for a recent order paid via Cash on Delivery.,Check refund status,The customer wants to know when they will receive reimbursement for courier charges on a returned item.
+951,The customer wants to purchase an extended warranty for a water purifier they recently bought from the website.,Sign up for an extended warranty,
+952,The customer is unable to correctly install the sink faucet and stove knobs on a toy kitchen despite following the provided instructions.,Get help with installation,
+953,The customer is inquiring about the status and delivery timeline of an order for an electric cooker.,Check order status,Inquire about the estimated delivery date. | Ask when the tracking number will be provided.
+954,The customer wants to update the email address associated with their account.,Update account email address,
+955,The customer has not received a refund for a mobile phone that was returned via Cash on Delivery.,Track and expedite refund,
+956,The customer received a computer monitor with a cracked screen and wants to return it for a refund.,Request a refund for a damaged item,Inquire about the timeline for receiving a replacement item.
+957,The customer needs to receive their microwave oven urgently but is unable to find faster delivery options for their location.,Request faster delivery options,Request to find a nearby store for self-pickup. | Request for the store's address and phone number.
+958,The customer wants to claim a warranty for their headphones but has lost the physical warranty card.,Claim a product warranty,Request the shipping address for the repair.
+959,The customer wants to use a new email address to log in to their account to access a sweatshirt.,Update account email address,
+960,The customer's recently purchased ceiling fan is making noise and has inconsistent speeds.,Request a repair or replacement,Inquire if the warranty applies to online purchases.
+961,The customer's food processor is not turning on and needs to be repaired or replaced.,Request a product replacement,
+962,The customer is inquiring about the status of a delayed order for a kitchen appliance that has not arrived as expected.,Track an order delivery,Request to expedite the delivery. | Request to speak with a supervisor.
+963,The customer wants to obtain information regarding the warranty for a kitchen chimney purchased from the website.,Retrieve warranty details,Inquire about specific warranty coverage. | Request instructions on how to claim the warranty.
+964,The customer wants to confirm the status of a recently ordered stroller.,Confirm order status,Requesting a confirmation email. | Requesting tracking information.
+965,The customer wants to know how to redeem loyalty points toward the purchase of a refrigerator.,Explain loyalty point redemption,Inquire about how to earn loyalty points.
+966,The customer is unable to purchase a refrigerator from the website because it is not available for shipping to their location.,Request a shipping exception,Request to speak to a manager.
+967,The customer believes they were overcharged for a washing machine purchase due to an unwanted extended warranty fee.,Remove warranty and issue refund,
+968,The customer noticed a discrepancy between the warranty duration listed on the website and the physical warranty card provided with their air cooler.,Clarify warranty terms,Inquire about the process for claiming the warranty. | Ask if there are any costs associated with the warranty claim.
+969,The customer wants to return a water purifier they purchased because it is not suitable for their needs.,Initiate a product return,Request a refund for the purchase.
+970,The customer's ceiling fan is malfunctioning by rotating at inconsistent speeds and making a strange noise from the motor.,Claim the product warranty,
+971,The customer's television order has not been shipped or updated for over a week despite being approved.,Expedite the delivery of the order,
+972,The customer wants to update the pickup address for an existing order because they moved to a new location.,Update the pickup address,
+973,The customer is unable to log in to the mobile app using their mobile number.,Link mobile number to account,
+974,The customer wants to know the start date of the warranty for a food processor purchased from the website.,Determine warranty start date,
+975,The customer received a faulty air conditioner that is not cooling properly and has a non-functional remote control.,Request a replacement for a faulty item,The customer wants to expedite the shipping process due to the hot weather.
+976,The customer's washing machine is malfunctioning and their repair request was denied by the service center.,Inquire about repair options,The washing machine is not spinning correctly. | The washing machine is not draining properly.
+977,The customer is dissatisfied with the quality and performance of a juicer/mixer/grinder they received and wants to return it for a refund.,Return a product for a refund,Request to expedite the refund process.
+978,The customer received a package that was already open and appeared to have been tampered with.,Return the item and get a replacement,Inquire about the refund timeline and amount. | Request guidance on how to place a new order.
+979,The customer wants to return some free items that were included with their refrigerator purchase.,Return unwanted freebies,
+980,The customer received a toy that is not working correctly and wants to return it for a refund.,Return an item for a refund,
+981,The customer's ceiling fan is not working and they need to initiate a warranty claim but do not have the physical warranty card.,Initiate a warranty claim,
+982,The customer received a tablet that will not turn on even after being charged.,Request a return and replacement,
+983,The customer received a DSLR camera that arrived in a damaged condition with a broken lens.,Return the item for a refund,Requesting reimbursement for courier charges.
+984,The customer lost the warranty card for a recently purchased vacuum cleaner and wants to know if they can still receive warranty coverage.,Verify warranty eligibility,
+985,The customer wants to know how to redeem loyalty points earned from a previous purchase.,Explain loyalty point redemption,Inquire if points can be used to buy a specific product. | Ask for additional information regarding loyalty point policies.
+986,The customer has not received their order for an induction cooktop which was scheduled for delivery the previous day.,Track a delayed delivery,
+987,The customer is unable to locate the warranty details for a recently purchased electric kettle.,Access warranty details,
+988,The customer wants to know the delivery details and timeline for a recently ordered inverter.,Get delivery information,Request to expedite the delivery. | Request for courier details.
+989,The customer is looking for the returns policy for a specific kitchen chimney they are interested in purchasing.,Find the seller's returns policy,Explain the product tags for the kitchen chimney.
+990,The customer received a malfunctioning washing machine and wants to return it for a refund.,Request a refund,Inquire about the refund process. | Confirm the refund amount.
+991,The customer is unable to find the Cash on Delivery payment option while trying to purchase a kitchen chimney from the website.,Enable Cash on Delivery payment,Inquire about available payment methods. | Request information on delivery time.
+992,The customer's vacuum cleaner has low suction power and is not picking up dirt properly.,Verify warranty coverage,
+993,The customer is unable to reactivate their account to get their water purifier serviced.,Reactivate account and schedule service,The customer needs to have their water purifier serviced.
+994,The customer noticed hidden charges on their bill for a shirt order and wants to know what they are for.,Explain additional charges,Inquire about avoiding the charge in the future.
+995,The customer is unable to combine orders from different sellers for a single delivery and is being charged for shipping twice.,Combine orders for delivery,Request a refund or discount on shipping charges.
+996,The customer received a mobile phone in a package that was open and tampered with upon delivery.,Exchange the tampered device,The customer is concerned about the security of the device.
+997,The customer received an email requesting they return a backpack they purchased and wants to know the reason for this request.,Explain the return reason,Request instructions on how to return the item. | Inquire about the timeframe for receiving a shipping label.
+998,The customer noticed that the warranty terms for a water purifier on the company's website do not match the terms on the brand's website.,Resolve a warranty discrepancy,Request a written confirmation of the extended warranty.
+999,The customer wants to check the status of a refund for a returned item.,Check refund status,Confirm the refund amount. | Request an email confirmation.
+1000,The customer has not received their mobile phone which was scheduled for delivery two days ago.,Track and expedite delivery,

@@ -1,0 +1,80 @@
+{
+ "parsed": [
+  {
+   "label": "Hardware and Quality Defects",
+   "description": "Includes reports of non-functional hardware, poor performance/quality, and disputes regarding whether damage was caused by misuse or manufacturing defects.",
+   "members": [
+    "Non-Functional Hardware",
+    "Performance and Quality Issues",
+    "Disputed Damage Assessment"
+   ]
+  },
+  {
+   "label": "Shipping and Delivery Damage",
+   "description": "Covers items received broken or damaged during transit, as well as issues involving courier behavior or pre-shipment quality control flags.",
+   "members": [
+    "Damaged Item Upon Delivery",
+    "Courier Service Issues",
+    "Pre-Shipment Quality Control Returns"
+   ]
+  },
+  {
+   "label": "Refund Processing and Logistics",
+   "description": "Includes inquiries regarding refund delays, specific payment methods like Cash on Delivery, shipping fee reimbursements, return pickup procedures, and shipping speed inquiries.",
+   "members": [
+    "Refund Processing Delays",
+    "Refund Method for Cash on Delivery",
+    "Return Shipping Fee Reimbursement",
+    "Return Pickup Procedures",
+    "Return Shipping Speed Inquiries"
+   ]
+  },
+  {
+   "label": "Return Policy and Fees",
+   "description": "Covers inquiries regarding restocking fees, inspection fees, out-of-window requests, and restrictions on returning used items.",
+   "members": [
+    "Return Inspection Fees",
+    "Restocking Fee Inquiries",
+    "Out-of-Window Return Requests",
+    "Policy Restrictions on Used Items"
+   ]
+  },
+  {
+   "label": "Product Mismatch and Fit",
+   "description": "Includes returns due to incorrect items received, sizing/fit issues, compatibility problems, or discrepancies between the product and its online description.",
+   "members": [
+    "Incorrect Item Received",
+    "Sizing and Fit Issues",
+    "Compatibility Issues",
+    "Product Discrepancy and Expectations"
+   ]
+  },
+  {
+   "label": "Non-Defective and Special Returns",
+   "description": "Covers returns for change of mind, promotional items, product recalls, health concerns, and general requests where no specific defect is cited.",
+   "members": [
+    "Change of Mind Returns",
+    "Return of Promotional Items",
+    "Product Recall",
+    "Health and Safety Concerns",
+    "General Return Request"
+   ]
+  },
+  {
+   "label": "Technical and Administrative Issues",
+   "description": "Includes issues with the website return portal, return cancellations, out-of-stock order returns, and third-party seller redirections.",
+   "members": [
+    "Website Functionality Issues",
+    "Return Cancellation Requests",
+    "Out-of-Stock Order Returns",
+    "Third-Party Seller Returns"
+   ]
+  }
+ ],
+ "attempts": 2,
+ "error": "",
+ "content": "{\"topics\": [\n  {\n    \"label\": \"Hardware and Quality Defects\",\n    \"description\": \"Includes reports of non-functional hardware, poor performance/quality, and disputes regarding whether damage was caused by misuse or manufacturing defects.\",\n    \"members\": [\n      \"Non-Functional Hardware\",\n      \"Performance and Quality Issues\",\n      \"Disputed Damage Assessment\"\n    ]\n  },\n  {\n    \"label\": \"Shipping and Delivery Damage\",\n    \"description\": \"Covers items received broken or damaged during transit, as well as issues involving courier behavior or pre-shipment quality control flags.\",\n    \"members\": [\n      \"Damaged Item Upon Delivery\",\n      \"Courier Service Issues\",\n      \"Pre-Shipment Quality Control Returns\"\n    ]\n  },\n  {\n    \"label\": \"Refund Processing and Logistics\",\n    \"description\": \"Includes inquiries regarding refund delays, specific payment methods like Cash on Delivery, shipping fee reimbursements, return pickup procedures, and shipping speed inquiries.\",\n    \"members\": [\n      \"Refund Processing Delays\",\n      \"Refund Method for Cash on Delivery\",\n      \"Return Shipping Fee Reimbursement\",\n      \"Return Pickup Procedures\",\n      \"Return Shipping Speed Inquiries\"\n    ]\n  },\n  {\n    \"label\": \"Return Policy and Fees\",\n    \"description\": \"Covers inquiries regarding restocking fees, inspection fees, out-of-window requests, and restrictions on returning used items.\",\n    \"members\": [\n      \"Return Inspection Fees\",\n      \"Restocking Fee Inquiries\",\n      \"Out-of-Window Return Requests\",\n      \"Policy Restrictions on Used Items\"\n    ]\n  },\n  {\n    \"label\": \"Product Mismatch and Fit\",\n    \"description\": \"Includes returns due to incorrect items received, sizing/fit issues, compatibility problems, or discrepancies between the product and its online description.\",\n    \"members\": [\n      \"Incorrect Item Received\",\n      \"Sizing and Fit Issues\",\n      \"Compatibility Issues\",\n      \"Product Discrepancy and Expectations\"\n    ]\n  },\n  {\n    \"label\": \"Non-Defective and Special Returns\",\n    \"description\": \"Covers returns for change of mind, promotional items, product recalls, health concerns, and general requests where no specific defect is cited.\",\n    \"members\": [\n      \"Change of Mind Returns\",\n      \"Return of Promotional Items\",\n      \"Product Recall\",\n      \"Health and Safety Concerns\",\n      \"General Return Request\"\n    ]\n  },\n  {\n    \"label\": \"Technical and Administrative Issues\",\n    \"description\": \"Includes issues with the website return portal, return cancellations, out-of-stock order returns, and third-party seller redirections.\",\n    \"members\": [\n      \"Website Functionality Issues\",\n      \"Return Cancellation Requests\",\n      \"Out-of-Stock Order Returns\",\n      \"Third-Party Seller Returns\"\n    ]\n  }\n]}",
+ "prompt_tokens": 1834,
+ "output_tokens": 654,
+ "total_s": 18.821751185
+}

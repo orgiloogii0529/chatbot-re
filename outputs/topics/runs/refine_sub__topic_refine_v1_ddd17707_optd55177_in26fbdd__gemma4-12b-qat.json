@@ -1,0 +1,56 @@
+{
+ "parsed": [
+  {
+   "label": "Packaging and Transit Damage",
+   "description": "Issues where products are damaged, wet, or torn due to insufficient protective materials or rough handling by couriers during transit.",
+   "members": [
+    "Inadequate Packaging and Shipping Damage",
+    "Courier Misconduct and Improper Handling"
+   ]
+  },
+  {
+   "label": "Tampered Packages",
+   "description": "Issues where the external shipping container shows signs of unauthorized access or interference during transit.",
+   "members": [
+    "Tampered or Opened Packages"
+   ]
+  },
+  {
+   "label": "Defective and Damaged Items",
+   "description": "Issues where products arrive with structural damage (dents, tears) or functional failures.",
+   "members": [
+    "Defective and Physically Damaged Items"
+   ]
+  },
+  {
+   "label": "Refund and Fee Disputes",
+   "description": "Issues where customers request reimbursement for original delivery costs or return shipping fees due to receiving a faulty product.",
+   "members": [
+    "Refund and Shipping Fee Disputes"
+   ]
+  },
+  {
+   "label": "Replacement and Return Logistics",
+   "description": "Issues regarding the coordination of replacements, return pickups, and specific shipping instructions for damaged goods.",
+   "members": [
+    "Replacement Logistics and Coordination",
+    "Return Logistics and Pickup Failures",
+    "Special Handling and Protective Packaging Requests"
+   ]
+  },
+  {
+   "label": "Return Portal and Repair Issues",
+   "description": "Issues involving technical glitches with the online return portal or denials of repair services.",
+   "members": [
+    "Technical Issues with Return Portal",
+    "Repair Request Denials"
+   ]
+  }
+ ],
+ "attempts": 1,
+ "error": "",
+ "content": "{\"topics\": [\n  {\n    \"label\": \"Packaging and Transit Damage\",\n    \"description\": \"Issues where products are damaged, wet, or torn due to insufficient protective materials or rough handling by couriers during transit.\",\n    \"members\": [\n      \"Inadequate Packaging and Shipping Damage\",\n      \"Courier Misconduct and Improper Handling\"\n    ]\n  },\n  {\n    \"label\": \"Tampered Packages\",\n    \"description\": \"Issues where the external shipping container shows signs of unauthorized access or interference during transit.\",\n    \"members\": [\n      \"Tampered or Opened Packages\"\n    ]\n  },\n  {\n    \"label\": \"Defective and Damaged Items\",\n    \"description\": \"Issues where products arrive with structural damage (dents, tears) or functional failures.\",\n    \"members\": [\n      \"Defective and Physically Damaged Items\"\n    ]\n  },\n  {\n    \"label\": \"Refund and Fee Disputes\",\n    \"description\": \"Issues where customers request reimbursement for original delivery costs or return shipping fees due to receiving a faulty product.\",\n    \"members\": [\n      \"Refund and Shipping Fee Disputes\"\n    ]\n  },\n  {\n    \"label\": \"Replacement and Return Logistics\",\n    \"description\": \"Issues regarding the coordination of replacements, return pickups, and specific shipping instructions for damaged goods.\",\n    \"members\": [\n      \"Replacement Logistics and Coordination\",\n      \"Return Logistics and Pickup Failures\",\n      \"Special Handling and Protective Packaging Requests\"\n    ]\n  },\n  {\n    \"label\": \"Return Portal and Repair Issues\",\n    \"description\": \"Issues involving technical glitches with the online return portal or denials of repair services.\",\n    \"members\": [\n      \"Technical Issues with Return Portal\",\n      \"Repair Request Denials\"\n    ]\n  }\n]}",
+ "prompt_tokens": 552,
+ "output_tokens": 406,
+ "total_s": 5.717567009
+}

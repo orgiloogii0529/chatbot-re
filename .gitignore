@@ -1,3 +1,14 @@
 .env*
 .ipynb_checkpoints/
 __pycache__/
+
+# Өгөгдлийн файл: MCST дүрмээр data export-ыг (csv, xlsx, JSON dump) commit хийхгүй.
+# Аль хэдийн track хийгдсэн файлд нөлөөлөхгүй.
+*.csv
+*.xlsx
+*.jsonl
+*.npy
+*.backup
+data/**/*.json
+outputs/**/*.json
+data/evaluation/*_transcripts.md

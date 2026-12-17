@@ -1,0 +1,55 @@
+{
+ "parsed": [
+  {
+   "label": "Account Verification & Security",
+   "description": "Assistance with verifying mobile numbers, email addresses, and identity, including handling verification code errors and international registration requirements.",
+   "members": [
+    "Account Verification Procedures",
+    "Login Verification Issues",
+    "International Number Registration",
+    "International Identity Verification"
+   ]
+  },
+  {
+   "label": "Password & Login Management",
+   "description": "Assistance with resetting forgotten passwords, resolving technical login errors, and linking various authentication methods to an account.",
+   "members": [
+    "Password Reset Assistance",
+    "App Login Technical Errors",
+    "Linking Login Methods"
+   ]
+  },
+  {
+   "label": "Profile & Contact Updates",
+   "description": "Assistance with updating account details such as email addresses, mobile numbers, and managing multiple delivery addresses.",
+   "members": [
+    "Email Address Updates",
+    "Address Management",
+    "Profile Information Updates"
+   ]
+  },
+  {
+   "label": "Account Lifecycle & Status",
+   "description": "Assistance with the processes for creating new accounts, reactivating suspended accounts, or voluntarily deactivating existing ones.",
+   "members": [
+    "Account Reactivation",
+    "Account Deactivation"
+   ]
+  },
+  {
+   "label": "Registration Requirements",
+   "description": "Assistance with understanding account creation requirements, guest checkout options, and restrictions on corporate email addresses.",
+   "members": [
+    "Account Creation Requirements",
+    "Corporate Email Restrictions",
+    "Mobile Number Registration"
+   ]
+  }
+ ],
+ "attempts": 1,
+ "error": "",
+ "content": "{\"topics\": [\n  {\n    \"label\": \"Account Verification & Security\",\n    \"description\": \"Assistance with verifying mobile numbers, email addresses, and identity, including handling verification code errors and international registration requirements.\",\n    \"members\": [\n      \"Account Verification Procedures\",\n      \"Login Verification Issues\",\n      \"International Number Registration\",\n      \"International Identity Verification\"\n    ]\n  },\n  {\n    \"label\": \"Password & Login Management\",\n    \"description\": \"Assistance with resetting forgotten passwords, resolving technical login errors, and linking various authentication methods to an account.\",\n    \"members\": [\n      \"Password Reset Assistance\",\n      \"App Login Technical Errors\",\n      \"Linking Login Methods\"\n    ]\n  },\n  {\n    \"label\": \"Profile & Contact Updates\",\n    \"description\": \"Assistance with updating account details such as email addresses, mobile numbers, and managing multiple delivery addresses.\",\n    \"members\": [\n      \"Email Address Updates\",\n      \"Address Management\",\n      \"Profile Information Updates\"\n    ]\n  },\n  {\n    \"label\": \"Account Lifecycle & Status\",\n    \"description\": \"Assistance with the processes for creating new accounts, reactivating suspended accounts, or voluntarily deactivating existing ones.\",\n    \"members\": [\n      \"Account Reactivation\",\n      \"Account Deactivation\"\n    ]\n  },\n  {\n    \"label\": \"Registration Requirements\",\n    \"description\": \"Assistance with understanding account creation requirements, guest checkout options, and restrictions on corporate email addresses.\",\n    \"members\": [\n      \"Account Creation Requirements\",\n      \"Corporate Email Restrictions\",\n      \"Mobile Number Registration\"\n    ]\n  }\n]}",
+ "prompt_tokens": 661,
+ "output_tokens": 375,
+ "total_s": 5.351824541
+}

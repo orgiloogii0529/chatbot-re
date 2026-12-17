@@ -1,0 +1,75 @@
+{
+ "parsed": [
+  {
+   "label": "Shipment Tracking and Delays",
+   "description": "Inquiries regarding the current status, delivery progress, delays (including inventory issues), and tracking of packages.",
+   "members": [
+    "Shipment Tracking and Redelivery",
+    "Shipping Delay Complaints",
+    "Order Status Clarification",
+    "Inventory-Related Shipping Delays",
+    "Delivery Process and Procedures"
+   ]
+  },
+  {
+   "label": "Returns and Replacements",
+   "description": "Inquiries regarding the process of returning items, receiving replacements for defective goods, and managing return logistics.",
+   "members": [
+    "Return Policy and Refund Inquiries",
+    "Order Replacements",
+    "Return Shipping Logistics",
+    "Product Recalls",
+    "Return and Replacement Cancellation",
+    "Trade-in and Exchange Discounts"
+   ]
+  },
+  {
+   "label": "Order Modifications and Cancellations",
+   "description": "Requests to change order details such as addresses, add items, cancel existing orders, or manage shipping preferences.",
+   "members": [
+    "Order Address Modification",
+    "Order Cancellation and Reordering",
+    "Expedited Shipping Requests",
+    "Order Additions and Modifications",
+    "Customer-Initiated Shipping Requirements"
+   ]
+  },
+  {
+   "label": "Billing and Order Documentation",
+   "description": "Inquiries regarding invoices, pricing discrepancies, refund requests for charges, and promotional discounts.",
+   "members": [
+    "Invoice Retrieval and Access",
+    "Billing Discrepancies and Refund Requests",
+    "Price Match and Adjustment Inquiries",
+    "Post-Purchase Discount Requests",
+    "Free Shipping Eligibility Inquiries"
+   ]
+  },
+  {
+   "label": "Fulfillment and Pickup Logistics",
+   "description": "Inquiries regarding courier coordination, store pickups (BOPIS), and split shipment details.",
+   "members": [
+    "Pickup Scheduling and Coordination",
+    "Buy Online, Pick Up In-Store (BOPIS) Inquiries",
+    "Split Shipment Coordination",
+    "Courier Contact Information"
+   ]
+  },
+  {
+   "label": "Technical Support and Account Guidance",
+   "description": "Troubleshooting for website functionality, order verification issues, and general guidance on purchasing or subscriptions.",
+   "members": [
+    "Technical Issues with Order Actions",
+    "Order Placement Guidance",
+    "Order Verification and OTP Issues",
+    "Subscription Service Inquiries"
+   ]
+  }
+ ],
+ "attempts": 1,
+ "error": "",
+ "content": "{\"topics\": [\n  {\n    \"label\": \"Shipment Tracking and Delays\",\n    \"description\": \"Inquiries regarding the current status, delivery progress, delays (including inventory issues), and tracking of packages.\",\n    \"members\": [\n      \"Shipment Tracking and Redelivery\",\n      \"Shipping Delay Complaints\",\n      \"Order Status Clarification\",\n      \"Inventory-Related Shipping Delays\",\n      \"Delivery Process and Procedures\"\n    ]\n  },\n  {\n    \"label\": \"Returns and Replacements\",\n    \"description\": \"Inquiries regarding the process of returning items, receiving replacements for defective goods, and managing return logistics.\",\n    \"members\": [\n      \"Return Policy and Refund Inquiries\",\n      \"Order Replacements\",\n      \"Return Shipping Logistics\",\n      \"Product Recalls\",\n      \"Return and Replacement Cancellation\",\n      \"Trade-in and Exchange Discounts\"\n    ]\n  },\n  {\n    \"label\": \"Order Modifications and Cancellations\",\n    \"description\": \"Requests to change order details such as addresses, add items, cancel existing orders, or manage shipping preferences.\",\n    \"members\": [\n      \"Order Address Modification\",\n      \"Order Cancellation and Reordering\",\n      \"Expedited Shipping Requests\",\n      \"Order Additions and Modifications\",\n      \"Customer-Initiated Shipping Requirements\"\n    ]\n  },\n  {\n    \"label\": \"Billing and Order Documentation\",\n    \"description\": \"Inquiries regarding invoices, pricing discrepancies, refund requests for charges, and promotional discounts.\",\n    \"members\": [\n      \"Invoice Retrieval and Access\",\n      \"Billing Discrepancies and Refund Requests\",\n      \"Price Match and Adjustment Inquiries\",\n      \"Post-Purchase Discount Requests\",\n      \"Free Shipping Eligibility Inquiries\"\n    ]\n  },\n  {\n    \"label\": \"Fulfillment and Pickup Logistics\",\n    \"description\": \"Inquiries regarding courier coordination, store pickups (BOPIS), and split shipment details.\",\n    \"members\": [\n      \"Pickup Scheduling and Coordination\",\n      \"Buy Online, Pick Up In-Store (BOPIS) Inquiries\",\n      \"Split Shipment Coordination\",\n      \"Courier Contact Information\"\n    ]\n  },\n  {\n    \"label\": \"Technical Support and Account Guidance\",\n    \"description\": \"Troubleshooting for website functionality, order verification issues, and general guidance on purchasing or subscriptions.\",\n    \"members\": [\n      \"Technical Issues with Order Actions\",\n      \"Order Placement Guidance\",\n      \"Order Verification and OTP Issues\",\n      \"Subscription Service Inquiries\"\n    ]\n  }\n]}",
+ "prompt_tokens": 1138,
+ "output_tokens": 576,
+ "total_s": 11.799748662
+}

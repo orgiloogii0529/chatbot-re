@@ -147,3 +147,18 @@ def chat(tag, messages, schema=None, options=None, think=None, keep_alive=None):
 def unload(tag):
     # keep_alive 0 -> VRAM-аас шууд буулгана
     return _request("POST", "/api/generate", {"model": tag, "keep_alive": 0}).json()
+
+
+def embed(tag, inputs, options=None, keep_alive=None, truncate=False):
+    """/api/embed. truncate=False: num_ctx-ээс урт оролтыг тасдахгүй, алдаа өгнө."""
+    payload = {"model": tag, "input": list(inputs), "truncate": truncate}
+    if options is not None:
+        payload["options"] = options
+    if keep_alive is not None:
+        payload["keep_alive"] = keep_alive
+    data = _request("POST", "/api/embed", payload).json()
+    return {
+        "embeddings": data["embeddings"],
+        "prompt_tokens": data.get("prompt_eval_count", 0),
+        "total_s": data.get("total_duration", 0) / 1e9,
+    }

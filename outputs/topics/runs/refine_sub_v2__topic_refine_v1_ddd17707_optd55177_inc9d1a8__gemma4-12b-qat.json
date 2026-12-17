@@ -1,0 +1,58 @@
+{
+ "parsed": [
+  {
+   "label": "Shipment Stuck in Transit",
+   "description": "Inquiries regarding packages that have passed their expected delivery date and are currently delayed with the courier.",
+   "members": [
+    "Shipment Stuck in Transit"
+   ]
+  },
+  {
+   "label": "Incorrect Delivery Location",
+   "description": "Reports regarding packages marked as delivered but left at the wrong address or location by the courier.",
+   "members": [
+    "Delivered to Wrong Address"
+   ]
+  },
+  {
+   "label": "Failed Delivery & Returns",
+   "description": "Inquiries regarding failed delivery attempts, packages returned to the sender, or items requiring re-shipment due to delivery issues.",
+   "members": [
+    "Failed Delivery Attempt",
+    "Returned to Sender"
+   ]
+  },
+  {
+   "label": "Warehouse & Inventory Delays",
+   "description": "Inquiries about orders delayed due to internal processing issues, out-of-stock items, or third-party supplier stockouts.",
+   "members": [
+    "Processing Delay",
+    "Out of Stock Delay",
+    "Supplier Stockout Delay"
+   ]
+  },
+  {
+   "label": "Shipping Requests & Clarifications",
+   "description": "Customer requests for expedited shipping, inquiries about split shipments, or clarifications on shipping fees and tiers.",
+   "members": [
+    "Expedited Shipping Request",
+    "Split Shipment Delivery",
+    "Shipping Fee Clarification"
+   ]
+  },
+  {
+   "label": "Damaged or Missing Returns",
+   "description": "Inquiries regarding damaged packaging upon arrival or delays in processing refunds/exchanges for returned items.",
+   "members": [
+    "Tampered or Damaged Packaging",
+    "Return Shipment Delay"
+   ]
+  }
+ ],
+ "attempts": 1,
+ "error": "",
+ "content": "{\"topics\": [\n  {\n    \"label\": \"Shipment Stuck in Transit\",\n    \"description\": \"Inquiries regarding packages that have passed their expected delivery date and are currently delayed with the courier.\",\n    \"members\": [\n      \"Shipment Stuck in Transit\"\n    ]\n  },\n  {\n    \"label\": \"Incorrect Delivery Location\",\n    \"description\": \"Reports regarding packages marked as delivered but left at the wrong address or location by the courier.\",\n    \"members\": [\n      \"Delivered to Wrong Address\"\n    ]\n  },\n  {\n    \"label\": \"Failed Delivery & Returns\",\n    \"description\": \"Inquiries regarding failed delivery attempts, packages returned to the sender, or items requiring re-shipment due to delivery issues.\",\n    \"members\": [\n      \"Failed Delivery Attempt\",\n      \"Returned to Sender\"\n    ]\n  },\n  {\n    \"label\": \"Warehouse & Inventory Delays\",\n    \"description\": \"Inquiries about orders delayed due to internal processing issues, out-of-stock items, or third-party supplier stockouts.\",\n    \"members\": [\n      \"Processing Delay\",\n      \"Out of Stock Delay\",\n      \"Supplier Stockout Delay\"\n    ]\n  },\n  {\n    \"label\": \"Shipping Requests & Clarifications\",\n    \"description\": \"Customer requests for expedited shipping, inquiries about split shipments, or clarifications on shipping fees and tiers.\",\n    \"members\": [\n      \"Expedited Shipping Request\",\n      \"Split Shipment Delivery\",\n      \"Shipping Fee Clarification\"\n    ]\n  },\n  {\n    \"label\": \"Damaged or Missing Returns\",\n    \"description\": \"Inquiries regarding damaged packaging upon arrival or delays in processing refunds/exchanges for returned items.\",\n    \"members\": [\n      \"Tampered or Damaged Packaging\",\n      \"Return Shipment Delay\"\n    ]\n  }\n]}",
+ "prompt_tokens": 652,
+ "output_tokens": 422,
+ "total_s": 5.982598217
+}

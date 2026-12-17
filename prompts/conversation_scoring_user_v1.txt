@@ -1,0 +1,60 @@
+Evaluate the following customer support conversation
+using the scoring rubric and evaluation rules
+defined in the system instructions.
+
+Conversation ID:
+{{conversation_id}}
+
+Conversation:
+<conversation>
+{{conversation_text}}
+</conversation>
+
+Return a JSON object with this exact structure:
+
+{
+  "conversation_id": "{{conversation_id}}",
+  "rubric_version": "1.0",
+  "scores": {
+    "task_accomplishment": {
+      "score": null,
+      "evidence_ids": [],
+      "reason": ""
+    },
+    "response_quality": {
+      "score": null,
+      "evidence_ids": [],
+      "reason": ""
+    },
+    "context_understanding": {
+      "score": null,
+      "evidence_ids": [],
+      "reason": ""
+    },
+    "dialogue_efficiency": {
+      "score": null,
+      "evidence_ids": [],
+      "reason": ""
+    },
+    "empathy_professionalism": {
+      "score": null,
+      "evidence_ids": [],
+      "reason": ""
+    },
+    "inferred_customer_satisfaction": {
+      "score": null,
+      "evidence_ids": [],
+      "reason": ""
+    }
+  },
+  "outcome": {
+    "bot_resolution_status": "unknown",
+    "overall_resolution_status": "unknown",
+    "handoff_status": "unknown",
+    "evidence_ids": [],
+    "reason": ""
+  }
+}
+
+Replace the placeholder values with your evaluation.
+Evaluate all six dimensions independently.

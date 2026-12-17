@@ -1,0 +1,89 @@
+conversation_id,cluster,zone,weight,cluster_name,center_similarity
+24,2,periphery,12.166666666666666,Delivery delays,0.85463643
+44,2,core,10.428571428571429,Delivery delays,0.8670689
+57,6,core,11.428571428571429,Order status & shipping,0.8538691
+67,6,periphery,11.428571428571429,Order status & shipping,0.6933017
+68,3,core,11.142857142857142,Warranty,0.8724014
+71,5,periphery,6.666666666666667,Invoices & charges,0.82410127
+81,5,core,5.25,Invoices & charges,0.867434
+87,0,periphery,7.75,"Pricing, discounts & loyalty",0.7469629
+95,1,core,10.571428571428571,Account access & verification,0.8526256
+112,1,periphery,12.166666666666666,Account access & verification,0.7782357
+120,2,core,10.428571428571429,Delivery delays,0.90542215
+128,1,core,10.571428571428571,Account access & verification,0.85364324
+133,3,periphery,11.142857142857142,Warranty,0.7762985
+165,3,periphery,11.142857142857142,Warranty,0.7917018
+190,0,core,6.4,"Pricing, discounts & loyalty",0.85013574
+198,2,periphery,12.166666666666666,Delivery delays,0.8079182
+211,1,periphery,12.166666666666666,Account access & verification,0.82919544
+223,5,core,5.25,Invoices & charges,0.8862332
+235,6,core,11.428571428571429,Order status & shipping,0.8370447
+257,4,periphery,15.777777777777779,Returns & refunds,0.8329159
+283,6,periphery,11.428571428571429,Order status & shipping,0.8055654
+286,4,core,15.777777777777779,Returns & refunds,0.8873802
+289,2,core,10.428571428571429,Delivery delays,0.861826
+301,6,core,11.428571428571429,Order status & shipping,0.86087364
+313,3,core,11.142857142857142,Warranty,0.9095269
+314,4,core,15.777777777777779,Returns & refunds,0.89540464
+318,6,periphery,11.428571428571429,Order status & shipping,0.7751677
+327,5,periphery,6.666666666666667,Invoices & charges,0.8521389
+340,1,core,10.571428571428571,Account access & verification,0.90783846
+345,6,core,11.428571428571429,Order status & shipping,0.8281979
+373,3,core,11.142857142857142,Warranty,0.88573337
+384,1,core,10.571428571428571,Account access & verification,0.9161109
+398,3,core,11.142857142857142,Warranty,0.8658966
+412,6,periphery,11.428571428571429,Order status & shipping,0.7929989
+413,4,periphery,15.777777777777779,Returns & refunds,0.8611105
+415,4,periphery,15.777777777777779,Returns & refunds,0.8510674
+417,3,periphery,11.142857142857142,Warranty,0.7291528
+424,4,core,15.777777777777779,Returns & refunds,0.89158505
+427,5,periphery,6.666666666666667,Invoices & charges,0.85349643
+432,2,core,10.428571428571429,Delivery delays,0.8898368
+436,6,core,11.428571428571429,Order status & shipping,0.82372403
+444,0,core,6.4,"Pricing, discounts & loyalty",0.8336579
+451,1,periphery,12.166666666666666,Account access & verification,0.79075116
+454,1,periphery,12.166666666666666,Account access & verification,0.76058114
+459,4,core,15.777777777777779,Returns & refunds,0.8781179
+460,2,periphery,12.166666666666666,Delivery delays,0.83123636
+484,4,periphery,15.777777777777779,Returns & refunds,0.7858887
+485,2,periphery,12.166666666666666,Delivery delays,0.85802567
+491,1,core,10.571428571428571,Account access & verification,0.87131447
+508,1,core,10.571428571428571,Account access & verification,0.85764885
+509,3,core,11.142857142857142,Warranty,0.8758445
+511,3,periphery,11.142857142857142,Warranty,0.7835325
+518,1,periphery,12.166666666666666,Account access & verification,0.81119883
+524,2,periphery,12.166666666666666,Delivery delays,0.8216643
+530,0,periphery,7.75,"Pricing, discounts & loyalty",0.7813579
+540,4,periphery,15.777777777777779,Returns & refunds,0.7990467
+564,4,periphery,15.777777777777779,Returns & refunds,0.8666078
+582,6,core,11.428571428571429,Order status & shipping,0.81156766
+589,0,core,6.4,"Pricing, discounts & loyalty",0.8298706
+605,3,periphery,11.142857142857142,Warranty,0.8306724
+632,4,periphery,15.777777777777779,Returns & refunds,0.85147846
+649,2,core,10.428571428571429,Delivery delays,0.86223567
+652,6,periphery,11.428571428571429,Order status & shipping,0.7359452
+663,4,core,15.777777777777779,Returns & refunds,0.8825389
+670,4,periphery,15.777777777777779,Returns & refunds,0.78511494
+675,2,core,10.428571428571429,Delivery delays,0.8930615
+688,0,core,6.4,"Pricing, discounts & loyalty",0.8186316
+697,0,periphery,7.75,"Pricing, discounts & loyalty",0.79135627
+730,4,core,15.777777777777779,Returns & refunds,0.89207256
+739,4,periphery,15.777777777777779,Returns & refunds,0.79161435
+750,1,core,10.571428571428571,Account access & verification,0.8886337
+751,5,core,5.25,Invoices & charges,0.85698825
+766,6,periphery,11.428571428571429,Order status & shipping,0.72988886
+773,2,periphery,12.166666666666666,Delivery delays,0.83692217
+793,5,core,5.25,Invoices & charges,0.9098323
+802,6,periphery,11.428571428571429,Order status & shipping,0.8070212
+805,4,core,15.777777777777779,Returns & refunds,0.89140224
+843,4,core,15.777777777777779,Returns & refunds,0.91259134
+862,1,periphery,12.166666666666666,Account access & verification,0.7826952
+868,3,periphery,11.142857142857142,Warranty,0.81746984
+879,3,core,11.142857142857142,Warranty,0.8574256
+894,4,core,15.777777777777779,Returns & refunds,0.87217563
+912,3,periphery,11.142857142857142,Warranty,0.7458725
+929,2,core,10.428571428571429,Delivery delays,0.88829535
+943,6,core,11.428571428571429,Order status & shipping,0.83989066
+946,0,core,6.4,"Pricing, discounts & loyalty",0.8188043
+951,3,core,11.142857142857142,Warranty,0.85096705
+965,0,periphery,7.75,"Pricing, discounts & loyalty",0.8029417

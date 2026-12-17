@@ -1,0 +1,28 @@
+{
+ "parsed": [
+  {
+   "label": "Program Information and Education",
+   "description": "Includes inquiries regarding how to earn points, checking current balances, and general information on how the loyalty and promotional systems work.",
+   "members": [
+    "Loyalty Program Education",
+    "Cashback Offer Inquiries",
+    "Exchange Offer Inquiries"
+   ]
+  },
+  {
+   "label": "Redemption Issues and Errors",
+   "description": "Includes technical glitches, inventory limitations, and issues with expired codes that prevent a customer from successfully using their rewards.",
+   "members": [
+    "Inventory Availability for Rewards",
+    "Technical Redemption Errors",
+    "Expired Promotional Codes"
+   ]
+  }
+ ],
+ "attempts": 1,
+ "error": "",
+ "content": "{\"topics\": [\n  {\n    \"label\": \"Program Information and Education\",\n    \"description\": \"Includes inquiries regarding how to earn points, checking current balances, and general information on how the loyalty and promotional systems work.\",\n    \"members\": [\n      \"Loyalty Program Education\",\n      \"Cashback Offer Inquiries\",\n      \"Exchange Offer Inquiries\"\n    ]\n  },\n  {\n    \"label\": \"Redemption Issues and Errors\",\n    \"description\": \"Includes technical glitches, inventory limitations, and issues with expired codes that prevent a customer from successfully using their rewards.\",\n    \"members\": [\n      \"Inventory Availability for Rewards\",\n      \"Technical Redemption Errors\",\n      \"Expired Promotional Codes\"\n    ]\n  }\n]}",
+ "prompt_tokens": 423,
+ "output_tokens": 165,
+ "total_s": 2.40825902
+}
